@@ -7,7 +7,7 @@ Plugins are components that are added to a BuildFire app (http://buildfire.com) 
  * How to simple data
  * How to complex data
  * How to upload images
-* __How to capture Analytics for your plugin __
+* [How to capture Analytics for your plugin](https://github.com/BuildFire/sdk/wiki/Developer-Analytics) 
 * __How to test your Plugin locally__
 * __How to test your Plugin remotely__
 * __How to submit your Plugin__
