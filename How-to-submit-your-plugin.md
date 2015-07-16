@@ -122,25 +122,25 @@ This article goes through the steps for submitting a plugin that you have create
 
 #### Here is a full example for plugin.json file: 
 
-`{`
- `"author":"author name"`
- `,"pluginName":"Example Plugin"`
- `,"pluginDescription":"This is a simple test plugin"`
- `,"supportEmail":"support@buildfire.com"`
- `,"control":{`
-   `"content":{`
-     `"enabled":true`
-   `}`
-   `, "design":{`
-     `"enabled":true`
-   `}`
-   `, "settings":{`
-     `"enabled":false`
-   `}`
- `}`
- `,"widget":{`
+`{
+  "author":"Daniel Hindi"
+  ,"pluginName":"Example Plugin"
+  ,"pluginDescription":"This is a simple test plugin"
+  ,"supportEmail":"support@buildfire.com"
+  ,"control":{
+    "content":{
+      "enabled":true
+    }
+    , "design":{
+      "enabled":true
+    }
+    , "settings":{
+      "enabled":false
+    }
+  }
+  ,"widget":{
 
- `},`
- `"features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],`
- `"languages" : ["en" , "fr"]`
-`}`
+  },
+  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
+  "languages" : ["en" , "fr"]
+}`
