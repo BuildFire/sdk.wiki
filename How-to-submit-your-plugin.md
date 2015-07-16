@@ -1,4 +1,3 @@
-# How to Submit your Plugin
 This article goes through the steps for submitting a plugin that you have created and getting it distributed widely.
 
 ## Steps :
