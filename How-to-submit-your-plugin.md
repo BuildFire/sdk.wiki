@@ -7,7 +7,7 @@ This article goes through the steps for submitting a plugin that you have create
 
   3- Go to the **Plugin Manager**.
 
-  4- Click on **Upload plugin** and it will take you to upload plugin page.
+  4- Click on **Upload plugin** and it will take you to **Upload Plugin** page.
 
   5- Click on **Upload button** and choose your plugin.zip file.
 
