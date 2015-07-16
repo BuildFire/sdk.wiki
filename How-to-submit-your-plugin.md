@@ -1,17 +1,17 @@
 This article goes through the steps for submitting a plugin that you have created and getting it distributed widely.
 
 #### Steps :
-  1 - You have to register to our Developer Portal. 
+  1 - You have to register to our **Developer Portal**. 
 
-  2- When you login you will gain a Development App ID for testing your submitted plugins. 
+  2- When you login you will gain a **Development App ID** for testing your submitted plugins. 
 
-  3- Go to the Plugin Manager.
+  3- Go to the **Plugin Manager**.
 
-  4- Click on upload plugin and it will take you to upload plugin page.
+  4- Click on **Upload plugin** and it will take you to upload plugin page.
 
-  5- Click on upload button and choose your plugin.zip file.
+  5- Click on **Upload button** and choose your plugin.zip file.
 
-  6- Once uploaded, you will see your submitted plugin in your plugin manager.
+  6- Once uploaded, you will see your submitted plugin in your **Plugin Manager**.
 
 #### Plugin Manager
 ![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/PluginManager1.png)
