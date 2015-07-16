@@ -19,42 +19,42 @@ This article goes through the steps for submitting a plugin that you have create
 #### Potential errors while submitting plugins :
 
 
-##### 1-Incorrect zip file structure 
-* reason : you have to check your folder structure inside the zip file .
+1-Incorrect zip file structure 
+* Reason : you have to check your folder structure inside the zip file .
 
-* example for the correct folder structure and files :
+* Example for the correct folder structure and files :
 
 ![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png) 
 
 
 2-Missing control folder
-* reason : missing control folder inside the the zip file
+* Reason : missing control folder inside the the zip file
 
 3-Missing resource folder
-* reason : missing resource folder inside the the zip file
+* Reason : missing resource folder inside the the zip file
 
 4-Missing image.png in resources folder
-* reason : missing image.png file inside the resources folder , please pay attention to the image format should be .png
+* Reason : missing image.png file inside the resources folder , please pay attention to the image format should be .png
 
 
 5-Missing icon.png in resources folder
-* reason : missing image.png file inside the resources folder , please pay attention to the image format should be .png
+* Reason : missing image.png file inside the resources folder , please pay attention to the image format should be .png
 
 6-Missing plugin.json file
 * reason : missing plugin.json file inside the main folder.
 
 7-Invalid plugin.json file format
-* reason : the content of plugin.json file is incorrect json format .
+* Reason : the content of plugin.json file is incorrect json format .
 
 8-Missing widget folder
-* reason : missing widget folder inside the main folder.
-* missing the following code in plugin.json
+* Reason : missing widget folder inside the main folder.
+* Missing the following code in plugin.json
 `"widget":{`
 `}`
 
-9-missing control property in plugin.json
-* reason : missing control property inside the plugin.json
-* missing the following code in plugin.json
+9-Missing control property in plugin.json
+* Reason : missing control property inside the plugin.json
+* Missing the following code in plugin.json
     `,"control":{`
     `"content":{`
     `"enabled":true`
@@ -68,29 +68,29 @@ This article goes through the steps for submitting a plugin that you have create
 `}`
 
 
-10-missing content folder in control folder
-* reason : missing content folder inside the control folder and the property for content folder is enabled in the plugin.json file .
+10-Missing content folder in control folder
+* Reason : missing content folder inside the control folder and the property for content folder is enabled in the plugin.json file .
 
-* you can enable or disable the content from the following code in plugin.json.
+* You can enable or disable the content from the following code in plugin.json.
 `"control":{`
  `"content":{`
    `"enabled":true`
  `}`
 
-11-missing design folder in control folder
-* reason : missing design folder inside the control folder and the property for design folder is enabled in the plugin.json file .
+11-Missing design folder in control folder
+* Reason : missing design folder inside the control folder and the property for design folder is enabled in the plugin.json file .
 
-* you can enable or disable the design from the following code in plugin.json.
+* You can enable or disable the design from the following code in plugin.json.
 
 `"control":{`
  `"design":{`
    `"enabled":true`
  `}`
 
-12-missing settings folder in control folder
-* reason : missing settings folder inside the control folder and the property for settings folder is enabled in the plugin.json file .
+12-Missing settings folder in control folder
+* Reason : missing settings folder inside the control folder and the property for settings folder is enabled in the plugin.json file .
 
-* you can enable or disable the settings from the following code in plugin.json.
+* You can enable or disable the settings from the following code in plugin.json.
 
 `"control":{`
  `"settings":{`
@@ -98,26 +98,26 @@ This article goes through the steps for submitting a plugin that you have create
  `}`
 
 
-13-missing pluginName property in plugin.json
-* reason : missing pluginName property in plugin.json .
-* missing the following code in plugin.json 
+13-Missing pluginName property in plugin.json
+* Reason : missing pluginName property in plugin.json .
+* Missing the following code in plugin.json 
 `"pluginName":"Example Plugin"`
 
-14-missing pluginDescription property in plugin.json
-* reason : missing pluginDescription property in plugin.json
-* missing the following code in plugin.json 
+14-Missing pluginDescription property in plugin.json
+* Reason : missing pluginDescription property in plugin.json
+* Missing the following code in plugin.json 
 `"pluginDescription":"This is a simple test plugin"`
 
 
-15-missing features array property in plugin.json
-* reason : missing features property in plugin.json and it should be an array .
-* missing the following code in plugin.json 
+15-Missing features array property in plugin.json
+* Reason : missing features property in plugin.json and it should be an array .
+* Missing the following code in plugin.json 
 `"features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}]`
 
 
-16-missing features languages property in plugin.json
-* reason : missing languages property in plugin.json and it should be an array of objects .
-* missing the following code in plugin.json 
+16-Missing features languages property in plugin.json
+* Reason : missing languages property in plugin.json and it should be an array of objects .
+* Missing the following code in plugin.json 
 `"languages" : ["en" , "fr"]`
 
 #### Here is a full example for plugin.json file: 
