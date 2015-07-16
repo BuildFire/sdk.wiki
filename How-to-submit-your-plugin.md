@@ -19,7 +19,7 @@ This article goes through the steps for submitting a plugin that you have create
 #### Potential errors while submitting plugins :
 
 
-1-Incorrect zip file structure 
+##### 1-Incorrect zip file structure 
 * reason : you have to check your folder structure inside the zip file .
 
 * example for the correct folder structure and files :
