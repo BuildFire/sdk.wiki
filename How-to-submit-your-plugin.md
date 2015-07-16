@@ -1,6 +1,6 @@
 This article goes through the steps for submitting a plugin that you have created and getting it distributed widely.
 
-## Steps :
+#### Steps :
   1 - You have to register to our Developer Portal. 
 
   2- When you login you will gain a Development App ID for testing your submitted plugins. 
