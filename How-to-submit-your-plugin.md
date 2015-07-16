@@ -24,7 +24,7 @@ This article goes through the steps for submitting a plugin that you have create
 
 * Example for the correct folder structure and files :
 
-![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png) 
+![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png?q=9) 
 
 
 2-Missing control folder
