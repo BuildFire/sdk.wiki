@@ -31,6 +31,8 @@ This article goes through the steps for submitting a plugin that you have create
 * reason : missing control folder inside the the zip file
 
 3-Missing resource folder
+***
+
 * reason : missing resource folder inside the the zip file
 
 4-Missing image.png in resources folder
