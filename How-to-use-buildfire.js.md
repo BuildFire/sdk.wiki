@@ -26,6 +26,6 @@ use this method to navigate away to a different plugin. This is used commonly in
 Closes out the current plugin and navigates to the Home Plugin
 
 ## `buildfire.js` Properties
-### `buildfire.analytics` see (How to use Analytics)[https://github.com/BuildFire/sdk/wiki/How-to-capture-Analytics-for-your-plugin]
-### `buildfire.datastore` see (How to use Datastore)[https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore]
+### `buildfire.analytics` see [How to use Analytics](https://github.com/BuildFire/sdk/wiki/How-to-capture-Analytics-for-your-plugin)
+### `buildfire.datastore` see [How to use Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore)
 ### `buildfire.imageLib` see How to use Image Library
