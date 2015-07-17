@@ -1,14 +1,14 @@
 # Datastore
-Datastore is a **framework provided in buildfire.js** that allow the plugin developer to save and retrieve simple and complex data. The framework **facilitates CRUD operations** common to all data operations as well as searching, sorting and paging complex data.
+Datastore is a **framework provided in buildfire.js** that allows the plugin developer to save and retrieve simple and complex data. The framework **facilitates CRUD operations** common to all data operations as well as searching, sorting and paging complex data.
 
-This service also takes care of _all server side infrastructure to unburden the developer and app owner for developing the server side components and the costs of running a server_. This service is provided **out of the box at no additional change**.
+This service also takes care of _all server side infrastructure to unburden the developer and app owner for developing the server side components and the costs of running a server_. This service is provided **out of the box at no additional charge**.
 
 The datastore service also handles complex synchronizations between the control and widget. For example, it will **notify the widget when the control has made changes** to the data. It also handles **caching** of data and other performance enhancements.
 
 The use of the **datastore is completely optional**. The developer may choose to communicate with his own custom api. The only **caveat** to keep in mind is when a plugin is in draft mode of live mode (see publish). You can work around this with publish web hooks (see publish web hooks)
 
 ##How to use Datastore
-Every plugin page must import `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `datastore` accesses via **`buildfire.datastore`**
+Every plugin page must import the `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `datastore` accesses via **`buildfire.datastore`**
 
 ***
 
@@ -36,7 +36,7 @@ this method calls the datastore to update **all** plugin data objects that have 
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `callback`: is a function that is called when the status of your save. 
+* `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
 
 *example*
@@ -55,7 +55,7 @@ this method calls the datastore to **insert** a data object. *if an object alrea
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `callback`: is a function that is called when the status of your save. 
+* `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
 
 *example*
@@ -80,7 +80,7 @@ this method calls the datastore to **update** the data object that matches that 
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `callback`: is a function that is called when the status of your save. 
+* `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
 
 *example*
@@ -136,7 +136,7 @@ buildfire.datastore.search( {name:'/Doe/'} , 'contactInfo',function(err,records)
 this method allows you to pass a callback function that is called whenever the control updates data in the datastore. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
 
 *arguments*
-* `callback`: is a function that is called when the status of your save. 
+* `callback`: is a function that is called with the status of your save. 
 `function(event){}`
 
 *example*
