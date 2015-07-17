@@ -12,7 +12,7 @@ Every plugin page must import the `buildfire.js` framework. This exposes the `bu
 
 ***
 
-### `buildfire.datastore.get (tag _[optional]_, callback)`
+### `buildfire.datastore.get (tag <optional>, callback)`
 this method calls the datastore to retrieve plugin data objects in JSON format
 
 *arguments*
@@ -30,7 +30,7 @@ buildfire.datastore.get('main record',function(err,data){
 });
 ```
 ***
-### `buildfire.datastore.save (obj, tag _[optional]_, callback)`
+### `buildfire.datastore.save (obj, tag <optional>, callback)`
 this method calls the datastore to update **all** plugin data objects that have that tag. *if no object is found it will create one*
 
 *arguments*
@@ -49,7 +49,7 @@ buildfire.datastore.save({name:"Daniel Hindi", tel:"555-555-5555"}, 'contactInfo
 });
 ```
 ***
-### `buildfire.datastore.insert (obj, tag _[optional]_, callback)`
+### `buildfire.datastore.insert (obj, tag <optional>, callback)`
 this method calls the datastore to **insert** a data object. *if an object already exists with this tag it will create another record*. Use this method to save multiple records.
 
 *arguments*
@@ -74,7 +74,7 @@ function addContactRecord(contact){
 ```
 
 ***
-### `buildfire.datastore.update(obj, tag _[optional]_, callback)`
+### `buildfire.datastore.update(obj, tag <optional>, callback)`
 this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method up update a single record of many that share the same tag.
 
 *arguments*
@@ -104,7 +104,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 ```
 
 ***
-### `buildfire.datastore.search(options, tag _[optional]_, callback)`
+### `buildfire.datastore.search(options, tag <optional>, callback)`
 this method calls the datastore to **search** through objects that matches that *tag and options criteria*. Use this method up search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
 *arguments*
