@@ -10,4 +10,20 @@ The use of the **datastore is completely optional**. The developer may choose to
 ##How to use Datastore
 Every plugin page must import `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `datastore` accesses via **`buildfire.datastore`**
 
+### `buildfire.datastore.get (tag _[optional]_, callback)`
+this method calls the datastore to retrieve plugin data objects in JSON format
 
+*arguments*
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called when the data is retrieved from the datastore. 
+`function(err,data){}`
+
+*example*
+```
+buildfire.datastore.get('main record',function(err,data){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else
+        alert('got your data ' + JSON.stringify(data) );
+});
+```
