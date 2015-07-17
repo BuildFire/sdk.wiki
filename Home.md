@@ -11,4 +11,4 @@ Plugins are components that are added to a BuildFire app (http://buildfire.com) 
 * How to test your Plugin an emulator
 * How to issue a private license
 * How to sell your plugin in the market place
-* [BuildFire Style Guide](https://github.com/BuildFire/sdk/wiki/BuildFire-Style-Guide)
+* [BuildFire Style Guide](https://github.com/BuildFire/sdk/wiki/BuildFire-Style-Helper-Documentation)
