@@ -10,6 +10,8 @@ The use of the **datastore is completely optional**. The developer may choose to
 ##How to use Datastore
 Every plugin page must import `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `datastore` accesses via **`buildfire.datastore`**
 
+***
+
 ### `buildfire.datastore.get (tag _[optional]_, callback)`
 this method calls the datastore to retrieve plugin data objects in JSON format
 
@@ -27,7 +29,7 @@ buildfire.datastore.get('main record',function(err,data){
         alert('got your data ' + JSON.stringify(data) );
 });
 ```
-
+***
 ### `buildfire.datastore.save (obj, tag _[optional]_, callback)`
 this method calls the datastore to update **all** plugin data objects that have that tag. *if no object is found it will create one*
 
@@ -46,9 +48,9 @@ buildfire.datastore.save({name:"Daniel Hindi", tel:"555-555-5555"}, 'contactInfo
         alert('your data has saved successfully');
 });
 ```
-
+***
 ### `buildfire.datastore.insert (obj, tag _[optional]_, callback)`
-this method calls the datastore to **insert** a data object. *if an object already exists with this tag it will create another record*
+this method calls the datastore to **insert** a data object. *if an object already exists with this tag it will create another record*. Use this method to save multiple records.
 
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
@@ -69,4 +71,37 @@ function addContactRecord(contact){
 
  addContactRecord ( {name:"John Doe", tel:"555-111-1111"} );
  addContactRecord ( {name:"Jane Doe", tel:"555-222-2222"} );
+```
+
+***
+### `buildfire.datastore.update(obj, tag _[optional]_, callback)`
+this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method up update a single record of many that share the same tag.
+
+*arguments*
+* `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called when the status of your save. 
+`function(err,status){}`
+
+*example*
+```
+
+buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,records){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else if ( records.length == 0)
+		alert('no records found');
+	else{
+		var rec = records[0];
+		rec.tel='555-333-3333';
+		buildfire.datastore.update(rec,'contactInfo',function(err, status){
+			if(err)
+				alert('there was a problem saving your data');
+			else
+				alert( rec.name + ' updated tel');
+		})
+	}
+});
+
+
 ```
