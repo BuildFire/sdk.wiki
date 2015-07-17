@@ -85,8 +85,7 @@ this method calls the datastore to **update** the data object that matches that 
 
 *example*
 ```
-
-buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,records){
+buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,records){  // see search below
     if(err)
         alert('there was a problem retrieving your data');
     else if ( records.length == 0)
@@ -102,6 +101,26 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 		})
 	}
 });
+```
 
+***
+### `buildfire.datastore.search(criteria, tag _[optional]_, callback)`
+this method calls the datastore to **search** through objects that matches that *tag and criteria*. Use this method up search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
+*arguments*
+* `criteria`: 
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called when the status of your save. 
+`function(err,records){}`
+
+*example*
+```
+buildfire.datastore.search( {name:'/Doe/'} , 'contactInfo',function(err,records){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else {
+	alert('found ' + records.length + ' record(s)');
+	alert(JSON.strigify(records.length);	
+    }
+});
 ```
