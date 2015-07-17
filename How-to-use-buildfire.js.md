@@ -19,7 +19,7 @@ Just by referencing the file you will exposed to the **`buildfire` singleton obj
 Automatically **additional CSS files are added** to your document. [Bootstrap](http://getbootstrap.com) and environment specific CSS are added into your *control* and *widget* pages. (see [BuildFire-Style-Guide](https://github.com/BuildFire/sdk/wiki/BuildFire-Style-Guide) for additional CSS helpers)
 
 ## `buildfire.js` Methods
-### 'buildfire.navigateTo (pluginId, instanceId, title)'
+### `buildfire.navigateTo (pluginId, instanceId, title)`
 use this method to navigate away to a different plugin. This is used commonly in *Launcher* or *Folder* type plugins. (see Plugin Navigation LINK)
 
 ### `buildfire.navigateHome ()`
