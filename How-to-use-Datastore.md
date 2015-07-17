@@ -104,11 +104,11 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 ```
 
 ***
-### `buildfire.datastore.search(criteria, tag _[optional]_, callback)`
-this method calls the datastore to **search** through objects that matches that *tag and criteria*. Use this method up search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
+### `buildfire.datastore.search(options, tag _[optional]_, callback)`
+this method calls the datastore to **search** through objects that matches that *tag and options criteria*. Use this method up search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
 *arguments*
-* `criteria`: 
+* `options`: 
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the status of your save. 
 `function(err,records){}`
@@ -119,8 +119,30 @@ buildfire.datastore.search( {name:'/Doe/'} , 'contactInfo',function(err,records)
     if(err)
         alert('there was a problem retrieving your data');
     else {
-	alert('found ' + records.length + ' record(s)');
-	alert(JSON.strigify(records.length);	
+	    alert('found ' + records.length + ' record(s)');
+	    alert(JSON.strigify(records.length) );	
     }
 });
 ```
+
+***
+#### Search `Options`
+
+
+
+
+***
+### `buildfire.datastore.onUpdate(callback)`
+this method allows you to pass a callback function that is called whenever the control updates data in the datastore. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
+
+*arguments*
+* `callback`: is a function that is called when the status of your save. 
+`function(event){}`
+
+*example*
+```
+buildfire.datastore.onUpdate(function(event){    
+    alert('data has been updated ' + JSON.strigify(event.obj) );	
+});
+```
+ 
