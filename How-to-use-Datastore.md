@@ -108,14 +108,35 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 this method calls the datastore to **search** through objects that matches that *tag and options criteria*. Use this method up search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
 *arguments*
-* `options`: 
+* `options`: is a JSON object that contains the filter ,sort column and pagination parameters.
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the status of your save. 
 `function(err,records){}`
 
+
+***
+#### Search `Options`
+
+
+* `filter`: take a JSON object and its optional, its a mongodb like filter but you need to add ***__$Data.*** as a prefix for any property you want to filter.
+* `sort` : is a JSON object and its optional and should contain two properties ***field*** which contain the column name and ***desc*** boolean which determine if its descending or ascending.
+* `page` : is number that determine the page that need to retrieve.
+* `pageSize`: is a number of record per page , the max value is ***50***.
+
+
+***
+
+
 *example*
 ```
-buildfire.datastore.search( {name:'/Doe/'} , 'contactInfo',function(err,records){
+var searchOptions={
+"filter":{"$or":[{"__$Data.rank": { "$gt": "600", $lt:"900" }},{"__$Data.name":"Jane Doe"}]},
+"sort":{"field":"rank","desc":true},
+"page":"0",
+"pageSize":"50"
+};
+
+buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
     if(err)
         alert('there was a problem retrieving your data');
     else {
@@ -125,13 +146,6 @@ buildfire.datastore.search( {name:'/Doe/'} , 'contactInfo',function(err,records)
 });
 ```
 
-***
-#### Search `Options`
-
-
-
-
-***
 ### `buildfire.datastore.onUpdate(callback)`
 this method allows you to pass a callback function that is called whenever the control updates data in the datastore. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
 
