@@ -118,7 +118,7 @@ this method calls the datastore to **search** through objects that matches that 
 #### Search `Options`
 
 
-* `filter`: take a JSON object and its optional, its a mongodb like filter but you need to add ***__$Data.*** as a prefix for any property you want to filter.
+* `filter`: take a JSON object and its optional, its a mongodb like filter but you need to add ***$json.*** as a prefix for any property you want to filter.
 * `sort` : is a JSON object and its optional and should contain two properties ***field*** which contain the column name and ***desc*** boolean which determine if its descending or ascending.
 * `page` : is number that determine the page that need to retrieve.
 * `pageSize`: is a number of record per page , the max value is ***50***.
@@ -130,7 +130,7 @@ this method calls the datastore to **search** through objects that matches that 
 *example*
 ```
 var searchOptions={
-"filter":{"$or":[{"__$Data.rank": { "$gt": "600", $lt:"900" }},{"__$Data.name":"Jane Doe"}]},
+"filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"field":"rank","desc":true},
 "page":"0",
 "pageSize":"50"
