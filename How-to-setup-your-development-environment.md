@@ -2,7 +2,7 @@
 [Video Tutorial](https://youtu.be/QwCGWrpGUG4)
 
 # Steps
-1. To get started, sign up for the developer program at [http://developer.buildfire.com]
+1. To get started, sign up for the developer program at [http://developer.buildfire.com](http://developer.buildfire.com)
 2. Click on the resources section on the site to download the SDK or click [here for the zip](https://github.com/BuildFire/sdk/archive/master.zip)
 3. Unzip the SDK in your development folder on your dev machine
 4. Once you have done so, Go back to the developer portal. You should have been issued an App ID that can be used test your plugin. Look in the top right corner of your portal
