@@ -42,6 +42,7 @@ in sdk/plugins/examplePlugin/control/content/index.html
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/imageLibExamplePlugin.png)
 
+
 **Image 2:** Once “Open ImageLib” is clicked, a pop up page will open to your “Media Gallery.” Here the user can select ( by click the file and file will have a blue box around image or icon chosen), add (by clicking “import new files”) and delete files (once your cursor is above the file you can choose to delete). Once the app owner is done selecting a file, he will then click “insert selection.” Insert selection will then call the “callback function” and insert the file as seen in Image 1 shown in the textbox above. 
  
 **Image 2**
