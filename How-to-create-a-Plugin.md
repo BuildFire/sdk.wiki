@@ -1,5 +1,6 @@
 ## Plugins
-* [Video tutorial here](https://youtu.be/ex3bpoQ5ySY)
+* [Video tutorial here](https://youtu.be/ex3bpoQ5ySY) , _first read_ [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
+
 
 ### What is a Plugin?
 Plugins are components that are added to a BuildFire app (http://buildfire.com) to add additional functionality to the platform.
