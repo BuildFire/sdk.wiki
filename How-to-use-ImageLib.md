@@ -1,15 +1,16 @@
-How to use Image Lib
-Description
+# How to use Image Lib
+## Description
 Image library is used to store and save all images in a database.This article goes through the steps for using Image Lib in your plugin.
 To open image Lib, you need to use buildfire:
+```
 	var options = { };
 	var callback=function(error,result){
 //do your magic...
 };
 
 	buildfire.imageLib.showDialog(options, callback);
-
-Options:
+```
+#### Options:
 showIcons {Boolean} Specifies if you want to show the “icons” tab (Default: true)
 showFiles {Boolean} Specifies if you want to show the “my files” tab (Default: true)
 multiSelect {Boolean} allows the user to choose multiple icons and multiple files (Default: true)
