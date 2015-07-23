@@ -18,7 +18,7 @@ Callback:
 it’s a callback function for the selected icons and files.
 	the result will be in this format
 
-	`{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]}`
+	{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]}
 
 Example:
 in sdk/plugins/examplePlugin/control/content/index.html
