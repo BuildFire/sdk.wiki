@@ -35,3 +35,7 @@ The Widget is the part that is rendered on the device. It consumes the configura
 
 
 ![Control Panel](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/Control+Panel.png?v=1)
+
+
+
+# Watch [How to create a plugin tutorial](https://youtu.be/ex3bpoQ5ySY)
