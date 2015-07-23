@@ -25,7 +25,7 @@ in sdk/plugins/examplePlugin/control/content/index.html
 
 **Image 1:** Shows a button called “Open Image Lib,” this button will call the following code to show the image Library:
 
-	`buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, 
+	buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, 
 		function (error, result) {
                 	if (result && result.selectedFiles && result.selectedFiles.length > 0) {
                     	$scope.data.content.bgURL = result.selectedFiles[0];
