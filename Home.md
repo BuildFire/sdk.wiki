@@ -8,6 +8,7 @@ Plugins are components that are added to a BuildFire app (http://buildfire.com) 
 * [How to use the Image Library](https://github.com/BuildFire/sdk/wiki/How-to-use-ImageLib)
 * [How to capture Analytics for your plugin](https://github.com/BuildFire/sdk/wiki/How-to-capture-Analytics-for-your-plugin) 
 * [How to test your Plugin locally](https://github.com/BuildFire/sdk/wiki/How-to-test-your-Plugin-locally)
+* [How to fill in plugin.json](https://github.com/BuildFire/sdk/wiki/How-to-fill-in-plugin.json)
 * How to test your Plugin remotely
 * [How to submit your Plugin](https://github.com/BuildFire/sdk/wiki/How-to-submit-your-plugin)
 * How to test your Plugin an emulator
