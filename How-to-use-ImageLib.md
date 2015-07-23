@@ -5,8 +5,8 @@ To open image Lib, you need to use buildfire:
 ```
 	var options = { };
 	var callback=function(error,result){
-//do your magic...
-};
+		//do your magic...
+	};
 
 	buildfire.imageLib.showDialog(options, callback);
 ```
@@ -17,6 +17,7 @@ multiSelect {Boolean} allows the user to choose multiple icons and multiple file
 Callback:
 it’s a callback function for the selected icons and files.
 	the result will be in this format
+
 	`{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]}`
 
 Example:
@@ -24,10 +25,11 @@ in sdk/plugins/examplePlugin/control/content/index.html
 
 **Image 1:** Shows a button called “Open Image Lib,” this button will call the following code to show the image Library:
 
-`buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, function (error, result) {`
-                `if (result && result.selectedFiles && result.selectedFiles.length > 0) {`
-                    `$scope.data.content.bgURL = result.selectedFiles[0];`
-                    `$scope.$apply();`
+	`buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, 
+		function (error, result) {`
+                	`if (result && result.selectedFiles && result.selectedFiles.length > 0) {`
+                    	`$scope.data.content.bgURL = result.selectedFiles[0];`
+                    	`$scope.$apply();`
                 `}`
             `});`
 
