@@ -1,5 +1,6 @@
 ## Plugins
-* [Video tutorial here](https://youtu.be/ex3bpoQ5ySY) , **FIRST READ** [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
+* [Video tutorial here](https://youtu.be/ex3bpoQ5ySY) 
+* **FIRST READ** [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
 
 
 ### What is a Plugin?
