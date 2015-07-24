@@ -21,7 +21,7 @@ Plugins consists of three major components:
   * Settings
 * the Widget
 * The Resources 
-  * Note :This folder only for default widget icon and default widget image , You can replace those two files if you need to override the default widget Image and default icon Image , Don't add any other files in this folder.
+  * Note :This folder only for default widget icon and default widget image , You can replace those two files if you need to override the default widget Image and default icon Image , **Don't add any other files in this folder any dependencies in that folder it wont be carried over to the app **.
 
 
 #### the Config (plugin.json)
