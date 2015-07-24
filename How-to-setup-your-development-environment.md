@@ -1,5 +1,5 @@
-# Video tutorial
-[Video Tutorial](https://youtu.be/QwCGWrpGUG4)
+# Video tutorial Here
+[Video Tutorial Here](https://youtu.be/QwCGWrpGUG4)
 
 # Steps
 1. To get started, **sign up** for the developer program at [http://developer.buildfire.com](http://developer.buildfire.com)
@@ -14,4 +14,4 @@ Now you can begin developing your plugin in **plugins/myPlugin**.
 * If you choose to change the folder name, make sure to change it in the `scripts/appContext.js` file as well.
 * Make sure you run your local environment as a web application environment and not as static files from the file system.
 
-Click here for to learn how to [create your first plugin](https://github.com/BuildFire/sdk/wiki/How-to-create-a-Plugin)
+**Click here for to learn how to** [create your first plugin](https://github.com/BuildFire/sdk/wiki/How-to-create-a-Plugin)
