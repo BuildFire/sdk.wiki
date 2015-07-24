@@ -3,7 +3,7 @@
 
 
 ### What is a Plugin?
-Plugins are **components that are added to a BuildFire app** (http://buildfire.com) to add additional functionality to the platform.
+Plugins are **components that are added to a BuildFire app** (http://buildfire.com) to **add additional functionality to the platform.**
 
 Plugins are written in HTML and JavaScript with a few restrictions:
 * Plugin files must be written within the __required folder structure__, so that the system can identify and import it correctly
