@@ -37,6 +37,12 @@ the control has 3 sections/__sub folder__ *each of which have their own index.ht
 #### the Widget (folder)
 The Widget is the part that is rendered on the device. It consumes the configuration made from the control and displays the output.
 
+#### the Resources (folder)
+The Resources is the default images which will be used for your widget .
+* image.png : this image file will be used as a default image for your widget which will appear when App Owners installed your plugin in their plugin Manager .
+
+* icon.png : this image file will be used as a default icon for your widget which will appear as an icon for the widget on the emulator and the actual device .
+
 
 ![Control Panel](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/Control+Panel.png?v=1)
 
