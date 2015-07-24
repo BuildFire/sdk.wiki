@@ -11,7 +11,7 @@ Plugins are written in HTML and JavaScript with a few restrictions:
 * Plugin HTML files must import __buildfire.js in the header__ of the document in order to access the platform, context and device
 
 ### Plugin Structure
-![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png)
+![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png?q=9)
 
 Plugins consists of three major components:
 * the Config (plugin.json)
