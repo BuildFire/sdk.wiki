@@ -21,7 +21,7 @@ Plugins consists of three major components:
   * Settings
 * the Widget
 * The Resources 
-   #### Note :This folder only for default widget icon and default widget image , You can replaces those two files if you need to override the default widget Image and default icon Image.
+#### Note :This folder only for default widget icon and default widget image , You can replaces those two files if you need to override the default widget Image and default icon Image.
 
 
 #### the Config (plugin.json)
