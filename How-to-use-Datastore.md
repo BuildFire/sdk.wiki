@@ -160,3 +160,29 @@ buildfire.datastore.onUpdate(function(event){
 });
 ```
  
+### `buildfire.datastore.onRefresh(callback)`
+this method allows you to pass a callback function that is called whenever the app user "pulls down" to refresh the widget. Use this method in the *widget* to be refresh current data and state of the widget
+
+*arguments*
+* `callback`: is a function that is called with the status of your save. 
+`function(event){}`
+
+*example*
+```
+buildfire.datastore.onRefresh(function(){    
+    buildfire.datastore.get(function(err,data){
+        ...
+    });
+});
+```
+
+### `buildfire.datastore.disableRefresh()`
+this method allows you to disable the feature "pulls down" to refresh on the widget.
+
+*arguments*
+none
+
+*example*
+```
+buildfire.datastore.disableRefresh();
+```
