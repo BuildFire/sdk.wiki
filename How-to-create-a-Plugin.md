@@ -43,6 +43,8 @@ The Resources is the default images which will be used for your widget .
 
 * icon.png : this image file will be used as a default icon for your widget which will appear as an icon for the widget on the emulator and the actual device .
 
+ * Note :This folder only for default widget icon and default widget image , You can replace those two files if you need to override the default widget Image and default icon Image , **Don't add any other files in this folder any dependencies in this folder it wont be carried over to the app.**
+
 
 ![Control Panel](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/Control+Panel.png?v=1)
 
