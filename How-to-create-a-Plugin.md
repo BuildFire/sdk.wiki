@@ -1,6 +1,7 @@
 ## Plugins
 * [Video tutorial here](https://youtu.be/ex3bpoQ5ySY) 
-* **FIRST READ** [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
+
+**FIRST READ** [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
 
 
 ### What is a Plugin?
@@ -14,7 +15,7 @@ Plugins are written in **HTML and JavaScript** with a **few restrictions**:
 ### Plugin Structure
 ![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/structure.png?q=9)
 
-### **Plugins consists of **four major components**:
+### **Plugins consists of four major components:**
 * **the Config** (`plugin.json`)
 * **the Control**
   * Context
