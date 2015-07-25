@@ -74,11 +74,14 @@ function addContactRecord(contact){
 ```
 
 ***
-### `buildfire.datastore.update(obj, tag <optional>, callback)`
+### `buildfire.datastore.update(id,obj, tag <optional>, callback)`
 this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method up update a single record of many that share the same tag.
 
 *arguments*
-* `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
+* `id` : is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
+* `obj`: can be one of two options 
+    1. The JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
+    2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the datastore to influence certain properties only
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
