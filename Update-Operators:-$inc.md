@@ -17,7 +17,7 @@ Use of the `$inc` operator on a field with a null value will generate an error.
 
 `$inc` is an atomic operation within a single document.
 
-Example
+## Example
 
 Consider a collection products with the following document:
 ```
