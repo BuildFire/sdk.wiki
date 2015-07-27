@@ -1,6 +1,6 @@
 ## How to capture Analytics for your plugin ##
 
-BuildFire provides a way for developers to track plugin views and user actions with minimal setup so they can retrieve all these analytical data later.
+BuildFire provides a way for developers to **track plugin views and user actions** with minimal setup so they can retrieve all these analytical data later.
 
 These events will be sent to our **analytics server** and then forwarded to the developer [segment.io](https://segment.io/) account which will be set by the developer. [Our Intergration](https://segment.io/integrations) with [segment.io](https://segment.io/), will **allows developers to receive events** at any of the endpoints supported by [segment.io](https://segment.io/).
 
