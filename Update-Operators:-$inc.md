@@ -32,7 +32,7 @@ Consider a collection products with the following document:
   }
 }
 ```
-The following `update()` operation uses the `$inc` operator to decrease the quantity field by 1 (i.e. increase by -1) and increase the "metrics.orders" field by 1:
+The following `update()` operation uses the `$inc` operator to decrease the quantity field by 1 (i.e. increase by -1) and increase the "metrics.totalSold" field by 1:
 ```
 buildfire.datastore.update(
    { id: 123 },
