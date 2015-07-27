@@ -23,7 +23,8 @@ To open image Lib, you need to use buildfire:
 	`{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]`}
 
 Example:
-in `sdk/plugins/examplePlugin/control/content/index.html`
+
+ `sdk/plugins/examplePlugin/control/content/index.html`
 
 **Image 1:** Shows a button called **“Open Image Lib,”** this button will call the following code to show the image Library:
 
