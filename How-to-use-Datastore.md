@@ -50,19 +50,20 @@ buildfire.datastore.save({name:"Daniel Hindi", tel:"555-555-5555"}, 'contactInfo
 });
 ```
 ***
-### `buildfire.datastore.insert (obj, tag <optional>, callback)`
-this method calls the datastore to **insert** a data object. *if an object already exists with this tag it will create another record*. Use this method to save multiple records.
+### `buildfire.datastore.insert (obj, tag <optional>,checkDuplicate , callback)`
+this method calls the datastore to **insert** a data object. *if an object already exists with this tag and checkDuplicate is false it will create another record otherwise a duplicate entry error will return *. Use this method to save multiple records.
 
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `checkDuplicate`: is a Boolean flag ,if true it will prevent insert duplicate records if false it will allow duplicate 
 * `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
 
 *example*
 ```
 function addContactRecord(contact){
-	buildfire.datastore.insert(contact, 'contactInfo',function(err,data){
+	buildfire.datastore.insert(contact, 'contactInfo',false,function(err,data){
 		if(err)
 			alert('there was a problem saving your data');
 		else
@@ -72,6 +73,31 @@ function addContactRecord(contact){
 
  addContactRecord ( {name:"John Doe", tel:"555-111-1111"} );
  addContactRecord ( {name:"Jane Doe", tel:"555-222-2222"} );
+```
+
+***
+### `buildfire.datastore.bulkInsert (obj, tag <optional>  , callback)`
+this method calls the datastore to **bulkInsert** a data object. *if an object already exists with this tag it*. Use this method to save multiple records with single API call.
+
+*arguments*
+* `obj`: is the JSON array you'd like saved. 
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called with the status of your save. 
+`function(err,status){}`
+
+*example*
+```
+//contacts is an array of objects
+function addContactRecord(contacts){
+	buildfire.datastore.bulkInsert(contacts, 'contactInfo',function(err,data){
+		if(err)
+			alert('there was a problem saving your data');
+		else
+			alert( contact.name + ' saved successfully');
+	});
+};
+
+ addContactRecord ( [{name:"John Doe", tel:"555-111-1111"},{name:"John Doe", tel:"555-222-2222"}] );
 ```
 
 ***
