@@ -1,8 +1,8 @@
 ## How to use the WYSIWYG editor ##
 
-The WYSIWYG ("What You See Is What You Get") editor allows users to add rich formatted text and images in the app widget the same way it appears on the plugin content.
+The **WYSIWYG** ("What You See Is What You Get") editor allows users to **add rich formatted text and images** in the app widget the same way it appears on the plugin content.
 
-BuildFire provides direct access to the [TinyMCE](http://www.tinymce.com/) WYSIWYG editor library which you can use as follows:
+BuildFire provides **direct access** to the [TinyMCE](http://www.tinymce.com/) WYSIWYG editor library which you can use as follows:
 
 >
 In these examples you can use the BuildFire datastore to persist the content and load it in the widget as explained in [How to use the Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore).
@@ -16,12 +16,12 @@ In **_content\index.html_**:
 	<script src="../../../../scripts/tinymce/tinymce.min.js"></script>
 	<script src="../../../../scripts/tinymce/ui-tinymce.js"></script>
 
-2- Add to the html a textarea with attribute 'ui-tinymce'.
+2- Add to the html a textarea with attribute `ui-tinymce`.
 
 	<textarea id="text" ui-tinymce ng-model="data.content.your_model_property" ></textarea>
 
 	
-3- Make sure that 'ui.tinymce' is included in your module definition.
+3- Make sure that `ui.tinymce` is included in your module definition.
 
 	angular.module('textPlugin', ['ui.tinymce']);
 	
@@ -30,17 +30,17 @@ In **_content\index.html_**:
 
 In **_widget\index.html_**:
 
-5- Add the angular strict contextual escaping service ($sce) in your controller
+5- Add the angular strict contextual escaping service (`$sce`) in your controller
 
     var textPluginApp = angular.module('textPlugin', []);
     textPluginApp.controller('textPluginCtrl', ['$scope', '$sce', function ($scope, $sce) {
 
 
-6- Add a container div with the 'ng-bind-html' attribute set to your model property
+6- Add a container div with the `ng-bind-html` attribute set to your model property
 
 	<div ng-bind-html="data.content.your_model_property"></div>
 
-7- Retrieve the model and Assign your model property with the angular trustAsHtml function
+7- Retrieve the model and assign your model property with the angular `trustAsHtml` function
 
 	$scope.data.content.your_model_property = $sce.trustAsHtml($scope.data.content.your_model_property);
 	
