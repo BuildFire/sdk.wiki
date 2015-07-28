@@ -148,7 +148,7 @@ this method calls the datastore to **search** through objects that matches that 
 #### Search `Options`
 
 
-* `filter`: take a JSON object and its optional, its a mongodb like filter but you need to add ***$json.*** as a prefix for any property you want to filter.
+* `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/BuildFire/sdk/wiki/Search-Operators) 
 * `sort` : is a JSON object and its optional and should contain two properties ***field*** which contain the column name and ***desc*** boolean which determine if its descending or ascending.
 * `page` : is number that determine the page that need to retrieve.
 * `pageSize`: is a number of record per page , the max value is ***50***.
