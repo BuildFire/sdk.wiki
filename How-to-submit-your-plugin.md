@@ -120,8 +120,7 @@ Example for the correct folder structure and files :
 `"languages" : ["en" , "fr"]`
 
 #### Here is a full example for `plugin.json` file: 
-
-````{`
+```{`
   `"author":"Daniel Hindi"`
   `,"pluginName":"Example Plugin"`
   `,"pluginDescription":"This is a simple test plugin"`
@@ -142,4 +141,4 @@ Example for the correct folder structure and files :
   `},`
   `"features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],`
   `"languages" : ["en" , "fr"]`
-`}````
+`}```
