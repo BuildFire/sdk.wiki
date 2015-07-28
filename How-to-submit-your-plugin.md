@@ -57,36 +57,38 @@ Example for the correct folder structure and files :
 **9-Missing control property in `plugin.json`**
 * Reason : missing control property inside the `plugin.json`
 * Missing the following code in `plugin.json`
-    `,"control":{`
-    `"content":{`
-    `"enabled":true`
-    `}`
- `, "design":{`
-   `"enabled":true`
- `}`
- `, "settings":{`
-   `"enabled":false`
- `}`
-`}`
+
+         `,"control":{`
+         `"content":{`
+         `"enabled":true`
+         `}`
+      `, "design":{`
+        `"enabled":true`
+      `}`
+      `, "settings":{`
+        `"enabled":false`
+      `}`
+     `}`
 
 
 **10-Missing content folder in control folder**
 * Reason : missing content folder inside the control folder and the property for content folder is enabled in the `plugin.json` file .
 * You can enable or disable the content from the following code in `plugin.json`.
-`"control":{`
- `"content":{`
-   `"enabled":true`
- `}`
+
+     `"control":{`
+      `"content":{`
+        `"enabled":true`
+      `}`
 
 **11-Missing design folder in control folder**
 * Reason : missing design folder inside the control folder and the property for design folder is enabled in the `plugin.json` file .
 * You can enable or disable the design from the following code in `plugin.json`.
 
-`"control":{`
- `"design":{`
-   `"enabled":true`
- `}`
-
+    ` "control":{ `
+       `"design":{ `
+        `"enabled":true `
+        `}`
+ 
 **12-Missing settings folder in control folde**r
 * Reason : missing settings folder inside the control folder and the property for settings folder is enabled in the `plugin.json` file.
 * You can enable or disable the settings from the following code in `plugin.json`.
