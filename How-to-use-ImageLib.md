@@ -69,19 +69,39 @@ Because users may upload large high resolution images to the image server, it ma
     * `height` int,optional, specifies the height to resize the image to
 
 *result*
+
 returns a new url referencing the new resized image source
 
 *example*
 ```
-var newUrl = buildfire.imageLib.showDialog('https://www.google.com/images/srpr/logo11w.png', {width:400});
+var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', {width:400});
 ```
 
 ```
-var newUrl = buildfire.imageLib.showDialog('https://www.google.com/images/srpr/logo11w.png', {width:400,height:500});
+var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', {width:400,height:500});
 ```
 
 ```
-var newUrl = buildfire.imageLib.showDialog('https://www.google.com/images/srpr/logo11w.png', {height:500});
+var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', {height:500});
 ```
 
 
+***
+
+### `buildfire.imageLib.cropImage(url, options);`
+Because users may upload large high resolution images to the image server, it may be necessary to crop the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to crop it do download a smaller, properly sized image.
+
+*arguments*
+* `url' this is a url of any standard image given from the image lib or any other accessible source
+* `options`
+    * `width` int, specifies the width to crop the image to
+    * `height` int,specifies the height to crop the image to
+
+*result*
+
+returns a new url referencing the new cropped image source
+
+*example*
+```
+var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', {width:400,height:400});
+```
