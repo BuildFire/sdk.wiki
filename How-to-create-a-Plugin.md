@@ -34,12 +34,12 @@ Plugins are written in **HTML and JavaScript** with a **few restrictions**:
 
 ***
 ### `plugin.json`
-## 1. the Config (`plugin.json`)
+### 1. the Config (`plugin.json`)
 The configuration of each plugin is placed in a file on the root of the plugin called __`plugin.json`__. This `JSON` file consists of all the settings the plugin requires
 
 ***
 ### `index.html`
-## 2. the Control (folder)
+### 2. the Control (folder)
 The **Control** is the part of the code that is added to the App Control Panel to help configure your plugin
 the control has 3 sections/sub folder *each of which have their own `index.html` start page*:
 * content
@@ -48,12 +48,12 @@ the control has 3 sections/sub folder *each of which have their own `index.html`
 
 ***
 ### `index.html`
-## 3. the Widget (folder)
+### 3. the Widget (folder)
 The **Widget** is the part that is rendered on the device. It **consumes the configuration** made from the control and displays the output.
 
 ***
 ### `image.png/icon.png`
-## 4. the Resources (folder)
+### 4. the Resources (folder)
 The **Resources** is the **default images** which will be used for your **widget**.
 * `image.png`: this image file will be used as a **default image** for your widget which will appear when App Owners install your plugin in their plugin Manager .
 
