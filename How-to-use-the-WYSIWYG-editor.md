@@ -1,5 +1,3 @@
-## How to use the WYSIWYG editor ##
-
 The **WYSIWYG** ("What You See Is What You Get") editor allows users to **add rich formatted text and images** in the app widget the same way it appears on the plugin content.
 
 BuildFire provides **direct access** to the [TinyMCE](http://www.tinymce.com/) WYSIWYG editor library which you can use as follows:
