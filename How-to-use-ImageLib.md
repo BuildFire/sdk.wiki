@@ -2,7 +2,7 @@
 Image library is used **to store and manipulate images on the BuildFire image server.** This article goes through the steps for using Image Lib in your plugin.
 
 ### `buildfire.imageLib.showDialog(options, callback);`
-To open image Lib, you need to use buildfire.
+This builtin dialog helps the user upload, reuse and manage his images. To open image Lib, you need to use buildfire.
 
 *arguments*
 * `options`
@@ -55,3 +55,33 @@ To open image Lib, you need to use buildfire.
 **Image 2**
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/imageLibPopup.png)
+
+
+***
+
+### `buildfire.imageLib.resizeImage(url, options);`
+Because users may upload large high resolution images to the image server, it may be necessary to resize the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to resize it do download a smaller, properly sized image.
+
+*arguments*
+* `url' this is a url of any standard image given from the image lib or any other accessible source
+* `options`
+    * `width` int,optional, specifies the width to resize the image to
+    * `height` int,optional, specifies the height to resize the image to
+
+*result*
+returns a new url referencing the new resized image source
+
+*example*
+```
+var newUrl = buildfire.imageLib.showDialog('https://www.google.com/images/srpr/logo11w.png', {width:400});
+```
+
+```
+var newUrl = buildfire.imageLib.showDialog('https://www.google.com/images/srpr/logo11w.png', {width:400,height:500});
+```
+
+```
+var newUrl = buildfire.imageLib.showDialog('https://www.google.com/images/srpr/logo11w.png', {height:500});
+```
+
+
