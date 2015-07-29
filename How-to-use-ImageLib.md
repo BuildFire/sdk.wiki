@@ -10,13 +10,13 @@ To open image Lib, you need to use buildfire.
     * `showFiles` {bool}: Specifies if you want to show the “my files” tab (Default: true)
     * `multiSelect` {bool}: allows the user to choose multiple icons and multiple files (Default: true)
 
-**Callback**: it’s a callback function for the selected icons and files.
+* `callback` it’s a callback function for the selected icons and files.
 	the result will be in this format
 
 	`{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]`}
 
 
-
+*example*
 ```
 	var options = { };
 	var callback=function(error,result){
@@ -26,7 +26,7 @@ To open image Lib, you need to use buildfire.
 	buildfire.imageLib.showDialog(options, callback);
 ```
 
-Example:
+*sample*
 
  `sdk/plugins/examplePlugin/control/content/index.html`
 
