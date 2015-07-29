@@ -1,7 +1,22 @@
-# How to use Image Lib
-## Description
-Image library is used **to store and save all images in a database.** This article goes through the steps for using Image Lib in your plugin.
-To open image Lib, you need to use buildfire:
+# Description
+Image library is used **to store and manipulate images on the BuildFire image server.** This article goes through the steps for using Image Lib in your plugin.
+
+### `buildfire.imageLib.showDialog(options, callback);`
+To open image Lib, you need to use buildfire.
+
+*arguments*
+* `options`
+    * `showIcons` {bool}: Specifies if you want to show the “icons” tab (Default: true)
+    * `showFiles` {bool}: Specifies if you want to show the “my files” tab (Default: true)
+    * `multiSelect` {bool}: allows the user to choose multiple icons and multiple files (Default: true)
+
+**Callback**: it’s a callback function for the selected icons and files.
+	the result will be in this format
+
+	`{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]`}
+
+
+
 ```
 	var options = { };
 	var callback=function(error,result){
@@ -10,17 +25,6 @@ To open image Lib, you need to use buildfire:
 
 	buildfire.imageLib.showDialog(options, callback);
 ```
-#### Options:
-**showIcons** {Boolean}: Specifies if you want to show the “icons” tab (Default: true)
-
-**showFiles** {Boolean}: Specifies if you want to show the “my files” tab (Default: true)
-
-**multiSelect** {Boolean}: allows the user to choose multiple icons and multiple files (Default: true)
-
-**Callback**: it’s a callback function for the selected icons and files.
-	the result will be in this format
-
-	`{selectedFiles:[url1,url2,...], selectedIcons:[icon1, icon2,...]`}
 
 Example:
 
