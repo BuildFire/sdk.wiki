@@ -30,6 +30,8 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 
  `sdk/plugins/examplePlugin/control/content/index.html`
 
+***
+
 **Image 1:** Shows a button called **“Open Image Lib,”** this button will call the following code to show the image Library:
 
        `buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, `
@@ -49,8 +51,9 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/imageLibExamplePlugin.png)
 
+***
 	
-**Image 2:** Once **“Open ImageLib”** is clicked, a pop up page will open to your **“Media Gallery.”** Here the user can _select_ ( by click the file and file will have a blue box around image or icon chosen), _add_ (by clicking “import new files”) and _delete files_ (once your cursor is above the file you can choose to delete). Once the app owner is done selecting a file, he will then click **“insert selection.”** Insert selection will then call the **“callback function”** and **insert the file as seen in Image 1** shown in the textbox above. 
+**Image 2:** Once **“Open ImageLib”** is clicked, a pop up page will open to your **“Media Gallery.”** Here the user can _select_ ( when you click on file it have a blue box around image or icon chosen), _add_ (by clicking “import new files”) and _delete files_ (once your cursor is above the file you can choose to delete). Once the app owner is done selecting a file, he will then click **“insert selection.”** Insert selection will then call the **“callback function”** and **insert the file as seen in Image 1** shown in the textbox above. 
  
 **Image 2**
 
@@ -63,7 +66,7 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 Because users may upload large high resolution images to the image server, it may be necessary to resize the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to resize it do download a smaller, properly sized image.
 
 *arguments*
-* `url' this is a url of any standard image given from the image lib or any other accessible source
+* `url` this is a url of any standard image given from the image lib or any other accessible source
 * `options`
     * `width` int,optional, specifies the width to resize the image to
     * `height` int,optional, specifies the height to resize the image to
@@ -92,7 +95,7 @@ var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/
 Because users may upload large high resolution images to the image server, it may be necessary to crop the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to crop it do download a smaller, properly sized image.
 
 *arguments*
-* `url' this is a url of any standard image given from the image lib or any other accessible source
+* `url` this is a url of any standard image given from the image lib or any other accessible source
 * `options`
     * `width` int, specifies the width to crop the image to
     * `height` int,specifies the height to crop the image to
