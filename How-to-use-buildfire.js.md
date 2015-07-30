@@ -38,6 +38,17 @@ Closes out the current plugin and **navigates to the Home Plugin.**
 
 ***
 
+### `buildfire.appearance.setHeaderVisibility(value)`
+
+Use this to hide and show the Header in the Control Panel - Control section. Use this in your control content, 
+![Header](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/header.png)
+
+*areguments*
+* `value` (bool) 'true'/'false'
+*example*
+`buildfire.appearance.setHeaderVisibility(false);`
+
+***
 
 ## `buildfire.js` Properties
 ### `buildfire.analytics` see [How to use Analytics](https://github.com/BuildFire/sdk/wiki/How-to-capture-Analytics-for-your-plugin)
