@@ -13,10 +13,12 @@ This article goes through the **steps for submitting a plugin** that you have cr
 
 6. Once uploaded, you will see your submitted plugin in your **Plugin Manager**.
 
-
+***
 
 #### Plugin Manager
 ![file system](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/PluginManager1.png)
+
+***
 
 #### Potential errors while submitting plugins :
 
