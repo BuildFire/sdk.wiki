@@ -5,9 +5,11 @@ BuildFire provides **direct access** to the [TinyMCE](http://www.tinymce.com/) W
 >
 In these examples you can use the BuildFire datastore to persist the content and load it in the widget as explained in [How to use the Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore).
 
+***
+
 ### Using Angular: ###
 
-In **_content\index.html_**:
+###`content\index.html`
 
 1- Add the following script tags to the head tag assuming the path for your control is `plugins\[your plugin]\control\content\index.html`.
 
@@ -26,15 +28,15 @@ In **_content\index.html_**:
 4- Save your model to the BuildFire datastore or your own remote location when editing is complete.
 
 
-In **_widget\index.html_**:
+###`widget\index.html`
 
-5- Add the angular strict contextual escaping service (`$sce`) in your controller
+1- Add the angular strict contextual escaping service (`$sce`) in your controller
 
     var textPluginApp = angular.module('textPlugin', []);
     textPluginApp.controller('textPluginCtrl', ['$scope', '$sce', function ($scope, $sce) {
 
 
-6- Add a container div with the `ng-bind-html` attribute set to your model property
+2- Add a container div with the `ng-bind-html` attribute set to your model property
 
 	<div ng-bind-html="data.content.your_model_property"></div>
 
@@ -48,7 +50,7 @@ For more advanced usage please refer to the angular directive [ui-tinymce](https
 
 ### Using Javascript: ###
 
-In **_content\index.html_**:
+###`content\index.html`
 
 1- Add the following script tags to the head assuming the path for your control is `plugins\[your plugin]\control\content\index.html`.
 
@@ -64,13 +66,13 @@ In **_content\index.html_**:
 	
 4- Use `tinymce.activeEditor.getContent()` to get the content to save at the BuildFire datastore or your own remote location when editing is complete.
 	
-In **_widget\index.html_**:
+###`widget\index.html`
 
-5- Add a container div.
+1- Add a container div.
 
 	<div id="my_container_div"></div>
 
-6- Retrieve the content and assign it to the inner html of the div.
+2- Retrieve the content and assign it to the inner html of the div.
 
 	document.getElementById("my_container_div").innerHTML = data.content.your_model_property;
 
