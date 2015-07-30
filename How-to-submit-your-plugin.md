@@ -24,7 +24,7 @@ This article goes through the **steps for submitting a plugin** that you have cr
 
 
 **1-Incorrect zip file structure**
-* Reason : you have to check your folder structure inside the zip file .
+* _Reason_ : you have to check your folder structure inside the zip file .
 
 Example for the correct folder structure and files :
 
@@ -32,32 +32,32 @@ Example for the correct folder structure and files :
 
 
 **2-Missing control folder**
-* Reason : missing control folder inside the the zip file
+* _Reason_ : missing control folder inside the the zip file
 
 **3-Missing resource folder**
-* Reason : missing resource folder inside the the zip file
+* _Reason_ : missing resource folder inside the the zip file
 
 **4-Missing `image.png` in resources folder**
-* Reason : missing `image.png` file inside the resources folder , please pay attention to the image format should be `.png`
+* _Reason_ : missing `image.png` file inside the resources folder , please pay attention to the image format should be `.png`
 
 
 **5-Missing `icon.png` in resources folder**
-* Reason : missing `image.png` file inside the resources folder , please pay attention to the image format should be `.png`
+* _Reason_ : missing `image.png` file inside the resources folder , please pay attention to the image format should be `.png`
 
 **6-Missing `plugin.json` file**
 * reason : missing `plugin.json` file inside the main folder.
 
 **7-Invalid `plugin.json` file format**
-* Reason : the content of `plugin.json` file is incorrect `json` format .
+* _Reason_ : the content of `plugin.json` file is incorrect `json` format .
 
 **8-Missing widget folder**
-* Reason : missing widget folder inside the main folder.
+* _Reason_ : missing widget folder inside the main folder.
 * Missing the following code in `plugin.json`
 `"widget":{`
 `}`
 
 **9-Missing control property in `plugin.json`**
-* Reason : missing control property inside the `plugin.json`
+* _Reason_ : missing control property inside the `plugin.json`
 * Missing the following code in `plugin.json`
 
          `,"control":{`
@@ -74,7 +74,7 @@ Example for the correct folder structure and files :
 
 
 **10-Missing content folder in control folder**
-* Reason : missing content folder inside the control folder and the property for content folder is enabled in the `plugin.json` file .
+* _Reason_ : missing content folder inside the control folder and the property for content folder is enabled in the `plugin.json` file .
 * You can enable or disable the content from the following code in `plugin.json`.
 
      `"control":{`
@@ -83,7 +83,7 @@ Example for the correct folder structure and files :
       `}`
 
 **11-Missing design folder in control folder**
-* Reason : missing design folder inside the control folder and the property for design folder is enabled in the `plugin.json` file .
+* _Reason_ : missing design folder inside the control folder and the property for design folder is enabled in the `plugin.json` file .
 * You can enable or disable the design from the following code in `plugin.json`.
 
     ` "control":{ `
@@ -92,7 +92,7 @@ Example for the correct folder structure and files :
         `}`
  
 **12-Missing settings folder in control folde**r
-* Reason : missing settings folder inside the control folder and the property for settings folder is enabled in the `plugin.json` file.
+* _Reason_ : missing settings folder inside the control folder and the property for settings folder is enabled in the `plugin.json` file.
 * You can enable or disable the settings from the following code in `plugin.json`.
 
 `"control":{`
@@ -102,24 +102,24 @@ Example for the correct folder structure and files :
 
 
 **13-Missing `pluginName` property in `plugin.json`**
-* Reason : missing `pluginName` property in `plugin.json`.
+* _Reason_ : missing `pluginName` property in `plugin.json`.
 * Missing the following code in `plugin.json` 
 `"`pluginName`":"Example Plugin"`
 
 **14-Missing `pluginDescription` property in `plugin.json`**
-* Reason : missing `pluginDescription` property in `plugin.json`
+* _Reason_ : missing `pluginDescription` property in `plugin.json`
 * Missing the following code in `plugin.json` 
 " `pluginDescription` ":"This is a simple test plugin"
 
 
 **15-Missing features array property in `plugin.json`**
-* Reason : missing features property in `plugin.json` and it should be an array .
+* _Reason_ : missing features property in `plugin.json` and it should be an array .
 * Missing the following code in `plugin.json` 
 `"features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}]`
 
 
 **16-Missing features languages property in `plugin.json`**
-* Reason : missing languages property in `plugin.json` and it should be an array of objects .
+* _Reason_ : missing languages property in `plugin.json` and it should be an array of objects .
 * Missing the following code in `plugin.json` 
 `"languages" : ["en" , "fr"]`
 
