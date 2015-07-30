@@ -1,6 +1,8 @@
 # Video tutorial Here
 [Video Tutorial Here](https://youtu.be/QwCGWrpGUG4)
 
+***
+
 # Steps
 1. To get started, **sign up** for the developer program at [http://developer.buildfire.com](http://developer.buildfire.com)
 2. Click on the **resources section** on the site to **download the SDK** or click [here for the zip](https://github.com/BuildFire/sdk/archive/master.zip)
@@ -9,6 +11,8 @@
 5. **Open the SDK folder** then navigate to `scripts/appContext.js` and change the App ID in `window.appContext.currentApp`
 
 Now you can begin developing your plugin in **plugins/myPlugin**.
+
+***
 
 ##Keep in mind
 * If you choose to change the folder name, make sure to change it in the `scripts/appContext.js` file as well.
