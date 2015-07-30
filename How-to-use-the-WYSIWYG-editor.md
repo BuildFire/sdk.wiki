@@ -7,7 +7,7 @@ In these examples you can use the BuildFire datastore to persist the content and
 
 ***
 
-### Using Angular: ###
+## Using Angular: 
 
 ###`content\index.html`
 
@@ -40,7 +40,7 @@ In these examples you can use the BuildFire datastore to persist the content and
 
 	<div ng-bind-html="data.content.your_model_property"></div>
 
-7- Retrieve the model and assign your model property with the angular `trustAsHtml` function
+3- Retrieve the model and assign your model property with the angular `trustAsHtml` function
 
 	$scope.data.content.your_model_property = $sce.trustAsHtml($scope.data.content.your_model_property);
 	
@@ -48,7 +48,7 @@ For more advanced usage please refer to the angular directive [ui-tinymce](https
 
 ***
 
-### Using Javascript: ###
+##Using Javascript: 
 
 ###`content\index.html`
 
