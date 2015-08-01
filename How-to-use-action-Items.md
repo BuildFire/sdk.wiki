@@ -19,8 +19,7 @@ This function will be used in the control. This will popup a dialog for the App 
 This is to be used on the widget side. it will take a previously saved actionItem and execute it. If its a link it will open a browser, if its a tel it will call a phone number ...etc
 
 *arguments*
-* `actionItem` previously saved action item you'd like to execute
-callback is a function that is called when the execution is complete.
+* `actionItem` previously saved action item you'd like to execute.
 
 * `callback` is a function that is called when the execution is complete.
 
