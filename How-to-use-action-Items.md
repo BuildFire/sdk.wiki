@@ -12,6 +12,14 @@ This function will be used in the control. This will popup a dialog for the App 
 
 * `callback` function that will be called when the action item dialog is completed
 
+* Here is an example for an action item object which returned after filling the dialog : 
+
+`"title: "build fire",
+"url": "https://www.facebook.com/buildfireapps",
+action: "linkToWeb",
+openIn: "browser",
+actionName: "Link to Web Content"`
+
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
 
 ### `buildfire.actionItems.execute(actionItem,callback)`
@@ -22,6 +30,5 @@ This is to be used on the widget side. it will take a previously saved actionIte
 * `actionItem` previously saved action item you'd like to execute.
 
 * `callback` is a function that is called when the execution is complete.
-
 
 
