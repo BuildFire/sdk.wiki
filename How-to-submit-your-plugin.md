@@ -158,25 +158,27 @@ _Reason_
 ***
 
 #### Here is a full example for `plugin.json` file: 
-       ```{`
-         `"author":"Daniel Hindi"`
-         `,"pluginName":"Example Plugin"`
-         `,"pluginDescription":"This is a simple test plugin"`
-         `,"supportEmail":"support@buildfire.com"`
-         `,"control":{`
-           `"content":{`
-             `"enabled":true`
-           `}`
-           `, "design":{`
-              `"enabled":true`
-           `}`
-           `, "settings":{`
-             `"enabled":false`
-           `}`
-         `}`
-         `,"widget":{`
+```
+{
+  "author":"Daniel Hindi"
+  ,"pluginName":"Example Plugin"
+  ,"pluginDescription":"This is a simple test plugin"
+  ,"supportEmail":"support@buildfire.com"
+  ,"control":{
+    "content":{
+      "enabled":true
+    }
+    , "design":{
+      "enabled":true
+    }
+    , "settings":{
+      "enabled":false
+    }
+  }
+  ,"widget":{
 
-         `},`
-         `"features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],`
-         `"languages" : ["en" , "fr"]`
-       `}```
+  },
+  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
+  "languages" : ["en" , "fr"]
+}
+```
