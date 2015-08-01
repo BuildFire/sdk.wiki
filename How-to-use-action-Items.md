@@ -14,11 +14,13 @@ This function will be used in the control. This will popup a dialog for the App 
 
 * Here is an example for an action item object which returned after filling the dialog : 
 
-`"title: "build fire",
+```
+"title: "build fire",
 "url": "https://www.facebook.com/buildfireapps",
 action: "linkToWeb",
 openIn: "browser",
-actionName: "Link to Web Content"`
+actionName: "Link to Web Content"
+```
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
 
