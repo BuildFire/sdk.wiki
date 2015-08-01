@@ -12,6 +12,7 @@ This function will be used in the control. This will popup a dialog for the App 
 
 * `callback` function that will be called when the action item dialog is completed
 
+![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
 
 ### `buildfire.actionItems.execute(actionItem,callback)`
 
