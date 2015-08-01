@@ -6,7 +6,7 @@ This function will be used in the control. This will popup a dialog for the App 
 
 *arguments*
 * `options`
-    * `showIcons` {bool}: Specifies if you want to show the “icons” tab (Default: false)
+    * `showIcon` {bool}: Specifies if you want to show the “icon” (Default: false)
 
 * `actionItem` this is an optional parameter that allows you to pass a previously saved actionItem that the user would like to edit
 
