@@ -4,7 +4,7 @@
 ***
 
 ##How to use notifications
-*  you need to use buildfire:
+You need to use buildfire:
 
 ### **`         var options={};`**
 ###  	 **`buildfire.notifications.alert(options, callback);`**
