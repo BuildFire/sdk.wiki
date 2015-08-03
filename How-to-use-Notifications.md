@@ -1,5 +1,5 @@
 #Notifications
-**Buildfire Notifications** is used to serve the notifications in the app. This article goes through the steps for using _notifications_ in your plugin.
+**Buildfire Notifications** is used to serve the notifications in the app. App Notifications are short free-form messages you can send to people using your app to reengage them. They are one of the most effective ways to communicate important events, invites from friends or actions people need to take. You use app notifications to send these messages to people who have authorized your app. This article goes through the steps for using _notifications_ in your plugin.
 
 ***
 
