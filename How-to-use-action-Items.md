@@ -1,7 +1,10 @@
 # Description
-Action Items is an object that represent an action to take. Could be a link to open in a browser, could be a telephone number to call or sms, could be an address to navigate to. The details of the objects shouldnt concern you all you need to do is save it in your datastore and when its time to execute an item just call 
+**Action Items** is an object that represent an **action to take**. This could be a link to open in a browser, could be a telephone number to call or sms, and/or could be an address to navigate to. The details of these objects shouldn't concern you. All you need to do is **save it in your datastore** and when it's time to execute an item just call (`callback`). 
+
+***
 
 ### `buildfire.actionItems.showDialog (actionItem <optional> , options <optional> , callback)`
+
 This function will be used in the control. This will popup a dialog for the App Owner to create an Action Item.
 
 *arguments*
@@ -12,7 +15,7 @@ This function will be used in the control. This will popup a dialog for the App 
 
 * `callback` function that will be called when the action item dialog is completed
 
-* Here is an example for an action item object which returned after filling the dialog : 
+Here is an example for an action item object which returned after filling the dialog : 
 
 ```
 title: "build fire",
@@ -24,20 +27,24 @@ actionName: "Link to Web Content"
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
 
+***
+
 ### `buildfire.actionItems.execute(actionItem,callback)`
 
-This is to be used on the widget side. it will take a previously saved actionItem and execute it. If its a link it will open a browser, if its a tel it will call a phone number ...etc
+This is to be used on the widget side. It will take a previously saved `actionItem` and execute it. If its a link it will open in a browser, if its a telephone number it will call that phone number, etc ...
 
-*arguments*
+_arguments_
 * `actionItem` previously saved action item you'd like to execute.
 
 * `callback` is a function that is called when the execution is complete.
 
+***
+
 ### `buildfire.actionItems.list(actionItems,options,callback)`
 
-This is to be used on the widget side. it will take an array of previously saved actionItems and list them in a standard popup.
+This is to be used on the widget side. It will take an array of previously saved `actionItems` and list them in a standard popup.
 
-*arguments*
+_arguments_
 * `actionItems` array of previously saved action items you'd like to list.
 
 * `options` optional options object that allows you to change some behavior such as:
@@ -46,5 +53,3 @@ executeItem default true that will automatically execute after user selects an i
       * `callback arguments`
          * `error` if an error occurred .
          * `actionItem` the selected actionItem from the list.
-
-
