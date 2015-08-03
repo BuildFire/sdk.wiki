@@ -131,6 +131,37 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 		})
 	}
 });
+
+```
+
+***
+### `buildfire.datastore.delete(id,obj, tag <optional>, callback)`
+this method calls the datastore to **delete** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method up update a single record of many that share the same tag.
+
+*arguments*
+* `id` : is the id number issued to your object that you are attempting to delete. Should be retrieved initially from the `get` call  
+
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called with the status of your save. 
+`function(err,status){}`
+
+*example*
+```
+buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,records){  // see search below
+    if(err)
+        alert('there was a problem retrieving your data');
+    else if ( records.length == 0)
+		alert('no records found');
+	else{
+		var rec = records[0];
+		buildfire.datastore.delete(rec.id,'contactInfo',function(err, status){
+			if(err)
+				alert('there was a problem deleteing your data');
+			else
+				alert( ' record deleted');
+		})
+	}
+});
 ```
 
 ***
