@@ -17,21 +17,21 @@
 
 _options_:
 
-`message`: Dialog message. (String)
+* `message`: Dialog message. (String)
 
-`title`: Dialog title. (String) (Optional, defaults to Alert)
+* `title`: Dialog title. (String) (Optional, defaults to Alert)
 
-`buttonName`: Button name. (String) (Optional, defaults to OK)
+* `buttonName`: Button name. (String) (Optional, defaults to OK)
 
 
 ### **`buildfire.notifications.confirm(options, callback)`**
 _options_:
 
-`message`: Dialog message. (String)
+* `message`: Dialog message. (String)
 
-`title`: Dialog title. (String) (Optional, defaults to Confirm)
+* `title`: Dialog title. (String) (Optional, defaults to Confirm)
 
-`buttonLabels`: Array of strings specifying button labels. (Array) (Optional, defaults to [OK,Cancel])
+* `buttonLabels`: Array of strings specifying button labels. (Array) (Optional, defaults to [OK,Cancel])
 
 
 ### **`buildfire.notifications.prompt(options, callback)`**
