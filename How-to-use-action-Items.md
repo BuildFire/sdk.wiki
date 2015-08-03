@@ -43,8 +43,8 @@ This is to be used on the widget side. it will take an array of previously saved
 * `options` optional options object that allows you to change some behavior such as:
 executeItem default true that will automatically execute after user selects an item
    * `callback` is a function that is called when the list/execution is complete. 
-   * `callback arguments`
-   * `error` if an error occurred .
-   * `actionItem` the selected actionItem from the list.
+      * `callback arguments`
+      * `error` if an error occurred .
+      * `actionItem` the selected actionItem from the list.
 
 
