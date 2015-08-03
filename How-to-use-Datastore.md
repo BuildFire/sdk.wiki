@@ -232,11 +232,20 @@ this method allows you to pass a callback function that is called whenever the c
 * `callback`: is a function that is called with the status of your save. 
 `function(event){}`
 
+
+*return*
+* returns an object that allows you to clear the listener.
+    * `clear` a function that allows you to stop listening to the event
+
 *example*
 ```
-buildfire.datastore.onUpdate(function(event){    
+var e = buildfire.datastore.onUpdate(function(event){    
     alert('data has been updated ' + JSON.strigify(event.obj) );	
 });
+
+// when you want to stop listening
+e.clear();
+
 ```
  
 ### `buildfire.datastore.onRefresh(callback)`
