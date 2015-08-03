@@ -12,12 +12,12 @@ Every plugin page must import the `buildfire.js` framework. This exposes the `bu
 
 ***
 
-### `buildfire.datastore.get (tag <optional>, id <optional>, callback)`
+### `buildfire.datastore.get ( id <optional>, tag <optional>, callback)`
 this method calls the datastore to retrieve plugin data objects in JSON format
 
 *arguments*
-* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `id`: is an optional argument that you use to specify a particular object to get
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the data is retrieved from the datastore. 
 `function(err,data){}`
 
