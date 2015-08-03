@@ -17,4 +17,5 @@ Plugins are components that are added to a BuildFire app (http://buildfire.com) 
 * [How to use Notifications](https://github.com/BuildFire/sdk/wiki/How-to-use-Notifications)
 * How to issue a private license
 * How to sell your plugin in the market place
+* [Data Modifying Operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators)
 * [BuildFire Style Guide](https://github.com/BuildFire/sdk/wiki/BuildFire-Style-Helper-Documentation)
