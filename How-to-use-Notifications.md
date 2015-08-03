@@ -1,5 +1,3 @@
-##How to use Notifications
-
 #Description
 Buildfire Notifications is used to serve the notifications in the app.This article goes through the steps for using Notifications in your plugin.
 
