@@ -3,6 +3,8 @@
 
 ***
 
+##How to use an Action Item
+
 ### `buildfire.actionItems.showDialog (actionItem <optional> , options <optional> , callback)`
 
 This function will be used in the control. This will popup a dialog for the App Owner to create an Action Item.
