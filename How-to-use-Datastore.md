@@ -12,11 +12,10 @@ Every plugin page must import the `buildfire.js` framework. This exposes the `bu
 
 ***
 
-### `buildfire.datastore.get ( id <optional>, tag <optional>, callback)`
+### `buildfire.datastore.get ( tag <optional>, callback)`
 this method calls the datastore to retrieve plugin data objects in JSON format
 
 *arguments*
-* `id`: is an optional argument that you use to specify a particular object to get
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the data is retrieved from the datastore. 
 `function(err,data){}`
@@ -24,6 +23,25 @@ this method calls the datastore to retrieve plugin data objects in JSON format
 *example*
 ```
 buildfire.datastore.get('main record',function(err,data){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else
+        alert('got your data ' + JSON.stringify(data) );
+});
+```
+***
+### `buildfire.datastore.getById ( id , tag <optional>, callback)`
+this method calls the datastore to retrieve plugin data objects in JSON format
+
+*arguments*
+* `id`: is used to specify a particular object to get
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called when the data is retrieved from the datastore. 
+`function(err,data){}`
+
+*example*
+```
+buildfire.datastore.get( '55bfa813032868a0115c5f98','main record',function(err,data){
     if(err)
         alert('there was a problem retrieving your data');
     else
