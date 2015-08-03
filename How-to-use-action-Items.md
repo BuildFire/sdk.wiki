@@ -1,5 +1,5 @@
 # Action Items
-**Action Items** is an object that represent an **action to take**. This could be a link to open in a browser, could be a telephone number to call or sms, and/or could be an address to navigate to. The details of these objects shouldn't concern you. All you need to do is **save it in your datastore** and when it's time to execute an item just call (`callback`). 
+**Action Items** is an object that represent an **action to take**. This could be a link to open in a browser, could be a telephone number to call or sms, and/or could be an address to navigate to. The details of these objects shouldn't concern you. All you need to do is **save it in your datastore** and when it's time to execute an item just call `buildfire.actionItems.execute(actionItem,callback)` 
 
 ***
 
