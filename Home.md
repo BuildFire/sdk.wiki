@@ -19,4 +19,5 @@ Plugins are components that are added to a BuildFire app (http://buildfire.com) 
 * How to sell your plugin in the market place
 * [Data Modifying Operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators)
 * [Search Operators](https://github.com/BuildFire/sdk/wiki/Search-Operators)
+* [Update Operators: $inc](https://github.com/BuildFire/sdk/wiki/Update-Operators:-$inc)
 * [BuildFire Style Guide](https://github.com/BuildFire/sdk/wiki/BuildFire-Style-Helper-Documentation)
