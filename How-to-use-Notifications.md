@@ -6,14 +6,14 @@
 ##How to use notifications
 *  you need to use buildfire:
 
-# **`         var options={};`**
-#  	 **`buildfire.notifications.alert(options, callback);`**
+### **`         var options={};`**
+###  	 **`buildfire.notifications.alert(options, callback);`**
 
 ***
 
 ##Methods:	
 
-# **`buildfire.notifications.alert(options, callback)`**
+### **`buildfire.notifications.alert(options, callback)`**
 
 _options_:
 
@@ -24,7 +24,7 @@ _options_:
 `buttonName`: Button name. (String) (Optional, defaults to OK)
 
 
-# **`buildfire.notifications.confirm(options, callback)`**
+### **`buildfire.notifications.confirm(options, callback)`**
 _options_:
 
 `message`: Dialog message. (String)
@@ -34,7 +34,7 @@ _options_:
 `buttonLabels`: Array of strings specifying button labels. (Array) (Optional, defaults to [OK,Cancel])
 
 
-# **`buildfire.notifications.prompt(options, callback)`**
+### **`buildfire.notifications.prompt(options, callback)`**
 
 _options_:
 
@@ -47,14 +47,14 @@ _options_:
 * `defaultTex`t: Default textbox input value (String) (Optional, Default: empty string)
 
 
-# **`buildfire.notifications.beep(options, callback)`**
+### **`buildfire.notifications.beep(options, callback)`**
 
 _options_:
 
 * `times`: The number of times to repeat the beep. (Number)
 
 
-# **` buildfire.notifications.vibrate(options, callback)`**
+### **` buildfire.notifications.vibrate(options, callback)`**
 
 _options_:
 
