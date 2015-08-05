@@ -42,7 +42,7 @@ title: "Send Email",
 subject : "action Item Test"
 body : "We are testing action Item send Email"
 email: "support@buildfire.com",
-action: "sendSMS",
+action: "sendEmail",
 actionName: "Send an Email"
 ```
 
