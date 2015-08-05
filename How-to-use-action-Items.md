@@ -17,9 +17,9 @@ This function will be used in the control. This will popup a dialog for the App 
 
 * `callback` function that will be called when the action item dialog is completed
 
-Here is an example for an action items object which returned after filling the dialog : 
+Here is an example for action items objects which returned after filling the dialog : 
 
-*linkToWeb
+* linkToWeb
 ```
 title: "build fire",
 url: "https://www.facebook.com/buildfireapps",
