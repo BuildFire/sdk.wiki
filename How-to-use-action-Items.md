@@ -17,15 +17,33 @@ This function will be used in the control. This will popup a dialog for the App 
 
 * `callback` function that will be called when the action item dialog is completed
 
-Here is an example for action items objects which returned after filling the dialog : 
+Here are examples for each action item objects which returned after filling the dialog : 
 
 * linkToWeb
 ```
 title: "build fire",
 url: "https://www.facebook.com/buildfireapps",
 action: "linkToWeb",
-openIn: "browser",
+openIn: "_blank" or "_system",
 actionName: "Link to Web Content"
+```
+
+* linkToApp
+```
+title: "Places widget",
+url: "buildfire://Places/123",
+action: "linkToApp",
+actionName: "Link to App Content"
+```
+
+* sendEmail
+```
+title: "Send Email",
+subject : "action Item Test"
+body : "We are testing action Item send Email"
+email: "support@buildfire.com",
+action: "sendSMS",
+actionName: "Send an Email"
 ```
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
