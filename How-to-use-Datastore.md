@@ -120,7 +120,7 @@ function addContactRecord(contacts){
 
 ***
 ### `buildfire.datastore.update(id,obj, tag <optional>, callback)`
-this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method up update a single record of many that share the same tag.
+this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method to update a single record.
 
 *arguments*
 * `id` : is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
@@ -154,7 +154,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 
 ***
 ### `buildfire.datastore.delete(id,obj, tag <optional>, callback)`
-this method calls the datastore to **delete** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method up update a single record of many that share the same tag.
+this method calls the datastore to **delete** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*.
 
 *arguments*
 * `id` : is the id number issued to your object that you are attempting to delete. Should be retrieved initially from the `get` call  
@@ -184,7 +184,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 
 ***
 ### `buildfire.datastore.search(options, tag <optional>, callback)`
-this method calls the datastore to **search** through objects that matches that *tag and options criteria*. Use this method up search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
+this method calls the datastore to **search** through objects that matches that *tag and options criteria*. Use this method to search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
 *arguments*
 * `options`: is a JSON object that contains the filter ,sort column and pagination parameters.
