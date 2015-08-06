@@ -4,6 +4,7 @@ Use this property to navigate to other plugins, home or even an external web pag
 ### `buildfire.navigateTo (pluginId, instanceId, title)`
 Use this method to **navigate away to a different plugin**. This is used commonly in **Launcher or Folder type plugins.** (see Plugin Navigation LINK)
 
+***
 ### `buildfire.navigateHome ()`
 Closes out the current plugin and **navigates to the Home Plugin.**
 
