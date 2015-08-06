@@ -1,4 +1,4 @@
-# `buildfire.appearance)`
+# `buildfire.appearance`
 Use this property to modify the appearance of the plugin and sometimes the surrounding platform
 
 ### `buildfire.appearance.setHeaderVisibility(value)`
