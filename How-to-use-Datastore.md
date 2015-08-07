@@ -41,7 +41,7 @@ this method calls the datastore to retrieve plugin data objects in JSON format
 
 *example*
 ```
-buildfire.datastore.get( '55bfa813032868a0115c5f98','main record',function(err,data){
+buildfire.datastore.getById( '55bfa813032868a0115c5f98','main record',function(err,data){
     if(err)
         alert('there was a problem retrieving your data');
     else
