@@ -153,7 +153,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 ```
 
 ***
-### `buildfire.datastore.delete(id,obj, tag <optional>, callback)`
+### `buildfire.datastore.delete(id, tag <optional>, callback)`
 this method calls the datastore to **delete** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*.
 
 *arguments*
