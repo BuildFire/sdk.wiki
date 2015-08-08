@@ -1,0 +1,1 @@
+buildfire.messaging.sendMessageToControl('Hello Im the widget');
