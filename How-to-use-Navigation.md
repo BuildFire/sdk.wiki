@@ -1,7 +1,7 @@
-# `buildfire.navigation`
+# `buildfire.navigation.navigation`
 Use this property to navigate to other plugins, home or even an external web page
 
-### `buildfire.navigateTo (pluginId, instanceId, title)`
+### `buildfire.navigation.navigateTo (pluginId, instanceId, title)`
 Use this method to **navigate away to a different plugin**. This is used commonly in **Launcher or Folder type plugins.** 
 
 * arguments *
@@ -10,14 +10,14 @@ Use this method to **navigate away to a different plugin**. This is used commonl
 * `titel` the title that should show up in the title bar once the plugin is loaded
 
 ***
-### `buildfire.navigateHome ()`
+### `buildfire.navigation.navigateHome ()`
 Closes out the current plugin and **navigates to the Home Plugin.**
 
 
 ***
 
 
-### `buildfire.openWindow: function(url,target,callback)`
+### `buildfire.navigation.openWindow: function(url,target,callback)`
 
 Use this to open a web page in the app browser or in the system browser 
 
@@ -29,6 +29,6 @@ Use this to open a web page in the app browser or in the system browser
 * `callback` a function that gets called when the window closes
 
 *example*
-`buildfire.openWindow('http://google.com','_system');`
+`buildfire.navigation.openWindow('http://google.com','_system');`
 
 ***
