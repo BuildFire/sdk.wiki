@@ -199,9 +199,15 @@ this method calls the datastore to **search** through objects that matches that 
 
 * `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/BuildFire/sdk/wiki/Search-Operators) 
 * `sort` : is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
-* `page` : is number that determine the page that need to retrieve.
-* `pageSize`: is a number of record per page , the max value is ***50***.
 
+ ***and for pagination you can either use:***
+
+* `page` : is number that determine the page that need to retrieve.
+* `pageSize`: is a number of record per page , the max value is ***20***.
+
+ ***Or use:***
+* `skip` : is number of record that you need to skip.
+* `limit`: is a number of record for this call, the max value is ***20***.
 
 ***
 
@@ -212,7 +218,25 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "page":"0",
-"pageSize":"50"
+"pageSize":"10"
+};
+
+buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else {
+	    alert('found ' + records.length + ' record(s)');
+	    alert(JSON.strigify(records.length) );	
+    }
+});
+```
+
+```
+var searchOptions={
+"filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
+"sort":{"rank":1 , "lastName":-1 },
+"skip":"20",
+"limit":"10"
 };
 
 buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
