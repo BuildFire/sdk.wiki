@@ -212,7 +212,7 @@ this method calls the datastore to **search** through objects that matches that 
 ***
 
 
-*example*
+*example 1*
 ```
 var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
@@ -231,6 +231,7 @@ buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
 });
 ```
 
+*example 2*
 ```
 var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
