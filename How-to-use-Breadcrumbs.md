@@ -1,0 +1,46 @@
+## How to use Breadcrumbs ##
+
+Breadcrumbs keep track of user navigation between different plugins and inside a plugin.
+
+You can add to breadcrumbs inside your plugin to give the user the ability to navigate back to any breadcrumb you added.
+
+***
+
+### Pushing to Breadcrumbs: ###
+
+You can push to breadcrumbs using the history **push function:**
+
+###`buildfire.history.push([label],[options obj]);`
+
+_arguments:_
+
+1. `[label]`: The label for the breadcrumb
+
+2. `[options obj]`: Options object where you can pass in data that is needed to take the user back to the view when breadcrumb is clicked (optional)
+
+_example:_
+
+`buildfire.history.push('2014 Top 10', { elementToShow: '#2014Top10' });`
+ 
+***
+
+
+### Handling Breadcrumb Pops: ###
+
+When the user click on the breadcrumb that would cause the breadcrumb to pop along with any subsequent breadcrumbs.
+
+You should capture that event using the **onPop function:**
+###`buildfire.history.onPop([callback]);`
+
+_arguments:_
+
+`[callback]`: Your callback function to call passing the breadcrumb object.
+
+
+	
+_example:_
+
+	buildfire.history.onPop(function(breadcrumb) {
+		// Show / Hide views
+		document.getElementById(breadcrumb.options.elementToShow).style.display = "block";
+	});
