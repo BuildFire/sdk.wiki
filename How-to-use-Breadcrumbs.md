@@ -1,10 +1,12 @@
-## How to use Breadcrumbs ##
+# Breadcrumbs 
 
-Breadcrumbs keep track of user navigation between different plugins and inside a plugin.
+Breadcrumbs **keep track of user navigation** between different plugins and inside a plugin.
 
-You can add to breadcrumbs inside your plugin to give the user the ability to navigate back to any breadcrumb you added.
+You can add to breadcrumbs inside your plugin to **give the user the ability to navigate back to any breadcrumb** you added.
 
 ***
+# How to use Breadcrumbs
+
 
 ### Pushing to Breadcrumbs: ###
 
@@ -27,7 +29,7 @@ _example:_
 
 ### Handling Breadcrumb Pops: ###
 
-When the user click on the breadcrumb that would cause the breadcrumb to pop along with any subsequent breadcrumbs.
+When the user clicks on the breadcrumb, that would cause the breadcrumb to pop along with any subsequent breadcrumb.
 
 You should capture that event using the **onPop function:**
 ###`buildfire.history.onPop([callback]);`
