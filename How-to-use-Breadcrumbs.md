@@ -5,7 +5,7 @@ Breadcrumbs **keep track of user navigation** between different plugins and insi
 You can add to breadcrumbs inside your plugin to **give the user the ability to navigate back to any breadcrumb** you added.
 
 ***
-# How to use Breadcrumbs
+## How to use Breadcrumbs
 
 
 ### Pushing to Breadcrumbs: ###
