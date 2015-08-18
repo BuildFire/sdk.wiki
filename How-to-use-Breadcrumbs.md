@@ -16,9 +16,9 @@ You can push to breadcrumbs using the history **push function:**
 
 _arguments:_
 
-1. `[label]`: The label for the breadcrumb
+*  `[label]`: The label for the breadcrumb
 
-2. `[options obj]`: Options object where you can pass in data that is needed to take the user back to the view when breadcrumb is clicked (optional)
+*  `[options obj]`: Options object where you can pass in data that is needed to take the user back to the view when breadcrumb is clicked (optional)
 
 _example:_
 
@@ -36,7 +36,7 @@ You should capture that event using the **onPop function:**
 
 _arguments:_
 
-`[callback]`: Your callback function to call passing the breadcrumb object.
+* `[callback]`: Your callback function to call passing the breadcrumb object.
 
 
 	
