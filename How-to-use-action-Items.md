@@ -71,35 +71,35 @@ address :"1 Market Street, San Francisco, CA, United States"
 action: "navigateToAddress"
 ```
 
-*linkToSocialGoogle
+* linkToSocialGoogle
 ```
 title: "Link to google",
 url: "https://plus.google.com/+Buildfireapps"
 action: "linkToSocialGoogle"
 ```
 
-*linkToSocialInstagram
+* linkToSocialInstagram
 ```
 title: "Link to instagram",
 url:"https://instagram.com/google/?hl=en",
 action: "linkToSocialInstagram"
 ```
 
-*linkToSocialLinkedIn
+* linkToSocialLinkedIn
 ```
 title: "Link to LinkedIn",
 url:"https://www.linkedin.com/company/buildfire",
 action: "linkToSocialLinkedIn"
 ```
 
-*linkToSocialFaceBook
+* linkToSocialFaceBook
 ```
 title: "Link to Facebook",
 url:"https://www.facebook.com/buildfireapps",
 action: "linkToSocialFacebook"
 ```
 
-*linkToSocialTwitter
+* linkToSocialTwitter
 ```
 title: "Link to Twitter",
 url:"https://twitter.com/buildfire",
