@@ -44,6 +44,68 @@ email: "support@buildfire.com",
 action: "sendEmail"
 ```
 
+* sendSMS
+```
+title: "Send SMS",
+subject : "action Item SMS Example"
+body : "We are testing action Item send SMS"
+phoneNumber: "+1-541-754-3010",
+action: "sendSMS"
+```
+
+* navigateToAddress
+```
+title: "Navigate to address title",
+lat: "37.7944988",
+lng: "-122.3947446",
+address :"1 Market Street, San Francisco, CA, United States"
+action: "navigateToAddress"
+```
+
+* navigateToAddress
+```
+title: "Navigate to address title",
+lat: "37.7944988",
+lng: "-122.3947446",
+address :"1 Market Street, San Francisco, CA, United States"
+action: "navigateToAddress"
+```
+
+*linkToSocialGoogle
+```
+title: "Link to google",
+url: "https://plus.google.com/+Buildfireapps"
+action: "linkToSocialGoogle"
+```
+
+*linkToSocialInstagram
+```
+title: "Link to instagram",
+url:"https://instagram.com/google/?hl=en",
+action: "linkToSocialInstagram"
+```
+
+*linkToSocialLinkedIn
+```
+title: "Link to LinkedIn",
+url:"https://www.linkedin.com/company/buildfire",
+action: "linkToSocialLinkedIn"
+```
+
+*linkToSocialFaceBook
+```
+title: "Link to Facebook",
+url:"https://www.facebook.com/buildfireapps",
+action: "linkToSocialFacebook"
+```
+
+*linkToSocialTwitter
+```
+title: "Link to Twitter",
+url:"https://twitter.com/buildfire",
+action: "linkToSocialTwitter"
+```
+
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
 
 ***
