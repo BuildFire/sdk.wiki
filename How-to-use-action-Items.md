@@ -25,16 +25,14 @@ Here are examples for each action item objects which returned after filling the 
 title: "build fire",
 url: "https://www.facebook.com/buildfireapps",
 action: "linkToWeb",
-openIn: "_blank" or "_system",
-actionName: "Link to Web Content"
+openIn: "_blank" or "_system"
 ```
 
 * linkToApp
 ```
 title: "Places widget",
 url: "buildfire://Places/123",
-action: "linkToApp",
-actionName: "Link to App Content"
+action: "linkToApp"
 ```
 
 * sendEmail
@@ -43,8 +41,7 @@ title: "Send Email",
 subject : "action Item Test"
 body : "We are testing action Item send Email"
 email: "support@buildfire.com",
-action: "sendEmail",
-actionName: "Send an Email"
+action: "sendEmail"
 ```
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/actionItemDialog.png)
