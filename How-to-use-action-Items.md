@@ -12,6 +12,7 @@ This function will be used in the control. This will popup a dialog for the App 
 *arguments*
 * `options`
     * `showIcon` {bool}: Specifies if you want to show the “icon” (Default: false)
+    * `allowNoAction` {bool}: Specifies if you want Allow no action as action type , this will be used in case you need the action Item to return the title and icon Url only , most probably you can use it for Carousel .
 
 * `actionItem` this is an optional parameter that allows you to pass a previously saved actionItem that the user would like to edit
 
