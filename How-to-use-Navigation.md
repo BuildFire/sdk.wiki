@@ -32,3 +32,47 @@ Use this to open a web page in the app browser or in the system browser
 `buildfire.navigation.openWindow('http://google.com','_system');`
 
 ***
+
+
+### `buildfire.navigation.onBackButtonClick: function()`
+
+This handler will be called when the user clicks on the back button on the title bar or hits the back button on their phone (if applicable). You can override this handler to modify they behavior within your own plugin. 
+
+
+*example*
+```
+var goBack = buildfire.navigation.onBackButtonClick ;
+buildfire.navigation.onBackButtonClick = function(){
+    // check to see if details div is visible
+    var div = document.getElementById('divDetails');
+    if (div.style.display != 'none'){
+        //this means the details div is visible so when 
+        //the user clicks the back button hide it
+        div.style.display ='none';
+    }
+    else{
+        // this means they are at the root of the plugin so assume default behavior
+        goBack();
+    }
+}
+```
+
+***
+
+### `buildfire.navigation.restoreBackButtonClick: function()`
+
+This function will restore the original functionality of `buildfire.navigation.onBackButtonClick` if it was overridden.
+
+
+*example*
+```
+// override handler
+buildfire.navigation.onBackButtonClick = function(){
+    // .. do something
+}
+
+// bring back original functionality
+buildfire.navigation.restoreBackButtonClick();
+```
+
+***
