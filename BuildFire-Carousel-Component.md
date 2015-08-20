@@ -45,3 +45,32 @@ https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/control/con
 
 
 ## The Viewer
+Typically used on the widget side to display the carousel images and handle the click and action of the images.
+
+![Viewer](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/carousel_viewer.png)
+
+### Requirements
+```
+      <!-- CSS -->
+    <link href="../../../scripts/owlCarousel/owlCarousel.css" rel="stylesheet" />
+	
+    <!-- JS -->
+    <script src="../../../scripts/buildfire.js"></script>
+    <script src="../../../scripts/jquery/jquery-1.11.2.min.js"></script>
+    <script type="text/javascript" src="../../../scripts/owlCarousel/owlCarousel.js"></script>
+    <script src="../../../scripts/buildfire/components/carousel/carousel.js"></script>
+```
+
+### Example
+https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/widget/index.html
+
+### Constructor
+`var viewer = new buildfire.components.carousel.viewer([selector],[items optional]);`
+* `selector` typical css selection string to identify the containing element
+* `items` loads any previously saved items. items are of type `actionItem` see [Action Items](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items)
+
+### Methods
+* `viewer.init`: a secondary method outside of the constructor to initialize the component
+* `viewer.loadItems(items, appendItems)` use this method to load the carousel with new items or pass `true` in `appendItems` to append items to the existing list
+* `viewer.append`: allows you to append a single item or multiple items at once. Items are of type `actionItem` see [Action Items](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items)
+
