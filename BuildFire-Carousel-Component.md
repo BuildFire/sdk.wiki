@@ -38,4 +38,10 @@ https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/control/con
 * `editor.clear`: use this method to clear out all your items form the carousel
 
 ### Handlers
-* `editor.onAddItems` a handler that is overridable 
+* `editor.onAddItems(items)` an overridable handler that is called when an item is added
+* `editor.onDeleteItem(item)` an overridable handler that is called when an item is deleted
+* `editor.onItemChange(item)` an overridable handler that is called when an item is changed
+* `editor.onOrderChange(item, oldIndex, newIndex)` an overridable handler that is called when an item is changed
+
+
+## The Viewer
