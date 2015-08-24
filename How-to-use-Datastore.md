@@ -199,6 +199,8 @@ this method calls the datastore to **search** through objects that matches that 
 
 * `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/BuildFire/sdk/wiki/Search-Operators) 
 * `sort` : is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
+* `fields` : is a JSON Array and its optional and should contain the fields name that you'd like to return it back in the result
+
 
  ***and for pagination you can either use:***
 
@@ -217,6 +219,7 @@ this method calls the datastore to **search** through objects that matches that 
 var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
+"fields":["rank","lastName"],
 "page":"0",
 "pageSize":"10"
 };
@@ -236,6 +239,7 @@ buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
 var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
+"fields":["rank","lastName"],
 "skip":"20",
 "limit":"10"
 };
