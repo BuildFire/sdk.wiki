@@ -11,3 +11,6 @@
 * pluginDescription : a short and meaningful description for your plugin
   * Example : 
    ` "pluginDescription":"This is a simple Event Calendar plugin" `
+* supportEmail : support Email for your plugin
+  * Example : 
+   ` "supportEmail":"support@buildfire.com" `
