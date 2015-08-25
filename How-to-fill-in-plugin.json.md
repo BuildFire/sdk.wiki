@@ -2,9 +2,9 @@
 
 ## Config File Elements: 
 
-* author : the Developer/Author name for the plugin.
+* author (**Required**) : the Developer/Author name for the plugin.
    * Example : 
-   ` "author":"Harry Potter" ` **Required**
+   ` "author":"Harry Potter" ` 
 
 * pluginName : the name for your plugin.
  * Example : 
