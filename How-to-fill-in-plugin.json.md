@@ -1,25 +1,36 @@
-* Plugin.JSON: This file is meant to configure the related preferences for your plugin .
+# Plugin.JSON
+ 
+Plugin.JSON: This file is meant to configure the related preferences for your plugin.
 
-## Config File Elements: 
+***
 
-* author (**Required**) : the Developer/Author name for the plugin.
-   * Example : 
+## How to fill in `plugin.json`
+
+### Config File Elements: 
+
+* `author` (**required**) : the developer/author's name for the plugin.
+
+    _example_ : 
    ` "author":"Harry Potter" ` 
 
-* pluginName (**Required**) : the name for the plugin.
- * Example : 
+* `pluginName` (**required**) : the name for the plugin.
+
+   _example_ : 
    ` "pluginName":"Event Calendar" `
 
-* pluginDescription (**Required**) : a short and meaningful description for your plugin .
-  * Example : 
+* `pluginDescription` (**required**) : a short and meaningful description for your plugin .
+
+   _example_ : 
    ` "pluginDescription":"This is a simple Event Calendar plugin" `
 
-* supportEmail (**Required**) : The support Email for the plugin which will be used by App Owners for reporting bugs or suggestions .
-  * Example : 
+* `supportEmail` (**required**) : the support email for the plugin which will be used by App Owners for reporting bugs or suggestions.
+
+   _example_ : 
    ` "supportEmail":"support@buildfire.com" `
 
-* control (**Required**) : this Element will be used to enable/disable the plugin major components which is   Control,Design,Settings
-  * Example : 
+* `control` (**required**) : this element will be used to enable/disable the plugin major components which is   **Control, Design, Settings**
+
+   _example_ : 
   ```
     "control":{
     "content":{
@@ -34,14 +45,18 @@
   }
 ```
 
-* features: The supported features for your plugin .
-  * Example : 
+* `features`: the supported features for your plugin.
+
+   _example_ : 
    ` "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}] `
 
-* languages: The supported languages for your plugin
-  * Example : 
+* `languages`: the supported languages for your plugin
+
+   _example_ : 
    ` "languages" : ["en" , "fr"] `
-  * Note : You must use the abbreviation for the language .
+  * _Note_ : you **must use** the abbreviation for the language.
+
+***
 
 ## Here is a full example for plugin.json file : 
 ```
