@@ -1,6 +1,6 @@
 # Plugin.JSON
  
-Plugin.JSON: This file is meant to configure the related preferences for your plugin.
+This file is meant to configure the related preferences for your plugin.
 
 ***
 
