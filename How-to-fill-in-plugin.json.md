@@ -14,3 +14,18 @@
 * supportEmail : support Email for your plugin
   * Example : 
    ` "supportEmail":"support@buildfire.com" `
+* control : this Element will be used to enable/disable the plugin major components which is   Control,Design,Settings
+  * Example : 
+  ```
+    "control":{
+    "content":{
+      "enabled":true
+    }
+    , "design":{
+      "enabled":true
+    }
+    , "settings":{
+      "enabled":false
+    }
+  }
+```
