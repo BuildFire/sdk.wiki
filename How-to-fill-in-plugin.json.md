@@ -29,6 +29,13 @@
     }
   }
 ```
+
+* features: The supported features for your plugin
+  * Example : 
+   ` "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}] `
+
 * languages: The supported languages for your plugin
   * Example : 
    ` "languages" : ["en" , "fr"] `
+
+
