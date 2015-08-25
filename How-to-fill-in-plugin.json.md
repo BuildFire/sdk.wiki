@@ -4,10 +4,10 @@
 
 * author : the Developer/Author name for the plugin.
    * Example : 
-   ``` "author":"Harry Potter" ```
+   ` "author":"Harry Potter" `
 * pluginName : the name for your plugin.
  * Example : 
-   ``` "pluginName":"Event Calendar" `
+   ` "pluginName":"Event Calendar" `
 * pluginDescription : a short and meaningful description for your plugin
   * Example : 
-   ``` "pluginDescription":"This is a simple Event Calendar plugin" `
+   ` "pluginDescription":"This is a simple Event Calendar plugin" `
