@@ -4,4 +4,4 @@ How to fill in plugin.json
 
 Config File Elements: 
 
-** author : the developer/author name for the plugin .
+**author : the developer/author name for the plugin .
