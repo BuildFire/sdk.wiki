@@ -4,7 +4,7 @@
 
 * author : the Developer/Author name for the plugin.
    * Example : 
-   ` "author":"Harry Potter" `
+   ` "author":"Harry Potter" ` Required
 * pluginName : the name for your plugin.
  * Example : 
    ` "pluginName":"Event Calendar" `
@@ -29,3 +29,6 @@
     }
   }
 ```
+* languages: The supported languages for your plugin
+  * Example : 
+   ` "languages" : ["en" , "fr"] `
