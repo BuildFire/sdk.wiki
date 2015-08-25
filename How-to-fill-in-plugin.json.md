@@ -11,26 +11,31 @@ This file is meant to configure the related preferences for your plugin.
 * `author` (**required**) : the developer/author's name for the plugin.
 
     _example_ : 
+
    ` "author":"Harry Potter" ` 
 
 * `pluginName` (**required**) : the name for the plugin.
 
    _example_ : 
+
    ` "pluginName":"Event Calendar" `
 
 * `pluginDescription` (**required**) : a short and meaningful description for your plugin .
 
    _example_ : 
+
    ` "pluginDescription":"This is a simple Event Calendar plugin" `
 
 * `supportEmail` (**required**) : the support email for the plugin which will be used by App Owners for reporting bugs or suggestions.
 
    _example_ : 
+
    ` "supportEmail":"support@buildfire.com" `
 
 * `control` (**required**) : this element will be used to enable/disable the plugin major components which is   **Control, Design, Settings**
 
    _example_ : 
+
   ```
     "control":{
     "content":{
@@ -48,11 +53,13 @@ This file is meant to configure the related preferences for your plugin.
 * `features`: the supported features for your plugin.
 
    _example_ : 
+
    ` "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}] `
 
 * `languages`: the supported languages for your plugin
 
    _example_ : 
+
    ` "languages" : ["en" , "fr"] `
   * _Note_ : you **must use** the abbreviation for the language.
 
