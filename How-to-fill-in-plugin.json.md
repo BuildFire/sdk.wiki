@@ -2,10 +2,12 @@
 
 ## Config File Elements: 
 
-* author : the developer/author name for the plugin.
+* author : the Developer/Author name for the plugin.
    * Example : 
-   ```
-"author":"Daniel Hindi"
-```
+   ``` "author":"Harry Potter" ```
 * pluginName : the name for your plugin.
-* pluginDescription :
+ * Example : 
+   ``` "pluginName":"Event Calendar" `
+* pluginDescription : a short and meaningful description for your plugin
+  * Example : 
+   ``` "pluginDescription":"This is a simple Event Calendar plugin" `
