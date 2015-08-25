@@ -4,8 +4,8 @@
 
 * author : the Developer/Author name for the plugin.
    * Example : 
-   ` "author":"Harry Potter" `
-   * Required
+   ` "author":"Harry Potter" ` **Required**
+
 * pluginName : the name for your plugin.
  * Example : 
    ` "pluginName":"Event Calendar" `
@@ -66,4 +66,3 @@
   "languages" : ["en" , "fr"]
 }
 ```
-
