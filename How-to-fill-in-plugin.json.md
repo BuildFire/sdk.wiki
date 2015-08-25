@@ -9,12 +9,15 @@
 * pluginName (**Required**) : the name for the plugin.
  * Example : 
    ` "pluginName":"Event Calendar" `
+
 * pluginDescription (**Required**) : a short and meaningful description for your plugin .
   * Example : 
    ` "pluginDescription":"This is a simple Event Calendar plugin" `
+
 * supportEmail (**Required**) : The support Email for the plugin which will be used by App Owners for reporting bugs or suggestions .
   * Example : 
    ` "supportEmail":"support@buildfire.com" `
+
 * control (**Required**) : this Element will be used to enable/disable the plugin major components which is   Control,Design,Settings
   * Example : 
   ```
