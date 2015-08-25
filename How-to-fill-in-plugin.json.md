@@ -39,5 +39,26 @@
    ` "languages" : ["en" , "fr"] `
   * Note : You must use the abbreviation for the language .
 
-
+## Here is a full example for plugin.json file : 
+```
+{
+  "author":"Harry Poter"
+  ,"pluginName":"Event Calendar "
+  ,"pluginDescription":"This is a simple Event Calendar"
+  ,"supportEmail":"support@buildfire.com"
+  ,"control":{
+    "content":{
+      "enabled":true
+    }
+    , "design":{
+      "enabled":true
+    }
+    , "settings":{
+      "enabled":false
+    }
+  },
+  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
+  "languages" : ["en" , "fr"]
+}
+```
 
