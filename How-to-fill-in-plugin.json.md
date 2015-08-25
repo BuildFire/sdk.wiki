@@ -6,20 +6,16 @@
    * Example : 
    ` "author":"Harry Potter" ` 
 
-* pluginName : the name for your plugin.
+* pluginName (**Required**) : the name for the plugin.
  * Example : 
    ` "pluginName":"Event Calendar" `
-   * Required
-* pluginDescription : a short and meaningful description for your plugin .
+* pluginDescription (**Required**) : a short and meaningful description for your plugin .
   * Example : 
    ` "pluginDescription":"This is a simple Event Calendar plugin" `
-   * Required
-* supportEmail : Your support Email for your plugin which will be used by App Owners for reporting bugs or suggestions .
+* supportEmail (**Required**) : The support Email for the plugin which will be used by App Owners for reporting bugs or suggestions .
   * Example : 
    ` "supportEmail":"support@buildfire.com" `
-   * Required
-* control : this Element will be used to enable/disable the plugin major components which is   Control,Design,Settings
-  * Required
+* control (**Required**) : this Element will be used to enable/disable the plugin major components which is   Control,Design,Settings
   * Example : 
   ```
     "control":{
