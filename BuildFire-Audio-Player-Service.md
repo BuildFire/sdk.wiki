@@ -20,14 +20,31 @@ none. The audio player is a singleton
 
 ### Methods
 * `play(track)`: this method is used to begin playing a track
-** 'track' is an optional argument
-*** if `null' or `undefined` it will try to resume the paused track if any
-*** if `string` then it assumes its the url of an audio file you want to play
-*** if 'number' then it tries to find that track index from the playlist
-*** if 'object' then it assumes its of type `Track` see below
+    * 'track' is an optional argument
+        * if `null' or `undefined` it will try to resume the paused track if any
+        * if `string` then it assumes its the url of an audio file you want to play
+        * if `number` then it tries to find that track index from the playlist
+        * if `object` then it assumes its of type `Track` see below
+* `pause()` : this will pause the current track
+* `skip(sec)`: skips forward the indicated seconds forward
+* `next()`: plays the next item in the playlist
+* `previous()`: plays the previous item in the playlist
+* `loopTrack()`: keeps playing the current track in a loop
+* 'getPlaylist(callback)' : calls the callback function with the user playlist
+* `addToPlaylist(track)`: adds track to playlist
+* `removeFromPlaylist(index)`: removes track index from playlist
+* `getCurrentTrack(callback)`: calls the callback function with the value of the current track
+* `setTime(sec)': sets the position of the current time of the current audio track
+
+### Properties
+* `settings`: is a property that consists of the following methods:
+    * `get(callback)`: calls the callback function with the current settings
+    * `set(settings)`: sets the user audio player settings with the passed argument
 
 ### Handlers
-
+* `onEvent(callback)`: calls the  callback function whenever an event occurs
+    * callback(e): `e` is an object with the follow *properties*
+        * `event` : a `string` with the following possible values
 ### Helper Classes
 #### `Track`
 ```
