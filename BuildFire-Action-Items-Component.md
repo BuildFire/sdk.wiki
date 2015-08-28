@@ -1,4 +1,5 @@
 # `buildfire.components.actionItems`
+This component simplifies the development of the management controls when adding Action Items [(see action items)](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items). Typically used on the Control side of a plugin, it allows the app owner to add, edit, delete and sort action items.
 
 This name space consists of one major class:
 * `sortableList` which is the class that instantiates the editor component typically used on the control side to add, edit and delete action items
