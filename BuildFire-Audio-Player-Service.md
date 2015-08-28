@@ -62,7 +62,9 @@ none. The audio player is a singleton
                 * `data.currentTime`: current position in the track in seconds
                 * `data.duration`: length of track in seconds
                 * `data.buffer`: object with `start` and `end` of buffer times if any
+
 ### Helper Classes
+
 #### `Track`
 ```
 function Track(title, url, image, album,artist) {
@@ -76,7 +78,7 @@ function Track(title, url, image, album,artist) {
 }
 ```
 
-#### 'AudioSettings'
+#### `AudioSettings`
 ```
 function AudioSettings(){
     this.autoPlayNext = false; // once a track is finished playing go to the next track in the play list and play it
