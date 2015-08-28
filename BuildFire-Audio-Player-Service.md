@@ -30,7 +30,7 @@ none. The audio player is a singleton
 * `next()`: plays the next item in the playlist
 * `previous()`: plays the previous item in the playlist
 * `loopTrack()`: keeps playing the current track in a loop
-* 'getPlaylist(callback)' : calls the callback function with the user playlist
+* `getPlaylist(callback)` : calls the callback function with the user playlist
 * `addToPlaylist(track)`: adds track to playlist
 * `removeFromPlaylist(index)`: removes track index from playlist
 * `getCurrentTrack(callback)`: calls the callback function with the value of the current track
@@ -44,7 +44,24 @@ none. The audio player is a singleton
 ### Handlers
 * `onEvent(callback)`: calls the  callback function whenever an event occurs
     * callback(e): `e` is an object with the follow *properties*
+        * `data`: this value will be determined by the `event` type 
         * `event` : a `string` with the following possible values
+            * `play` : triggered when a track plays. `data` will consist of
+                * `data.track`: current track
+                * `data.index`: index of track
+            * `pause` : triggered when a track is paused. 
+            * `resume` : triggered when a track is un-paused.
+            * `next` : triggered when the next track plays. `data` will consist of
+                * `data.track`: next track
+            * `previous` : triggered when the previous track plays. `data` will consist of
+                * `data.track`: previous track
+            * `removeFromPlaylist` : triggered when a track is removed from the playlist. `data` will consist of
+                * `data.newPlaylist`: new playlist
+            * `audioEnded` : triggered when a track ends.
+            * `timeUpdate` : triggered when a tracks time changes. `data` will consist of
+                * `data.currentTime`: current position in the track in seconds
+                * `data.duration`: length of track in seconds
+                * `data.buffer`: object with `start` and `end` of buffer times if any
 ### Helper Classes
 #### `Track`
 ```
