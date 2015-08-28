@@ -42,4 +42,4 @@ https://github.com/BuildFire/sdk/blob/master/plugins/exampleActionItems/control/
 * `editor.onItemChange(item, itemIndex)` an overridable handler that is called when an item is changed
 * `editor.onOrderChange(item, oldIndex, newIndex)` an overridable handler that is called when an item is changed
 
-### to see how to display action items on the widget side [click here](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items#buildfireactionitemsshowdialog-actionitem-optional--options-optional--callback)
+### To see how to display action items on the widget side [click here](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items#buildfireactionitemsshowdialog-actionitem-optional--options-optional--callback)
