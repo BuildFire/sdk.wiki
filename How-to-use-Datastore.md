@@ -187,7 +187,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 this method calls the datastore to **search** through objects that matches that *tag and options criteria*. Use this method to search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
 *arguments*
-* `options`: is a JSON object that contains the filter ,sort column and pagination parameters.
+* `options`: is a JSON object that contains the filter ,sort column , pagination parameters and get total records count.
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the status of your save. 
 `function(err,records){}`
@@ -200,6 +200,8 @@ this method calls the datastore to **search** through objects that matches that 
 * `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/BuildFire/sdk/wiki/Search-Operators) 
 * `sort` : is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
 * `fields` : is a JSON Array and its optional and should contain the fields name that you'd like to return it back , if this option not provided the saved data with all its fields will return.
+
+* `recordCount` : is boolean indicator , if true the result will return the total number of records according the same filter and the return object will contains a property `totalRecord` and an array of the filtered result. 
 
 
  ***and for pagination you can either use:***
@@ -250,6 +252,29 @@ buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
     else {
 	    alert('found ' + records.length + ' record(s)');
 	    alert(JSON.strigify(records.length) );	
+    }
+});
+```
+
+
+*example 3*
+```
+var searchOptions={
+"filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
+"sort":{"rank":1 , "lastName":-1 },
+"fields":["rank","lastName"],
+"skip":"20",
+"limit":"10",
+"recordCount":true
+};
+
+buildfire.datastore.search( searchOptions , 'contactInfo',function(err,data){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else {
+	    alert('total records ' + data.totalRecord + ' record(s)');
+           alert('current records ' + data.result.length + ' record(s)');
+	    	
     }
 });
 ```
