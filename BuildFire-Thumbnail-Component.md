@@ -7,7 +7,7 @@ This name space consists of one major class:
 ## The thumbnail
 typically used on the control side to add, edit and delete images.
 
-![Editor](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/ActionItems.png)
+![Editor](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/ImagesThumbnail.png)
 
 ### Requirements
 ```
@@ -20,9 +20,6 @@ typically used on the control side to add, edit and delete images.
     <script src="../../../../scripts/buildfire.js"></script>
     <script src="../../../../scripts/buildfire/components/images/thumbnail.js"></script>
 ```
-
-### Example
-https://github.com/BuildFire/sdk/blob/master/plugins/exampleActionItems/control/content/index.html
 
 ### Constructor
 `var background = new buildfire.components.images.thumbnail([selector],[imageUrl optional]);`
