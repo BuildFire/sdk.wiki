@@ -21,6 +21,9 @@ typically used on the control side to add, edit and delete images.
     <script src="../../../../scripts/buildfire/components/images/thumbnail.js"></script>
 ```
 
+### Example
+https://github.com/BuildFire/textPlugin/blob/master/control/design/index.html
+
 ### Constructor
 `var background = new buildfire.components.images.thumbnail([selector],[imageUrl optional]);`
 * `selector` typical css selection string to identify the containing element
