@@ -13,7 +13,8 @@ There are some times where you would want to drill down even further into a plug
 
 
 ## Methods
-### `buildfire.deeplink.getData(callback)` this takes in a callback function that will be called once the deeplink data is retrieved. This is ONLY used in the widget. Use the `data` to help you navigate deeply into your widget. `data` will be of type `string`
+### `buildfire.deeplink.getData(callback)` 
+this takes in a callback function that will be called once the deeplink data is retrieved. This is ONLY used in the widget. Use the `data` to help you navigate deeply into your widget. `data` will be of type `string`
 
 #### example
 ```
@@ -23,7 +24,8 @@ buildfire.deeplink.getData(function(data){
 
 ```
 
-### `buildfire.deeplink.createLink(obj)` this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
+### `buildfire.deeplink.createLink(obj)` 
+this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
 
 #### example
 ```
