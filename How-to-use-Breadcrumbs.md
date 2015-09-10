@@ -13,7 +13,7 @@ You can add to breadcrumbs inside your plugin to **give the user the ability to 
 
 ### Pushing to Breadcrumbs: ###
 
-When ever you drill down a level in your plugin and wish to reflect this in the breadcrumb simple use `push` to add to the breadcrumb history 
+Whenever you drill down a level in your plugin and wish to reflect this in the breadcrumb simple use `push` to add to the breadcrumb history 
 
 ###`buildfire.history.push([label],[options obj]);`
 
