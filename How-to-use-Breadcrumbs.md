@@ -1,6 +1,6 @@
 # Breadcrumbs 
 
-Breadcrumbs **keep track of user navigation** between different plugins and inside a plugin.
+Breadcrumbs **keep track of user navigation** between different plugins and sections within a plugin.
 
 You can add to breadcrumbs inside your plugin to **give the user the ability to navigate back to any breadcrumb** you added.
 
@@ -13,7 +13,7 @@ You can add to breadcrumbs inside your plugin to **give the user the ability to 
 
 ### Pushing to Breadcrumbs: ###
 
-You can push to breadcrumbs using the history **push function:**
+When ever you drill down a level in your plugin and wish to reflect this in the breadcrumb simple use `push` to add to the breadcrumb history 
 
 ###`buildfire.history.push([label],[options obj]);`
 
