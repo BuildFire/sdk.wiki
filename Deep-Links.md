@@ -1,6 +1,6 @@
 #`buildfire.deeplink`
 
-This is an object withing the `buildfire` singleton that is responsible for receiving deep link data and compiling deep links for use.
+This is an object within the `buildfire` singleton that is responsible for receiving deep link data and compiling deep links for use.
 
 ## What is a deep link?
 a deep link is similar to a URL you use on the web. However, it has two major distinctions. 
