@@ -25,9 +25,12 @@ typically used on the control side to add, edit and delete images.
 https://github.com/BuildFire/textPlugin/blob/master/control/design/index.html
 
 ### Constructor
-`var background = new buildfire.components.images.thumbnail([selector],[imageUrl optional]);`
+`var background = new buildfire.components.images.thumbnail([selector],[settings optional]);`
 * `selector` typical css selection string to identify the containing element
-* `imageUrl` loads any previously saved image. image is a valid URL of type string
+* `settings` if settings is a URL (a string holds a background image URL to load) then the image will be loaded from this URL,  if settings is object then you can supply the following options in the settings object
+* * imageUrl: a string holds a background image URL to load
+* * title: a string to show as label for the image (default "Background Image")
+* * dimensionsLabel: a label to show under the image to give the user indication about the optimal image size to upload (default "750x1334")
 
 ### Methods
 * `background.init`: a secondary method outside of the constructor to initialize the component
