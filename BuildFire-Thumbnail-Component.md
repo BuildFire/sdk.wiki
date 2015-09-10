@@ -28,9 +28,9 @@ https://github.com/BuildFire/textPlugin/blob/master/control/design/index.html
 `var background = new buildfire.components.images.thumbnail([selector],[settings optional]);`
 * `selector` typical css selection string to identify the containing element
 * `settings` if settings is a URL (a string holds a background image URL to load) then the image will be loaded from this URL,  if settings is object then you can supply the following options in the settings object
-  * imageUrl: a string holds a background image URL to load
-  * title: a string to show as label for the image (default "Background Image")
-  * dimensionsLabel: a label to show under the image to give the user indication about the optimal image size to upload (default "750x1334")
+  * `imageUrl`: a string holds a background image URL to load
+  * `title`: a string to show as label for the image (default "Background Image")
+  * `dimensionsLabel`: a label to show under the image to give the user indication about the optimal image size to upload (default "750x1334")
 
 ### Methods
 * `background.init`: a secondary method outside of the constructor to initialize the component
