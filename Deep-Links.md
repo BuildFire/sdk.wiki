@@ -1,0 +1,32 @@
+#`buildfire.deeplink`
+
+This is an object withing the `buildfire` singleton that is responsible for receiving deep link data and compiling deep links for use.
+
+## What is a deep link?
+a deep link is similar to a URL you use on the web. However, it has two major distinctions. 
+* the protocol is different the your standard http:// or https://
+* and it doesn't trigger a your browser to open up a page
+
+It relies on applications installed on your device that assumes the responsibility of handing that custom protocol / schema. In this case it would be your app. With a deep link and the app installed you can not only open the app with the link... you can drill down to a particular plugin. That functionality is taken care of by the BuildFire framework.
+
+There are some times where you would want to drill down even further into a plugin. This is where the custom development comes in
+
+
+## Methods
+### `buildfire.deeplink.getData(callback)` this takes in a callback function that will be called once the deeplink data is retrieved. This is ONLY used in the widget. Use the `data` to help you navigate deeply into your widget. `data` will be of type `string`
+
+#### example
+```
+buildfire.deeplink.getData(function(data){
+    if(data) alert('deep link data: ' + data);
+});
+
+```
+
+### `buildfire.deeplink.createLink(obj)` this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
+
+#### example
+```
+alert ( buildfire.deeplink.createLink('section:7') );
+
+```
