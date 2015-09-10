@@ -30,4 +30,6 @@ Plugins are components that are added to a BuildFire app (http://buildfire.com) 
 * [BuildFire Thumbnail Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component)
 * [Data Modifying Operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators)
 * [Deep Link](https://github.com/BuildFire/sdk/wiki/Deep-Links) 
-
+* [Search Operators](https://github.com/BuildFire/sdk/wiki/Search-Operators)
+* [Spinners](https://github.com/BuildFire/sdk/wiki/Spinners)
+* [Update-Operators: $inc](https://github.com/BuildFire/sdk/wiki/Update-Operators:-$inc)
