@@ -76,3 +76,15 @@ buildfire.navigation.restoreBackButtonClick();
 ```
 
 ***
+
+### `buildfire.navigation.goBack: function()`
+
+This function will trigger the Back functionality. 
+
+
+*example*
+```
+buildfire.navigation.goBack()
+```
+
+***
