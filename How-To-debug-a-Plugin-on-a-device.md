@@ -14,3 +14,20 @@ Load an instance of your plugin in app then tap/click the Title 5 times
 
 Then the logs will appear.
 
+## `buildfire.logger`
+Use this namespace to access methods and properties to change the behavior manually
+
+### `buildfire.logger.logMaxLength`
+is a property that defines how many logs to retain. Defaults to `500`
+```
+buildfire.logger.logMaxLength = 1000;
+```
+
+### `buildfire.logger.clearHistory()`
+is a method that allows you to manually clear the previous logs
+
+### `buildfire.logger.showHistory()`
+is a method that allows you to display the logs without the need to click on the title 5 times
+
+### `buildfire.logger.hideHistory()`
+is a method that allows you to hide the log display
