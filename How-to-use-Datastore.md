@@ -279,12 +279,13 @@ buildfire.datastore.search( searchOptions , 'contactInfo',function(err,data){
 });
 ```
 
-### `buildfire.datastore.onUpdate(callback)`
+### `buildfire.datastore.onUpdate(callback,[allowMultipleHandlers])`
 this method allows you to pass a callback function that is called whenever the control updates data in the datastore. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
 
 *arguments*
 * `callback`: is a function that is called with the status of your save. 
 `function(event){}`
+* `allowMultipleHandlers`: optional bool param that tells the method to override all other handlers. Default `false`
 
 
 *return*
@@ -302,12 +303,13 @@ e.clear();
 
 ```
  
-### `buildfire.datastore.onRefresh(callback)`
+### `buildfire.datastore.onRefresh(callback,[allowMultipleHandlers])`
 this method allows you to pass a callback function that is called whenever the app user "pulls down" to refresh the widget. Use this method in the *widget* to be refresh current data and state of the widget
 
 *arguments*
 * `callback`: is a function that is called with the status of your save. 
 `function(event){}`
+* `allowMultipleHandlers`: optional bool param that tells the method to override all other handlers. Default `false`
 
 *example*
 ```
