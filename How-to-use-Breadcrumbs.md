@@ -35,13 +35,15 @@ _example:_
 When the user clicks on the breadcrumb, that would cause the breadcrumb to pop along with any subsequent breadcrumb.
 
 You should capture that event using the **onPop function:**
-###`buildfire.history.onPop([callback]);`
+###`buildfire.history.onPop([callback],[allowMultipleHandlers]);`
 
 _arguments:_
 
 * `[callback]`: Your callback function to call passing the breadcrumb object.
+* `[allowMultipleHandlers]`: optional bool param that tells the method to override all other handlers. Default `false`
 
-
+_returns:_
+* `object` with a `clear' method that can be used to unbind the handler
 	
 _example:_
 
