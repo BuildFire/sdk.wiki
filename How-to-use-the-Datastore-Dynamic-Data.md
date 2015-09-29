@@ -1,7 +1,9 @@
 # Datastore Dynamic Data
 Datastore Dynamic Data is a feature that allows plugin developers to **combine multiple requests** to certain supported data types in one request.
 
-Dynamic Data can be used by adding a special **_buildfire** object inside your main datastore data object. the special folder _buildfire describes the data needed to be fetched. such object can be placed anywhere within a datastore data object.
+Dynamic Data can be used by adding a special **_buildfire** object inside your main datastore data object. This special folder _buildfire, describes the data needed to be fetched; such object can be placed anywhere within a datastore data object.
+
+***
 
 ###Data Structure
 
@@ -95,7 +97,7 @@ It is recommended to use the regular datastore get method when there is no use o
 	});
 
 
-> Note that when saving the object both result and err objects inside _buildfire will be removed since they are dynamic.
+> Note: when saving the object both result and err objects inside _buildfire it will be removed since they are dynamic.
 
 ### Supported Data Types
 
