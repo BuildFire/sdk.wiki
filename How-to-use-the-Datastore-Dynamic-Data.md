@@ -1,13 +1,19 @@
 # Datastore Dynamic Data
 Datastore Dynamic Data is a feature that allows plugin developers to **combine multiple requests** to certain supported data types in one request.
 
-Dynamic Data can be used by adding a special **_buildfire** object inside your main datastore data object. This special folder _buildfire, describes the data needed to be fetched; such object can be placed anywhere within a datastore data object.
+Dynamic Data can be used by adding a special `_buildfire` object inside your main datastore data object. This special object, describes the data needed to be fetched; such object can be placed **anywhere within a datastore data** object.
 
 ***
 
-###Data Structure
+## Why use Dynamic Data?
+While this doesnt apply everywhere, there are some instances where you cannot store data locally within your data object because it keeps changing. 
+### Example
+If you were developing a **folder plugin** that the app owner could add other plugin instances in. You cant simply save the selected plugin instances `titles` , `images` ,...etc because these are referencing data that may be changes outside of your plugin. If you do save ti locally it would simply be a snapshot in time.
+With Dynamic Data injection you can just keep reference to the plugins and at run time the datastore will inject the latest data properties into your object.
+ 
+##Data Structure
 
-The _buildfire object should have the following structure:
+The `_buildfire` object should have the following structure:
 
 	_buildfire: {
 			myPluginCollection: { // this could be any valid property name to identify or access the dynamic data and you can add more than one.
