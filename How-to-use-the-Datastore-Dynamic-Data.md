@@ -32,8 +32,15 @@ The `_buildfire` object should have the following structure:
 		_buildfire: {
 			myDynamicPluginCollection: {
 				data: "55f71347d06b61b4010351dc"
-				dataType: "pluginInstance",
+				dataType: "pluginInstance"
 			}
+			,mySecondDynamicPluginCollection: [
+				{data: "55f71347d06b61b4010351dc"
+				dataType: "pluginInstance"},
+				{data: "LJKH1SDF340S6SDF610351DF"
+				dataType: "pluginInstance"},
+			]
+
 		},
 
 	}
@@ -121,4 +128,3 @@ Retrieves plugin types. data holds a plugin type id or an array of ids to be ret
 
 	data: "<PLUGIN-TYPE-ID>" || ["<PLUGIN-TYPE-ID-1>", "<PLUGIN-TYPE-ID-2>"]
 	dataType: "pluginType",
-
