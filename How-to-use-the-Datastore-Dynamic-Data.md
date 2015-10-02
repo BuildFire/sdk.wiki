@@ -16,7 +16,7 @@ With Dynamic Data injection you can just keep reference to the plugins and at ru
 The `_buildfire` object should have the following structure:
 
 	_buildfire: {
-			[myPluginCollection]: { // this could be any valid property name to identify or access the dynamic data and you can add more than one.
+			[propertyName]: { // this could be any valid property name to identify or access the dynamic data and you can add more than one.
 				dataType: <SUPPORTED-DATA-TYPE>, // the type of the dynamic data to retrieve.
 				data: <PARAMETER-DATA>, // static data that identifies the dynamic data to be retrieved. format and structure depends on the specified dataType.
 				result: <INJECTED-RESULT>, // result will have the requested dynamic data. this is a readonly field and should not be set by the developer.
