@@ -38,7 +38,7 @@ The `_buildfire` object should have the following structure:
 				{data: "55f71347d06b61b4010351dc"
 				dataType: "pluginInstance"},
 				{data: "LJKH1SDF340S6SDF610351DF"
-				dataType: "pluginInstance"},
+				dataType: "pluginInstance"}
 			]
 
 		},
