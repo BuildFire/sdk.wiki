@@ -121,17 +121,17 @@ Retrieves plugin instances. data holds a plugin instance id or an array of ids t
     lastUpdated: "2015-10-01T22:47:49.877Z",
     data: {
         pluginTypeId: 257,
-        token: "8a50db06-fcf6-41a7-bf02-6a84b66d0f47",
+        token: "8a50db06-fcf6-6a84b66d0f47",
         title: "Contact Us D",
-        iconUrl: "https://imagelibserver.s3.amazonaws.com/1157174f-2a62-11e5-9d04-02f7ca55c361/386acbb1-66f2-11e5-ab5b-df0b776c9060.jpg",
+        iconUrl: "https://imagelibserver.buildfire.com/9060.jpg",
         pluginType: {
             pluginTypeId: 257,
             name: "Contact Us",
-            token: "8a50db06-fcf6-41a7-bf02-6a84b66d0f47",
+            token: "8a50db06-fcf6-41a7-6a84b66d0f47",
             description: "Helps to allow users to add the contact information for their business into the app.",
             author: "BuildFire",
             supportEmail: "support@buildfire.com",
-            folderName: "1e171363-6faf-4236-ab95-0bbf19769d70"
+            folderName: "1e171363-6faf-4236-ab95-0bbf197d70"
         }
     }
 }
