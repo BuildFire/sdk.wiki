@@ -1,7 +1,7 @@
 # **Auth (Authentication)**
 
 Some plugins require the user to be authenticated before continuing on to a particular feature. Auth is used **to login and to register on the BuildFire auth server**. This article goes through the steps for using Auth.
-
+![Login](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/login.png?v)
 ***
 
 ## How to use Auth
