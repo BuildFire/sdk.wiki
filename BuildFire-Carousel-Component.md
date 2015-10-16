@@ -68,11 +68,12 @@ https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/widget/inde
 `var viewer = new buildfire.components.carousel.viewer([selector],[items optional], [mode optional]);`
 * `selector` typical css selection string to identify the containing element
 * `items` loads any previously saved items. items are of type `actionItem` see [Action Items](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items)
-* `layout` a string that determines the display mode in which you want to show the slide default 'WideScreen', the possible values are:
+* `layout` a string that determines the display mode in which you want to show the slider default 'WideScreen', the possible values are:
   * `WideScreen`: 16:9 proportion
   * `Square`: a square where the width and height will be the device with (note the max image width is 380px so if your image is taller than this value it will scale down to 380px)
   * `Cinema`: 2.39:1 proportion
 
+Note: if you don't have [items optional] and you want to pass [mode optional] pass the second parameter [items optional] as an empty array example ("#selector", [], "WideScreen")
 ### Methods
 * `viewer.init`: a secondary method outside of the constructor to initialize the component
 * `viewer.loadItems(items, appendItems)` use this method to load the carousel with new items or pass `true` in `appendItems` to append items to the existing list
