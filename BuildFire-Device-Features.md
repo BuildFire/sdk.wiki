@@ -4,7 +4,7 @@ This section of `buildfire.js` helps you access different features on the device
 ##`buildfire.device.calendar`
 ### `buildfire.device.calendar.addEvent(event,callback)`
 this function allows you to add an event to the devices calendar
-#### arguments
+#### Arguments
 - `event` an object with the following properties
        * `title` a string representing the title of the event
        * `location (optional)` a string representing the location of the event 
@@ -20,3 +20,29 @@ this function allows you to add an event to the devices calendar
 - `callback` is a function that is called on completion with two arguments 
     - `error` an object with error information, null it no error
     - `result` an OS's return value of adding a calendar event
+
+#### Example
+```
+ buildfire.device.calendar.addEvent(
+                {
+                    title: 'Dannys Birthday'
+                    , location: '1950 Main st, NYC, NY'
+                    , notes: 'Better bring a gift'
+                    , startDate: new Date(2015, 10, 20, 8, 0, 0)
+                    , endDate: new Date(2015, 10, 20, 10, 0, 0)
+                    , options: {
+                        firstReminderMinutes: 120
+                        , secondReminderMinutes: 5
+                        , recurrence: "yearly"
+                        , recurrenceEndDate: new Date(2025, 6, 1, 0, 0, 0, 0, 0)
+                    }
+                }
+                ,
+                function (err,result) {
+                    if (err)
+                        alert(err);
+                    else
+                        alert('worked ' + JSON.stringify(result) );
+                }
+        );
+```
