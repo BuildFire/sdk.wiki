@@ -1,6 +1,6 @@
 To utilize our transitions you must include these files. 
 
-`<link rel="stylesheet" href="../../../styles/page-transition.css">` 
+`<link rel="stylesheet" href="../../../styles/transitionAnimation.css">` 
 
 ` <script src="../../../scripts/angular/angular-animate.min.js"></script>` 
 
