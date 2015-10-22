@@ -68,8 +68,9 @@ Because users may upload large high resolution images to the image server, it ma
 *arguments*
 * `url` this is a url of any standard image given from the image lib or any other accessible source
 * `options`
-    * `width` int,optional, specifies the width to resize the image to
-    * `height` int,optional, specifies the height to resize the image to
+    * `width` int or 'full',optional, specifies the width to resize the image to. If 'full' will calculate 100% of device
+    * `height` int or 'full',optional, specifies the height to resize the image to. If 'full' will calculate 100% of device
+    * `disablePixelRation` bool,optional default `false`, disables the multiplier of the screens pixel ration to account for things like retina display
 
 *result*
 
