@@ -2,7 +2,7 @@
 
 This name space consists of two major classes:
 * `editor` which is the class that instantiates the editor component typically used on the control side to add, edit and delete images from your carousel
-* `viewer` which is the class that instantiates the viewer component typically used on the widget side to display the carousel images and handle the click and action of the images
+* `view` which is the class that instantiates the viewer component typically used on the widget side to display the carousel images and handle the click and action of the images
 
 ## The Editor
 Typically used on the control side to add, edit and delete images from your carousel.
@@ -65,7 +65,7 @@ Typically used on the widget side to display the carousel images and handle the 
 https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/widget/index.html
 
 ### Constructor
-`var viewer = new buildfire.components.carousel.viewer([selector],[items optional], [mode optional]);`
+`var viewer = new buildfire.components.carousel.view([selector],[items optional], [mode optional]);`
 * `selector` typical css selection string to identify the containing element
 * `items` loads any previously saved items. items are of type `actionItem` see [Action Items](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items)
 * `layout` a string that determines the display mode in which you want to show the slider default 'WideScreen', the possible values are:
