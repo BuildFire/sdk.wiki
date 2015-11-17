@@ -13,7 +13,7 @@ You can add to breadcrumbs inside your plugin to **give the user the ability to 
 
 ### Pushing to Breadcrumbs: ###
 
-Whenever you drill down a level in your plugin and wish to reflect this in the breadcrumb simple use `push` to add to the breadcrumb history 
+Whenever you drill down a level in your plugin and wish to reflect this in the breadcrumb simply use `push` to add to the breadcrumb history 
 
 ###`buildfire.history.push([label],[options obj]);`
 
@@ -29,6 +29,19 @@ _example:_
  
 ***
 
+### Poping Breadcrumbs: ###
+
+Whenever you would want to go back one level in your own plugin breadcrumbs and wish to reflect this in the breadcrumb simply use `pop` to pop the latest breadcrumb in breadcrumb history.
+
+Note that you can only pop breadcrumbs added by your plugin.
+
+###`buildfire.history.pop();`
+
+_example:_
+
+`buildfire.history.pop();`
+ 
+***
 
 ### Handling Breadcrumb Pops: ###
 
