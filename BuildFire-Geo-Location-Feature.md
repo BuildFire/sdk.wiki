@@ -1,3 +1,5 @@
+#Feature: GEO
+
 This section of `buildfire.js` helps you request and watch the location of the device. while HTML5 allows you to request the users location it will ask for additional permissions and lack additional features provided in the BuildFire framework.
 
 ##`getCurrentPosition `
