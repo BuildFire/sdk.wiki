@@ -48,6 +48,7 @@ this function allows you get the devices current location
 ##`watchPosition `
 ### `buildfire.geo.watchPosition(options,callback)`
 this function allows you watch the devices location and will update you when a change occurs
+
 #### Arguments
 - `options` 
     * enableHighAccuracy: Provides a hint that the application needs the best possible results. By default, the device attempts to retrieve a Position using network-based methods. Setting this property to true tells the framework to use more accurate methods, such as satellite positioning. (Boolean)
@@ -91,9 +92,11 @@ this function allows you watch the devices location and will update you when a c
 ##`clearWatch`
 ### `buildfire.geo.clearWatch(watchId,callback)`
 this function allows you stop watching the location changes of the device
+
 #### Arguments
 - `watchId` is the id you were given in the callback of the watcher.
 - `callback ()` is an optional function that is called when the watcher is cleared
+
 #### Example
 ```
  buildfire.geo.clearWatch(watchId);
