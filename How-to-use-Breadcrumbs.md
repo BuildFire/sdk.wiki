@@ -43,6 +43,24 @@ _example:_
  
 ***
 
+### Retrieving Breadcrumbs: ###
+
+To be able to retrieve the breadcrumbs list use 'get'.
+
+###`buildfire.history.get([callback]);`
+
+_arguments:_
+
+*  `[callback]`: The callback function that is called when breadcrumbs list is retrieved. function `function(err, result){}` receives two parameters; the `err` if there is any and the `result` that holds the result of the operation requested.
+
+_example:_
+
+    buildfire.history.get(function(err, result){
+        console.info('Current Breadcrumbs', result);
+    });`
+ 
+***
+
 ### Handling Breadcrumb Pops: ###
 
 When the user clicks on the breadcrumb, that would cause the breadcrumb to pop along with any subsequent breadcrumb.
@@ -54,9 +72,6 @@ _arguments:_
 
 * `[callback]`: Your callback function to call passing the breadcrumb object.
 * `[allowMultipleHandlers]`: optional bool param that tells the method to override all other handlers. Default `false`
-
-_returns:_
-* `object` with a `clear' method that can be used to unbind the handler
 	
 _example:_
 
