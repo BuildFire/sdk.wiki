@@ -47,16 +47,20 @@ _example:_
 
 To be able to retrieve the breadcrumbs list use 'get'.
 
-###`buildfire.history.get([callback]);`
+###`buildfire.history.get([options], [callback]);`
 
 _arguments:_
 
+*  `[options]`: An options object where you can set the following (Optional):
+     * `pluginBreadcrumbsOnly`: To filter out your plugin breadcrumbs from other breadcrumbs. Default `false`
 *  `[callback]`: The callback function that is called when breadcrumbs list is retrieved. function `function(err, result){}` receives two parameters; the `err` if there is any and the `result` that holds the result of the operation requested.
 
 _example:_
 
-    buildfire.history.get(function(err, result){
-        console.info('Current Breadcrumbs', result);
+    buildfire.history.get({
+        pluginBreadcrumbsOnly: true
+    },function(err, result){
+        console.info('Current Plugin Breadcrumbs', result);
     });`
  
 ***
