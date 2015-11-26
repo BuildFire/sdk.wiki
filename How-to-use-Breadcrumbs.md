@@ -61,7 +61,7 @@ _example:_
         pluginBreadcrumbsOnly: true
     },function(err, result){
         console.info('Current Plugin Breadcrumbs', result);
-    });`
+    });
  
 ***
 
