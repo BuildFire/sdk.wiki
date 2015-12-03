@@ -4,7 +4,7 @@ Use this property to navigate to other plugins, home or even an external web pag
 ### `buildfire.navigation.navigateTo (pluginId, instanceId, title)`
 Use this method to **navigate away to a different plugin**. This is used commonly in **Launcher or Folder type plugins.** 
 
-* arguments *
+*arguments*
 * `pluginId` the id of the plugin type you'd like to navigate to
 * `instanceId` the instance of the plugin you'd like to navigate to
 * `titel` the title that should show up in the title bar once the plugin is loaded
@@ -86,5 +86,25 @@ This function will trigger the Back functionality.
 ```
 buildfire.navigation.goBack()
 ```
+
+***
+
+### `buildfire.navigation.makeSafeLinks: function(element)`
+
+Use this method after assigning the html data to the container div for forcing the external links in your data (WYSIWYG) to open up using the InAppBrowser **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** :
+
+**This is used commonly after assigning the data from WYSIWYG control in your widget.**
+
+*arguments*
+* `element` the id of the container div or the parent div object
+
+*example*
+
+    buildfire.navigation.makeSafeLinks("my_container_div");
+    
+or
+
+    var element = document.getElementById("my_container_div");
+    buildfire.navigation.makeSafeLinks(element);
 
 ***
