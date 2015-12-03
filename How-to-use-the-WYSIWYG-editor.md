@@ -76,14 +76,11 @@ For more advanced usage please refer to the angular directive [ui-tinymce](https
 
 	document.getElementById("my_container_div").innerHTML = data.content.your_model_property;
 
-3- after assigning the data to your inner html call the following method on the parent div for forcing the external links in your data to open up using the InAppBrowser , **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** : 
-
-    buildfire.navigation.makeSafeLinks("my_container_div");
-    
-or
-
-    var element = document.getElementById("my_container_div");
-    buildfire.navigation.makeSafeLinks(element);
-
-
 For more advanced usage please refer to [TinyMCE](http://www.tinymce.com/).
+
+3- call buildfire.navigation.makeSafeLinks after assigning the data to your inner html for forcing the external links in your data to open up using the InAppBrowser , **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** : 
+
+For more advanced details please refer to [How to use Navigation (buildfire.navigation.makeSafeLinks)](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation).
+ 
+
+
