@@ -78,9 +78,11 @@ For more advanced usage please refer to the angular directive [ui-tinymce](https
 
 For more advanced usage please refer to [TinyMCE](http://www.tinymce.com/).
 
-3- call `buildfire.navigation.makeSafeLinks` after assigning the data to your inner html for forcing the external links in your data to open up using the InAppBrowser , **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** : 
+## Gotcha  
 
-For more advanced details please refer to [How to use Navigation (buildfire.navigation.makeSafeLinks)](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation).
+In widgets `widget\index.html` make sure you call `buildfire.navigation.makeSafeLinks` after assigning the data to your inner html for forcing the external links in your data to open up using the `InAppBrowser` , **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** : 
+
+For more advanced details please refer to [How to use Navigation (buildfire.navigation.makeSafeLinks)](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation#buildfirenavigationmakesafelinks-functionelement).
  
 
 
