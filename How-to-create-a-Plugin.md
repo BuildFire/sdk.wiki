@@ -63,6 +63,9 @@ The **Resources** is the **default images** which will be used for your **widget
 
 ![Control Panel](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/Control+Panel.png?v=1)
 
+#### So where do I put my resources and assets?
+You can place your resources and assets like javascript files, images, css files ...etc in the same folder and the `widget` or `control`. You can also add them into subfolders as you would a web project. One important note is to reference the assets through a **relative path** and not absolute path since they will be moved around. 
 
+**Note:** you cannot share resources between the `control` and `widget` since they will live in to different environments and will be separated outside of the Control Panel
 
 ## Watch [How to create a plugin tutorial](https://youtu.be/ex3bpoQ5ySY)
