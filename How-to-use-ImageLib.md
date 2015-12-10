@@ -53,7 +53,7 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 
 ***
 	
-**Image 2:** Once **“Open ImageLib”** is clicked, a pop up page will open to your **“Media Gallery.”** Here the user can _select_ ( when you click on file it have a blue box around image or icon chosen), _add_ (by clicking “import new files”) and _delete files_ (once your cursor is above the file you can choose to delete). Once the app owner is done selecting a file, he will then click **“insert selection.”** Insert selection will then call the **“callback function”** and **insert the file as seen in Image 1** shown in the textbox above. 
+**Image 2:** Once **“Open ImageLib”** is clicked, a pop up page will open to your **“Media Gallery.”** Here the user can _select_ ( when you click on file it has a blue box around image or icon chosen), _add_ (by clicking “import new files”) and _delete files_ (once your cursor is above the file you can choose to delete). Once the app owner is done selecting a file, he will then click **“insert selection.”** Insert selection will then call the **“callback function”** and **insert the file as seen in Image 1** shown in the textbox above. 
  
 **Image 2**
 
