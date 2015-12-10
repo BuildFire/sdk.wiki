@@ -33,15 +33,15 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 ***
 
 **Image 1:** Shows a button called **“Open Image Lib,”** this button will call the following code to show the image Library:
-
-       `buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, `
-		`function (error, result) {`
-                	`if (result && result.selectedFiles && result.selectedFiles.length > 0) {`
-                    	`$scope.data.content.bgURL = result.selectedFiles[0];`
-                    	`$scope.$apply();`
-                `}`
-            `});`
-
+```
+       buildfire.imageLib.showDialog({showIcons: false, multiSelection: false}, 
+		function (error, result) {
+                	if (result && result.selectedFiles && result.selectedFiles.length > 0) {
+                    	$scope.data.content.bgURL = result.selectedFiles[0];
+                    	$scope.$apply();
+                }
+            });
+```
 
 
 
