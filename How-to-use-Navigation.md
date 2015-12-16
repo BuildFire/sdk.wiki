@@ -108,3 +108,19 @@ or
     buildfire.navigation.makeSafeLinks(element);
 
 ***
+
+### `buildfire.navigation.scrollTop: function(callback)`
+
+Use this method to have the containing Control Panel page to scroll up to the top. This is usually used when hiding and showing content in the plugin that may cause the page to scroll down further than the content.
+
+For example if you are developing a singe page plugin with multiple views. The main view has a long list of items to click on. The user scrolls down to find the item he'd like to open and clicks on it. the main view is not hidden and the detailed view is not showing. However, since the detailed view is short its at the very top of the page. Scrolling the pluin page alone wont suffice you need to scroll the web site as well. this is where `scrollTop` comes in handy
+
+
+*arguments*
+* `callback` Optional. A function that gets called after execution
+
+*example*
+
+    buildfire.navigation.scrollTop();
+
+***
