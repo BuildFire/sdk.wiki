@@ -100,6 +100,7 @@ Because users may upload large high resolution images to the image server, it ma
 * `options`
     * `width` int, specifies the width to crop the image to
     * `height` int,specifies the height to crop the image to
+    * `disablePixelRation` bool,optional default `false`, disables the multiplier of the screens pixel ration to account for things like retina display
 
 *result*
 
@@ -109,3 +110,6 @@ returns a new url referencing the new cropped image source
 ```
 var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', {width:400,height:400});
 ```
+
+### Note:
+Because the framework may adjust the width and height of the image based on pixel density it is always a good idea to constrain your image size with CSS and do not rely on the image size fitting perfectly
