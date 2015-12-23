@@ -46,3 +46,37 @@ this function allows you to add an event to the devices calendar
                 }
         );
 ```
+
+
+##`buildfire.device.share`
+### `buildfire.device.share(messageObj,callback)`
+this function allows you to share a message 
+#### Arguments
+- `messageObj` an object with the following properties (one or more of these properties must be filled)
+       * `subject` a string representing the subject of the message
+       * `text` a string representing the text of the message 
+       * `image` a string representing an image url
+       * `link` a string representing a url
+- `callback` is a function that is called on completion with two arguments 
+    - `error` an object with error information, null it no error
+    - `result` returns true when there is no error
+
+#### Example
+```
+ buildfire.device.share({ 
+	subject:'my message title',
+	text:'my message text',
+	image: 'http://myImageUrl',
+	link: 'http://anyLink'
+ }, function (err,result) {
+	if (err)
+		alert(err);
+	else
+		alert('sharing invoked');
+ });
+
+```
+
+> Note that this function requires the plugin to have the [build feature](https://github.com/BuildFire/sdk/wiki/How-to-Fill-in-%22plugin.json%22-File) '**sharing**' set in plugin.json
+
+> When the device '**sharing**' feature is not available the message will be sent to the user's mail client using [mailto protocol](https://tools.ietf.org/html/rfc2368) which is helpful when testing on the web emulator
