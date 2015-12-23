@@ -80,3 +80,5 @@ this function allows you to share a message
 > Note that this function requires the plugin to have the [build feature](https://github.com/BuildFire/sdk/wiki/How-to-Fill-in-%22plugin.json%22-File) '**sharing**' set in plugin.json
 
 > When the device '**sharing**' feature is not available the message will be sent to the user's mail client using [mailto protocol](https://tools.ietf.org/html/rfc2368) which is helpful when testing on the web emulator
+
+> You can check usage and limitations of underlying plugin [here](https://github.com/EddyVerbruggen/SocialSharing-PhoneGap-Plugin/blob/master/README.md#4a-usage-on-ios-and-android)
