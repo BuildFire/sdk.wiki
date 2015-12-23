@@ -81,4 +81,11 @@ this function allows you to share a message
 
 > When the device '**sharing**' feature is not available the message will be sent to the user's mail client using [mailto protocol](https://tools.ietf.org/html/rfc2368) which is helpful when testing on the web emulator
 
-> You can check usage and limitations of underlying plugin [here](https://github.com/EddyVerbruggen/SocialSharing-PhoneGap-Plugin/blob/master/README.md#4a-usage-on-ios-and-android)
+#### Sharing Apps Usage and Limitation
+**Sharing on Facebook**:
+- On iOS/Android a message text can not be shared. Only a link or an image can be shared (Facebook App Issue)
+- On Android urls must be real domain names like .com, .net
+
+**Sharing on Mail App**:
+- No support for images
+
