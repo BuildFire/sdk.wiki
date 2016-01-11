@@ -1,5 +1,5 @@
 # Video tutorial Here
-[Video Tutorial Here](https://youtu.be/IZcvBZT-zjY)
+[Video Tutorial Here](https://www.youtube.com/watch?v=IZcvBZT-zjY&list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I&index=1)
 
 ***
 
