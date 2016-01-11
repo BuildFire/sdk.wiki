@@ -3,7 +3,7 @@
 
 **FIRST READ** [How to setup your development environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
 
-* [Video tutorial here](https://youtu.be/ex3bpoQ5ySY) 
+* [Video tutorial here](https://www.youtube.com/watch?v=4qh4S-BwLJM&list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I&index=2) 
 
 ***
 
