@@ -13,7 +13,7 @@ Every plugin page must import the `buildfire.js` framework. This exposes the `bu
 ***
 
 ### `buildfire.datastore.get ( tag <optional>, callback)`
-this method calls the datastore to retrieve plugin data objects in JSON format
+this method calls the datastore to retrieve plugin data objects in JSON format , *and if there are many objects with the same id, only one record randomly will be returned*
 
 *arguments*
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
@@ -50,7 +50,7 @@ buildfire.datastore.getById( '55bfa813032868a0115c5f98','main record',function(e
 ```
 ***
 ### `buildfire.datastore.save (obj, tag <optional>, callback)`
-this method calls the datastore to update **all** plugin data objects that have that tag. *if no object is found it will create one*
+this method calls the datastore to update **all** plugin data objects that have that tag. *if no object is found it will create one, and does not check for duplicates*
 
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
@@ -69,7 +69,7 @@ buildfire.datastore.save({name:"Daniel Hindi", tel:"555-555-5555"}, 'contactInfo
 ```
 ***
 ### `buildfire.datastore.insert (obj, tag <optional>,checkDuplicate , callback)`
-this method calls the datastore to **insert** a data object. *if an object already exists with this tag and checkDuplicate is false it will create another record otherwise a duplicate entry error will return *. Use this method to save multiple records.
+this method calls the datastore to **insert** a data object. *if an object already exists with this tag and checkDuplicate is false it will create another record otherwise a duplicate entry error will return*. Use this method to save multiple records.
 
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
@@ -95,7 +95,7 @@ function addContactRecord(contact){
 
 ***
 ### `buildfire.datastore.bulkInsert (obj, tag <optional>  , callback)`
-this method calls the datastore to **bulkInsert** a data object. *if an object already exists with this tag it*. Use this method to save multiple records with single API call.
+this method calls the datastore to **bulkInsert** a data object. *if an objects already exists with this tag it will create another records*. Use this method to save multiple records with single API call.
 
 *arguments*
 * `obj`: is the JSON array you'd like saved. 
@@ -141,7 +141,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 	else{
 		var rec = records[0];
 		rec.tel='555-333-3333';
-		buildfire.datastore.update(rec,'contactInfo',function(err, status){
+		buildfire.datastore.update(rec.id,'contactInfo',function(err, status){
 			if(err)
 				alert('there was a problem saving your data');
 			else
