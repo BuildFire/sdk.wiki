@@ -34,7 +34,8 @@ none. The audio player is a singleton
 * `addToPlaylist(track)`: adds track to playlist
 * `removeFromPlaylist(index)`: removes track index from playlist
 * `getCurrentTrack(callback)`: calls the callback function with the value of the current track
-* `setTime(sec)': sets the position of the current time of the current audio track
+* `setTime(sec)`: sets the position of the current time of the current audio track
+* `setVolume(percent)`: Set the volume for audio playback.
 
 ### Properties
 * `settings`: is a property that consists of the following methods:
