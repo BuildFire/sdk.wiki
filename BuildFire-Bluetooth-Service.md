@@ -8,12 +8,13 @@ Note: this will not work on the control side of your plugin
 Used on the Widget side communicate with paired bluetooth devices
 
 ### Requirements
-From the Widget
+* From the Widget
+```
 <script src="../../../scripts/buildfire/services/bluetooth/ble.js"></script>
+```
 
-`plugin.json`
-add `bluetooth` in your `feature` array
-` "features" : ["bluetooth"] `
+* in `plugin.json`
+add `bluetooth` in your `feature` array ` "features" : ["bluetooth"] `
 
 ### Example
 https://github.com/BuildFire/bluetoothExamplePlugin
