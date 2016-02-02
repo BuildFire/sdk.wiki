@@ -107,14 +107,14 @@ It is recommended to use the regular datastore get method when there is no use o
 
 ### Supported Data Types
 
-*pluginInstance:*
+####pluginInstance:
 
 Retrieves plugin instances. data holds a plugin instance id or an array of ids to be retrieved in result as an array.
 
 	`data`: "<PLUGIN-INSTANCE-ID>" || ["<PLUGIN-INSTANCE-ID-1>", "<PLUGIN-INSTANCE-ID-2>"]
 	`dataType`: "pluginInstance",
 
-#### Example Data
+*Example Data*
 ```
 {
     id: "56038ca5c3bd16240b4bd5c3",
@@ -137,7 +137,7 @@ Retrieves plugin instances. data holds a plugin instance id or an array of ids t
 }
 ```
 
-*pluginType:*
+####pluginType:
 
 Retrieves plugin types. data holds a plugin type id or an array of ids to be retrieved in result as an array.
 
