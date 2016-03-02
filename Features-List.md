@@ -31,4 +31,25 @@ There are some features should be added to your plugin.json features list in ord
 
    ` "features" : [{"name" : "Calendar"}]
 
-
+## Here is an example of plugin.json with more than features needed
+```
+{
+  "author":"Harry Poter"
+  ,"pluginName":"Event Calendar "
+  ,"pluginDescription":"This is a simple Event Calendar"
+  ,"supportEmail":"support@buildfire.com"
+  ,"control":{
+    "content":{
+      "enabled":true
+    }
+    , "design":{
+      "enabled":true
+    }
+    , "settings":{
+      "enabled":false
+    }
+  },
+  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
+  "languages" : ["en" , "fr"]
+}
+```
