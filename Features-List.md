@@ -11,7 +11,7 @@ There are some features should be added to your plugin.json features list in ord
 
    ` "features" : [{"name" : "Bluetooth"}] ` 
 
-* `BackgroundAudio` : this feature will allow the BackgroundAudio to be working .
+* `BackgroundAudio` : this feature will allow the Background Audio to be working .
 
     _example_ : 
 
