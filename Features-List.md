@@ -1,11 +1,11 @@
 # Features
  
-There are some features should be added to your plugin.json features list in order to make some functionality to be avaiable 
+There are some features should be added to your plugin.json features list in order to make some functionality to be available  
 
 ***
 
 
-* `Blutooth` : 
+* `Bluetooth` : this feature will allow your plugin to communicate with the device Bluetooth functionality 
 
     _example_ : 
 
