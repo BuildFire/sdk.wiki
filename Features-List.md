@@ -1,0 +1,34 @@
+# Features
+ 
+There are some features should be added to your plugin.json features list in order to make some functionality to be avaiable 
+
+***
+
+
+* `Blutooth` : 
+
+    _example_ : 
+
+   ` "features" : [{"name" : "Bluetooth"}] ` 
+
+* `BackgroundAudio` : this feature will allow the BackgroundAudio to be working .
+
+    _example_ : 
+
+   ` "features" : [{"name" : "BackgroundAudio"}] `
+
+
+* `Geo` : this feature will allow the Geo functionality to be working .
+
+    _example_ : 
+
+   ` "features" : [{"name" : "Geo"}]  
+
+
+* `Calendar` : this feature will allow the Calendar functionality to be working .
+
+    _example_ : 
+
+   ` "features" : [{"name" : "Calendar"}]
+
+
