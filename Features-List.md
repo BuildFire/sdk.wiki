@@ -31,7 +31,7 @@ There are some features should be added to your plugin.json features list in ord
 
    ` "features" : [{"name" : "Calendar"}]
 
-## Here is an example of plugin.json with more than features needed
+## Here is an example of plugin.json with more than one feature needed
 ```
 {
   "author":"Harry Poter"
