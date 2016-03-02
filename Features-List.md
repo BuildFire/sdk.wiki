@@ -22,14 +22,14 @@ There are some features should be added to your plugin.json features list in ord
 
     _example_ : 
 
-   ` "features" : [{"name" : "Geo"}]  
+   ` "features" : [{"name" : "Geo"}]  `
 
 
 * `Calendar` : this feature will allow the Calendar functionality to be working .
 
     _example_ : 
 
-   ` "features" : [{"name" : "Calendar"}]
+   ` "features" : [{"name" : "Calendar"}] `
 
 ## Here is an example of plugin.json with more than one feature needed
 ```
