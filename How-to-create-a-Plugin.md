@@ -51,6 +51,8 @@ the control has 3 sections/sub folder *each of which have their own `index.html`
 ### 3. the Widget (folder)
 The **Widget** is the part that is rendered on the device. It **consumes the configuration** made from the control and displays the output.
 
+There can be an optional **.images** folder in your plugin where you can save all the static images that you need on widget side like placeholders. This folder contains a **.nomedia** file which prevents those images from showing up on phone's gallery.
+
 ***
 ### `image.png/icon.png`
 ### 4. the Resources (folder)
