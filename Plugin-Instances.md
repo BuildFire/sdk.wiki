@@ -14,8 +14,8 @@ Typically this is used in launcher or folder type plugins. These types of plugin
 ### `buildfire.pluginInstance.showDialog(options, callback)` 
 Used typically on the control side. This method will display a dialog that allows the user to search and select one or many plugins
 * `options` is an object that consists of the following properties
-    * `prop1` : property description
-    * `prop1` : property description
+    * `skipPluginInstances` : boolean by default it will be false , which shows create plugin instance dialog directly. without showing select plugin instances dialog .
+    * `hideAddPlugin` : boolean by default false , which hide the add plugin button on the plugin instances dialog .
 * `callback` is a function that is called when the dialog is complete
 #### example
 ```
@@ -49,6 +49,22 @@ Will search all the plugins and return results paginated
 #### example
 ```
 buildfire.pluginInstance.search({},function(instances){
+
+});
+
+```
+
+### `buildfire.pluginInstance.showCreatePluginInstancesDialog(options, callback)` 
+Used typically on the control side. This method will display a dialog that allows the user to add a new plugin instance of a specific type  and then return that plugin instance to the caller
+* `options` is an object that consists of the following properties
+    * `prop1` : property description
+    * `prop1` : property description
+* `callback` is a function that is called when the dialog is complete
+#### example
+```
+buildfire.pluginInstance.showCreatePluginInstancesDialog({
+    prop1:""
+},function(instance){
 
 });
 
