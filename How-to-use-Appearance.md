@@ -12,3 +12,11 @@ Use this to hide and show the Header in the Control Panel - Control section. Use
 `buildfire.appearance.setHeaderVisibility(false);`
 
 ***
+
+### `buildfire.appearance.titlebar.show()`
+
+Use this inside the widget to force showing the title bar on the app emulator or the mobile app.
+
+### `buildfire.appearance.titlebar.hide()`
+
+Use this inside the widget to force hiding the title bar on the app emulator or the mobile app.
