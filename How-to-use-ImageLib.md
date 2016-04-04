@@ -1,6 +1,13 @@
 # Description
 Image library is used **to store and manipulate images on the BuildFire image server.** This article goes through the steps for using Image Lib in your plugin.
 
+There are 3 ways you can access your Image Library images:
+1- Directly. When an image is selected from the image lib you are given a url that allows you to access the image directly from the image server
+2- CDN. When you pass the image lib url to the `buildfire.imagelib` framework for resizing or cropping the framework redirects you to a cached version of the manipulated image for speed. However, this still requires an internet connection
+3- Locally. When you pass the image lib url to the `buildfire.imagelib.local` framework for resizing or cropping. The buildfire.js then checks if the image is available locally. If so, it will then serve the image from the local file system for speed and offline more. If not found, then will revert back to the CDN.
+
+The level of complexity of implementation increases from 1 to 3 how ever the  performance increases with each step.
+
 ### `buildfire.imageLib.showDialog(options, callback);`
 This builtin dialog helps the user upload, reuse and manage his images. To open image Lib, you need to use buildfire.
 
@@ -62,7 +69,7 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 
 ***
 
-### `buildfire.imageLib.resizeImage(url, options);`
+### `buildfire.imageLib.resizeImage(url, options);` (CDN mode)
 Because users may upload large high resolution images to the image server, it may be necessary to resize the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to resize it do download a smaller, properly sized image.
 
 *arguments*
@@ -92,7 +99,7 @@ var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/
 
 ***
 
-### `buildfire.imageLib.cropImage(url, options);`
+### `buildfire.imageLib.cropImage(url, options);` (CDN mode)
 Because users may upload large high resolution images to the image server, it may be necessary to crop the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to crop it do download a smaller, properly sized image.
 
 *arguments*
@@ -110,6 +117,63 @@ returns a new url referencing the new cropped image source
 ```
 var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', {width:400,height:400});
 ```
+
+***
+
+### `buildfire.imageLib.local.resizeImage(url, options,callback);` (local mode)
+This option will attempt to fetch the file from the local device if not found it will default back to CDN mode. Because this is meant for use on a physical device. When on the web it will revert to CDN mode. If the file is not located on the device it will also revert back to CDN mode automatically. 
+
+*arguments*
+* `url` this is a url of any standard image given from the image lib or any other accessible source
+* `options`
+    * `width` int or 'full',optional, specifies the width to resize the image to. If 'full' will calculate 100% of device
+    * `height` int or 'full',optional, specifies the height to resize the image to. If 'full' will calculate 100% of device
+    * `disablePixelRation` bool,optional default `false`, disables the multiplier of the screens pixel ration to account for things like retina display
+    * `callback`: a function that is called with the resolved url that is called asynchronously. The standard parameter structure is (`error`,`url`)
+
+*result*
+
+When the `callback` function is called with a successful result it will return a local url or fall back to a CDN url. Either way may be used as any other image url would be
+
+*example*
+```
+buildfire.imageLib.local.resizeImage('[imageurl]', {width:400}, function(err,imgUrl){
+    document.getElementById('image1').src = imgUrl;
+});
+```
+
+***
+
+### `buildfire.imageLib.local.cropImage(url, options,callback);` (local mode)
+This option will attempt to fetch the file from the local device if not found it will default back to CDN mode. Because this is meant for use on a physical device. When on the web it will revert to CDN mode. If the file is not located on the device it will also revert back to CDN mode automatically. 
+
+*arguments*
+* `url` this is a url of any standard image given from the image lib or any other accessible source
+* `options`
+    * `width` int or 'full',optional, specifies the width to resize the image to. If 'full' will calculate 100% of device
+    * `height` int or 'full',optional, specifies the height to resize the image to. If 'full' will calculate 100% of device
+    * `disablePixelRation` bool,optional default `false`, disables the multiplier of the screens pixel ration to account for things like retina display
+    * `callback`: a function that is called with the resolved url that is called asynchronously. The standard parameter structure is (`error`,`url`)
+
+*result*
+
+When the `callback` function is called with a successful result it will return a local url or fall back to a CDN url. Either way may be used as any other image url would be
+
+####DEPENDENCY
+BuildFire uses [smartCrop.js](https://github.com/jwagner/smartcrop.js/) to intelligently crop the image locally. This is extremely useful. However requires you to import `smartcrop.js` from the SDK scripts folder
+```
+<script src='../../scripts/smartcop.js'></script>
+```
+
+*example*
+```
+buildfire.imageLib.local.cropImage('[imageurl]', {width:400}, function(err,imgUrl){
+    document.getElementById('image1').src = imgUrl;
+});
+```
+
+
+
 
 ### Note:
 Because the framework may adjust the width and height of the image based on pixel density it is always a good idea to constrain your image size with CSS and do not rely on the image size fitting perfectly
