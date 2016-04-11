@@ -4,3 +4,6 @@ BuildFire Services are helper javascript singletons that help you access data an
 * [Audio Player](https://github.com/BuildFire/sdk/wiki/BuildFire-Audio-Player-Service)
 * [Bluetooth](https://github.com/BuildFire/sdk/wiki/BuildFire-Bluetooth-Service)
 * [GPS]()
+
+#Background Services
+[How to create a background service](https://github.com/BuildFire/sdk/wiki/BuildFire-Widget-Services)
