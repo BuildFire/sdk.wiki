@@ -90,6 +90,8 @@ this function allows you to share a message
 - No support for images
 
 
+
+
 ##`buildfire.device.onAppBackgrounded`
 ### `buildfire.device.calendar.onAppBackgrounded(event,callback)`
 this function allows you to add an event to fires when an application is put into the background.
@@ -106,7 +108,7 @@ this function allows you to add an event to fires when an application is put int
         );
 ```
 
-```
+
 
 ##`buildfire.device.onAppResumed`
 ### `buildfire.device.calendar.onAppResumed(event,callback)`
