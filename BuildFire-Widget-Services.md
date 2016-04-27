@@ -1,4 +1,4 @@
-Services are pieces of code that run in the background of the app without without having to load the widget of the plugin. A Services is a sub component of a Widget. I.e. that it lives in the widget side of the plugin (only in the app).
+Services are pieces of code that run in the background of the app without having to load the widget of the plugin. A Services is a sub component of a Widget. I.e. that it lives in the widget side of the plugin (only in the app).
 
 While the service structure is very similar to a Widget. One main distinction other than it runs on startup is that it has *no UI*. Any HTML written is only to create the environment needed for the service no UI will be presented in the app
 
