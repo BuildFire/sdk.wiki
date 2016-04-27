@@ -89,3 +89,39 @@ this function allows you to share a message
 **Sharing on Mail App**:
 - No support for images
 
+
+```
+
+##`buildfire.device.onAppBackgrounded`
+### `buildfire.device.calendar.onAppBackgrounded(event,callback)`
+this function allows you to add an event to fires when an application is put into the background.
+#### Arguments  
+- `callback` is a function that is called on when the application is put into the background
+- `allowMultipleHandlers` optional bool param that tells the method to override all other handlers. Default false
+
+#### Example
+```
+ buildfire.device.onAppBackgrounded(
+                function () {
+                        alert('application is put into the background');
+                }
+        );
+```
+
+```
+
+##`buildfire.device.onAppResumed`
+### `buildfire.device.calendar.onAppResumed(event,callback)`
+this function allows you to add an event to fires when an application is retrieved from the background.
+#### Arguments  
+- `callback` is a function that is called on when the application is retrieved from the background
+- `allowMultipleHandlers` optional bool param that tells the method to override all other handlers. Default false
+
+#### Example
+```
+ buildfire.device.onAppResumed(
+                function () {
+                        alert('application is retrieved from the background');
+                }
+        );
+```
