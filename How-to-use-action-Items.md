@@ -30,7 +30,7 @@ openIn: "_blank" or "_system"
 
 * linkToApp
 ```
-"instanceId":"03dd5856-99ed-4950-ad40-6d95a29ef7f2-1449796387765"
+instanceId:"03dd5856-99ed-4950-ad40-6d95a29ef7f2-1449796387765"
 action: "linkToApp"
 ```
 
