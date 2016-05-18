@@ -29,7 +29,7 @@ buildfire.pluginInstance.showDialog({
 
 ### `buildfire.pluginInstance.get(instanceId, callback)` 
 Will fetch a plugins based on  `instanceId` that were passed in  
-* `id` representing plugin instance id
+* `instanceId` representing plugin instance id
 * `callback` is a function that is called with the results
 #### example
 ```
