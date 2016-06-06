@@ -82,15 +82,12 @@ this function allows you watch the devices location and will update you when a c
 ```
  buildfire.geo.watchPosition(
                 {timeout:30000},
-                function (err,position) {
-                    if (err)
-                        alert(err);
-                    else {
+                function (position) {
                         var element = document.getElementById('geolocation');
                         element.innerHTML = 'Latitude: '  + position.coords.latitude      + '<br />' +
                         'Longitude: ' + position.coords.longitude     + '<br />' +
                         '<hr />'      + element.innerHTML;
-                    }
+
 } );
 ```
 
