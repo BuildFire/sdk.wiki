@@ -37,8 +37,10 @@ buildfire.deeplink.getData(function(data){
 
 ```
 
-### `buildfire.deeplink.createLink(obj)` (obsolete) use buildfire.template.get instead 
+### `buildfire.deeplink.createLink(obj)` **obsolete**
 this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
+
+**(obsolete) use buildfire.template.get instead** 
 
 #### example
 ```
