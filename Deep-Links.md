@@ -33,13 +33,13 @@ this takes in a callback function that you can call to retrieve your deeplink da
 #### example
 ```
 buildfire.deeplink.getData(function(data){
-    if(data) alert('deep link data: ' + data);// in case we used the above example to set the data , the data object will be : {myWidgetData : 'data'}
+    if(data) alert('deep link data: ' + data);// in case we used the above example to set the deep link data , the object will be : {myWidgetData : 'data'}
 });
 
 ```
 
 ### `buildfire.template.get(callback)` 
-this will return the Deep Link Url for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
+this will return the deep link URL for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
 
 #### example
 ```
@@ -47,7 +47,7 @@ buildfire.deeplink.template.get(function(err,result) {
 alert(JSON.stringify(result)); 
 // in case we used the above example to set the data 
 // the result will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D 
-// if there is no Deeplink Data it will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344
+// if there is no deep link data it will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344
 });
 
 ```
