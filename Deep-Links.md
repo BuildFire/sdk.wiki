@@ -37,7 +37,7 @@ buildfire.deeplink.getData(function(data){
 
 ```
 
-### `buildfire.deeplink.createLink(obj)` 
+### `buildfire.deeplink.createLink(obj)` (obsolete) use buildfire.template.get instead 
 this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
 
 #### example
@@ -46,7 +46,7 @@ alert ( buildfire.deeplink.createLink('section:7') );
 
 ```
 
-### `buildfire.template.get(callback)` (obsolete) use buildfire.template.get instead 
+### `buildfire.template.get(callback)` 
 this will return the Deep Link Url for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
 
 #### example
