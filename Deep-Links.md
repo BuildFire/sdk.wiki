@@ -27,12 +27,12 @@ alert(result);//The result will be like the following : appdc3app://plugin/ba413
 
 
 ### `buildfire.deeplink.getData(callback)` 
-this takes in a callback function that will be called once the deeplink data is retrieved. This is ONLY used in the widget. Use the `data` to help you navigate deeply into your widget. `data` will be of type `string`
+this takes in a callback function that you can call to retrieve your deeplink data if the app get triggered from deeplink Url . This is ONLY used in the widget. Use the `data` to help you navigate deeply into your widget. `data` will be of type `object`
 
 #### example
 ```
 buildfire.deeplink.getData(function(data){
-    if(data) alert('deep link data: ' + data);
+    if(data) alert('deep link data: ' + data);// in case we used the above example to set the data , the data object will be : {myWidgetData : 'data'}
 });
 
 ```
