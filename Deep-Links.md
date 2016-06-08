@@ -38,7 +38,7 @@ buildfire.deeplink.getData(function(data){
 
 ```
 
-### `buildfire.template.get(callback)` 
+### `buildfire.deeplink.template.get(callback)` 
 this will return the deep link URL for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
 
 #### example
