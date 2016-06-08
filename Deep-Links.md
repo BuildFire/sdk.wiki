@@ -32,3 +32,15 @@ this takes in an object or string and compiles a deep link so that the user may 
 alert ( buildfire.deeplink.createLink('section:7') );
 
 ```
+
+### `buildfire.template.get(callback)` 
+this will return the Deep Link Url for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
+
+#### example
+```
+buildfire.template.get(function(err,result) {
+alert(result)
+});
+
+```
+
