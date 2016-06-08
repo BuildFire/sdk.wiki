@@ -17,6 +17,7 @@ There are some times where you would want to drill down even further into a plug
 ### `buildfire.deeplink.setData(obj, options, callback)` 
 this takes in an object and compiles a deep link with your needed data so that the user may use the link to send others directly into the widget and pass your needed data to your widget so you can use `buildfire.deeplink.getData(callback)` to retrieve your data and do whatever you need with it.This is ONLY used in the Controller. 
 
+`Note : options is not used for the time being you can send it as null`
 #### example
 ```
 buildfire.deeplink.setData({myWidgetData : 'data'} , null , function(err,result) {
@@ -43,7 +44,10 @@ this will return the Deep Link Url for your plugin with the attached Deep Link D
 #### example
 ```
 buildfire.template.get(function(err,result) {
-alert(JSON.stringify(result)); // in case we used the above example to set the data , the result will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D and if there is no Deeplink Data it will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344
+alert(JSON.stringify(result)); 
+// in case we used the above example to set the data 
+// the result will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D 
+// if there is no Deeplink Data it will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344
 });
 
 ```
