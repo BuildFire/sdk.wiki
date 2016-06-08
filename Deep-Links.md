@@ -33,6 +33,17 @@ alert ( buildfire.deeplink.createLink('section:7') );
 
 ```
 
+### `buildfire.setData(obj, options, callback)` 
+this takes in an object and compiles a deep link with your needed data so that the user may use the link to send others directly into the widget and pass your needed data to your plugin so you can use `buildfire.getData(callback)`
+
+#### example
+```
+buildfire.setData.get(function(err,result) {
+alert(result)
+});
+
+```
+
 ### `buildfire.template.get(callback)` 
 this will return the Deep Link Url for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
 
@@ -43,4 +54,3 @@ alert(result)
 });
 
 ```
-
