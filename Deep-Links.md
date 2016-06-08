@@ -46,9 +46,7 @@ alert ( buildfire.deeplink.createLink('section:7') );
 
 ```
 
-
-
-### `buildfire.template.get(callback)` 
+### `buildfire.template.get(callback)` (obsolete) use buildfire.template.get instead 
 this will return the Deep Link Url for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
 
 #### example
