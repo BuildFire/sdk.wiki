@@ -37,17 +37,6 @@ buildfire.deeplink.getData(function(data){
 
 ```
 
-### `buildfire.deeplink.createLink(obj)` **obsolete**
-this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
-
-**(obsolete) use buildfire.template.get instead** 
-
-#### example
-```
-alert ( buildfire.deeplink.createLink('section:7') );
-
-```
-
 ### `buildfire.template.get(callback)` 
 this will return the Deep Link Url for your plugin with the attached Deep Link Data from your side which you've already attach with `buildfire.setData(obj,callback)`  
 
@@ -56,5 +45,16 @@ this will return the Deep Link Url for your plugin with the attached Deep Link D
 buildfire.template.get(function(err,result) {
 alert(JSON.stringify(result)); // in case we used the above example to set the data , the result will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D and if there is no Deeplink Data it will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344
 });
+
+```
+
+### `buildfire.deeplink.createLink(obj)` **obsolete**
+this takes in an object or string and compiles a deep link so that the user may use the link to send others directly into the widget sub section
+
+**(obsolete) use buildfire.template.get instead** 
+
+#### example
+```
+alert ( buildfire.deeplink.createLink('section:7') );
 
 ```
