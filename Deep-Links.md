@@ -43,7 +43,7 @@ this will return the Deep Link Url for your plugin with the attached Deep Link D
 
 #### example
 ```
-buildfire.template.get(function(err,result) {
+buildfire.deeplink.template.get(function(err,result) {
 alert(JSON.stringify(result)); 
 // in case we used the above example to set the data 
 // the result will be : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D 
