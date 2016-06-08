@@ -19,8 +19,8 @@ this takes in an object and compiles a deep link with your needed data so that t
 
 #### example
 ```
-buildfire.deeplink.setData(function(err,result) {
-alert(result);//appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D
+buildfire.deeplink.setData({myWidgetData : 'data'} , null , function(err,result) {
+alert(result);//The result will be like the following : appdc3app://plugin/ba4139dd-09c6-4121-aa4a-c72570af07fc-9997799406344?dld=%7B%22myWidgetData%22%3A%22data%22%7D
 });
 
 ```
