@@ -47,7 +47,6 @@ action: "sendEmail"
 ```
 title: "Send SMS",
 subject : "action Item SMS Example"
-body : "We are testing action Item send SMS"
 phoneNumber: "+1-541-754-3010",
 action: "sendSMS"
 ```
