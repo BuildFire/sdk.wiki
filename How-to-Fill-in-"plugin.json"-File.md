@@ -50,6 +50,16 @@ This file is meant to configure the related preferences for your plugin.
   }
 ```
 
+* `widget` (**not required , default : true **) : this element will be used to show/hide the emulator on the BuildFire control panel and make your plugin controller full width when your plugin gets loaded on the control panel ,
+   _example_ : 
+
+  ```
+     "widget":{
+      "enabled": false or true
+    }
+  
+```
+
 * `features`: the supported features for your plugin.
 
    _example_ : 
