@@ -19,4 +19,6 @@ This is a built in API that allows your widget to schedule local notifications
   * notificationId: The id of the notification that you wish to cancel.
   * `callback(err, data)`: callback function when the notification is canceled. Data contains an id property, which is the id of the newly scheduled notification.
 
-* `onClick`: assign a function that will be called when the notification is clicked. The function takes a parameter data, which is the data property passed in the schedule call.
+### Handlers
+* `onClick(callback)`: calls the  callback function whenever a local notification is clicked.
+    * callback(data): `data` is an object. It originates from the options.data property which is passed in the schedule call.
