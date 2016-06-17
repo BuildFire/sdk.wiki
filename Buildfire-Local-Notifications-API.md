@@ -1,6 +1,6 @@
 ### `buildfire.notifications.localNotification`
 
-This is a built in API that allows your widget to schedule local notifications
+This is a built in API that allows your widget to schedule local notifications. (Note: pending release.)
 
 #### Methods
 *  `requestPermissions(callback)`: use this method to request permissions to notifications from the device.
