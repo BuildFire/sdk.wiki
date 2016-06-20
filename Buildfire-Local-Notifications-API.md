@@ -3,6 +3,9 @@
 This is a built in API that allows your widget to schedule local notifications. (Note: pending release.)
 
 #### Methods
+*  `checkPermissions(callback)`: use this method to check if permissions have been granted to the device.
+   * `callback (err, data)`: Data is true if the permissions have been granted or false if they have not.
+
 *  `requestPermissions(callback)`: use this method to request permissions to notifications from the device. First it checks if permissions have been granted to the app. If permissions have already been granted, the callback receives true. If permission haven't yet been granted, it will request permissions. The callback will then receive the value of that request.
    * `callback (err, data)`: callback function called when permissions are accepted or rejected. Data is true if the permissions are granted or false if they are not.
 
