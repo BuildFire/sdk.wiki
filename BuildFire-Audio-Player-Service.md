@@ -1,4 +1,4 @@
-#`buildfire.services.media.audioPlayer`
+##`buildfire.services.media.audioPlayer`
 
 This is a service that lives on the app user level. It is meant to allow plugins to play audio on the app without interruption from user navigation. It facilitates common audio controls listed below. Also maintains a playlist for the user to access independent of a single plugin. 
 
@@ -13,7 +13,7 @@ From the Control
 `<script src="../../../../scripts/buildfire/services/media/audioPlayer.js"></script>`
 
 ### Example
-https://github.com/BuildFire/sdk/tree/master/plugins/audioPlayerExample
+https://github.com/BuildFire/simpleBuildFireJSExamples/tree/master/exampleAudioPlayer
 
 ### Constructor
 none. The audio player is a singleton
