@@ -24,7 +24,7 @@ Typically used on the control side to add, edit and delete images from your caro
 ```
 
 ### Example
-https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/control/content/index.html
+https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleCarousel/control/content/index.html
 
 ### Constructor
 `var editor = new buildfire.components.carousel.editor([selector],[items optional]);`
@@ -62,7 +62,7 @@ Typically used on the widget side to display the carousel images and handle the 
 ```
 
 ### Example
-https://github.com/BuildFire/sdk/blob/master/plugins/exampleCarousel/widget/index.html
+https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleCarousel/widget/index.html
 
 ### Constructor
 `var viewer = new buildfire.components.carousel.view([selector],[items optional], [mode optional]);`
