@@ -3,6 +3,11 @@
 This is a built in API that allows your widget to schedule local notifications. 
 Note: For existing apps, a hard build is required to add this functionality.
 
+Running Example:
+```
+https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleLocalNotifications/widget/index.html
+```
+
 #### Methods
 *  `checkPermissions(callback)`: use this method to check if permissions have been granted to the device.
    * `callback (err, data)`: Data is true if the permissions have been granted or false if they have not.
