@@ -19,6 +19,14 @@ Note: For existing apps, a hard build is required to add this functionality.
     * returnToPluginInstanceId string (optional)
  * `callback(err, data)`: callback function after the notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled notification.
 
+* `send(options, callback)`: use to send a notification immediately
+  * options: object
+    * title: string
+    * text: string
+    * data: object (optional), data that you want to persist for when the notification is clicked or triggered.
+    * returnToPluginInstanceId string (optional)
+ * `callback(err, data)`: callback function after the notification is completed. Data contains an id property, which is the id of the newly scheduled notification.
+
 * `cancel(notificationId, callback)`: use to cancel a scheduled notification.
   * notificationId: The id of the notification that you wish to cancel.
   * `callback(err, data)`: callback function when the notification is canceled. Data contains an id property, which is the id of the newly scheduled notification.
