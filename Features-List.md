@@ -31,6 +31,12 @@ There are some features should be added to your plugin.json features list to all
 
    ` "features" : [{"name" : "Calendar"}] `
 
+* `Sharing` : this feature will allow your plugin to use sharing functionality .
+
+    _example_ : 
+
+   ` "features" : [{"name" : "sharing"}] `
+
 ## Here is an example of plugin.json with more than one feature needed
 ```
 {
