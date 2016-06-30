@@ -1,7 +1,9 @@
 # **Auth (Authentication)**
 
 Some plugins require the user to be authenticated before continuing on to a particular feature. Auth is used **to login and to register on the BuildFire auth server**. This article goes through the steps for using Auth.
+
 ![Login](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/login.png?v)
+
 ***
 
 ## How to use Auth
@@ -25,6 +27,13 @@ _arguments_
 
 ## `buildfire.auth.getCurrentUser(callback);`
 This method gives the current logged in user.
+
+_arguments_
+* `callback(err,user)`: is a function that is called with the current logged in user if exists.
+    * `err`: if there was an error when attempting to retrieve the user
+    * `user`: the user object containing public user properties 
+
+
 
 _arguments_
 * `callback`: the `callback` function contains the current logged in user.
