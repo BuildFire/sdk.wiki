@@ -51,3 +51,10 @@ This method allows you to pass a `callback` function that is called whenever the
 _arguments_
 * `callback` it’s a callback function contains the current loggedin user.
 * `allowMultipleHandlers`: optional `bool param` that tells the method to override all other handlers. **Default `false`**
+
+##`buildfire.auth. getUserProfile(options,callback);` - (beta)
+This method will pull a public profile for a user if you have the `userId`.
+
+_arguments_
+* 'options: {userId: XXX }'
+* `callback (err, profile)` it’s a callback function contains the profile user.
