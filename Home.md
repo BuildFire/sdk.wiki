@@ -1,4 +1,5 @@
-# BuildFire Plugin SDK
+![BuildFireJS](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png)
+
 This repository provides the framework needed to create a BuildFire Plugin.
 Plugins are components that are added to a BuildFire app (http://buildfire.com) to add additional functionality to the platform. 
 * [How to setup your dev evnvironment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
