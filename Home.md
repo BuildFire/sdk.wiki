@@ -1,7 +1,17 @@
 ![BuildFireJS](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png)
 
-This repository provides the framework needed to create a BuildFire Plugin.
-Plugins are components that are added to a BuildFire app (http://buildfire.com) to add additional functionality to the platform. 
+##What is BuildFireJS?
+`buildfire.js` is a framework that allows `javascript` developers to develop on and extent the __[BuildFire Mobile App Building Platform](http://buildfire.com)__. JS developers can develop "plugins" using the technology stack they already know.
+
+
+<img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/stack.svg" width="600px" />
+
+##Supported Frameworks
+Developers can import any of their favorite client-side JS frameworks like, but not limited to:
+<img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/AngularJSEmberJSReact.jpg" width="600px" />
+
+
+### Index
 * [How to setup your dev evnvironment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
 * [How to create a Plugin](https://github.com/BuildFire/sdk/wiki/How-to-create-a-Plugin)
 * [How to use buildfire.js ](https://github.com/BuildFire/sdk/wiki/How-to-use-buildfire.js)
