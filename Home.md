@@ -13,16 +13,22 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 
 
 ## Topics
-## [Getting Started](https://github.com/BuildFire/sdk/wiki/Getting-Started)
-## [Tutorials] (https://www.youtube.com/watch?v=GiR_8Qc1Xdc&list=UUE-rTKjJx1UmxiHNPtTILdA)
-## [Using the BuildFire API](https://github.com/BuildFire/sdk/wiki/How-to-use-The-BuildFire-API)
-## BuildFire Services
+### [Getting Started](https://github.com/BuildFire/sdk/wiki/Getting-Started)
+### [Tutorials] (https://www.youtube.com/watch?v=GiR_8Qc1Xdc&list=UUE-rTKjJx1UmxiHNPtTILdA)
+### [Using the BuildFire API](https://github.com/BuildFire/sdk/wiki/How-to-use-The-BuildFire-API)
+### BuildFire Services
 * [Hosted Services](https://github.com/BuildFire/sdk/wiki/Using-BuildFire-Hosted-Services)
 * [Device Services](https://github.com/BuildFire/sdk/wiki/BuildFire-Device-Services)
 * [Plugin Service](https://github.com/BuildFire/sdk/wiki/BuildFire-Widget-Services)
 
-## [UI Components](https://github.com/BuildFire/sdk/wiki/BuildFire-Components)
-## [Open Source Plugin](https://github.com/search?q=org%3ABuildFire+plugin)
+### [UI Components](https://github.com/BuildFire/sdk/wiki/BuildFire-Components)
+### [Open Source Plugin](https://github.com/search?q=org%3ABuildFire+plugin)
+
+
+
+***
+
+
 
 
 ### Index
