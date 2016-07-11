@@ -58,3 +58,9 @@ This method will pull a public profile for a user if you have the `userId`.
 _arguments_
 * 'options: {userId: XXX }'
 * `callback (err, profile)` it’s a callback function contains the profile user.
+
+##`buildfire.auth.openProfile(userId);`
+This method will redirect the app to view user profile page.
+
+_arguments_
+* `userId`: 'XXX'
