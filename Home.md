@@ -24,7 +24,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 <a href="https://itunes.apple.com/us/app/buildfire-previewer/id1070036431?mt=8"><img src="http://dev.buildfire.com/images/devportal/ios.jpg" width="100px" /></a> 
      <a href="https://play.google.com/store/apps/details?id=com.buildfire.previewer&hl=en"><img src="http://dev.buildfire.com/images/devportal/android.jpg" width="100px" /></a>
 
-* How to issue a private license
+* [How to issue a private license](https://github.com/BuildFire/sdk/wiki/How-to-issue-a-private-license)
 
 ### [Using the BuildFire API](https://github.com/BuildFire/sdk/wiki/How-to-use-The-BuildFire-API)
 * [How to use buildfire.js ](https://github.com/BuildFire/sdk/wiki/How-to-use-buildfire.js)
