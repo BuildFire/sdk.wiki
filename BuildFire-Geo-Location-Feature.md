@@ -68,8 +68,7 @@ this function allows you watch the devices location and will update you when a c
 
     * maximumAge: Accept a cached position whose age is no greater than the specified time in milliseconds. (Number)
         
-- `callback (error, position)` is a function that is called when the geo location has beed retrieved 
-    * `error` an object with error information, null if no error
+- `callback (position)` is a function that is called when the geo location has beed retrieved. 
     * `position` uses HTML5 compliant structure
         * **'watchId'**        the id you need to keep hold of to clear the watcher when you no longer need it           
         * `coords` object that contains the coordinates 
