@@ -26,17 +26,13 @@ _arguments_
 
 
 ## `buildfire.auth.getCurrentUser(callback);`
-This method gives the current logged in user.
+This method gives the current logged in user in the callback function.
 
 _arguments_
 * `callback(err,user)`: is a function that is called with the current logged in user if exists.
     * `err`: if there was an error when attempting to retrieve the user
     * `user`: the user object containing public user properties 
 
-
-
-_arguments_
-* `callback`: the `callback` function contains the current logged in user.
 
 ## `buildfire.auth.onLogin(callback, [allowMultipleHandlers]);`
 This method allows you to pass a callback function that is called whenever the user is logged in. 
