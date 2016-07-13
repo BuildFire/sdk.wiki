@@ -39,3 +39,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleLocalN
 #### Handlers
 * `onClick(callback)`: calls the  callback function whenever a local notification is clicked.
     * callback(data): `data` is an object. It originates from the options.data property which is passed in the schedule call.
+
+
+#### Notification Behavior
+The iOS and Android operating systems handle notifications slightly different. In iOS a notification only displays when the triggering app is not in focus. In Android the notification is always displaid, regardless of the app being in focus or not. As a result Android users will always see the standard OS notification, while iOS users will only see the standard OS notification when the app is not in focus. To provide a consistent experience across devices the BuildFire local notification API will display a custom dialog for users with iOS, when the app is in focus and the notification is triggered. 
