@@ -31,6 +31,12 @@ There are some features should be added to your plugin.json features list to all
 
    ` "features" : [{"name" : "Calendar"}] `
 
+* `Local Notification` : this feature will allow the app to send local notifications.
+
+    _example_ : 
+
+   ` "features" : [{"name": "localNotification"}] `
+
 * `Sharing` : this feature will allow your plugin to use sharing functionality .
 
     _example_ : 
