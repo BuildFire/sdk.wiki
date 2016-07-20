@@ -40,13 +40,16 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
     * [How to use the Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore)
         * [Data Modifying Operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators)
         * [Search Operators](https://github.com/BuildFire/sdk/wiki/Search-Operators)
+    * [How to use User Data] (https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget)
     * [How to use Auth](https://github.com/BuildFire/sdk/wiki/How-to-use-auth)
     * [How to use the Image Library](https://github.com/BuildFire/sdk/wiki/How-to-use-ImageLib)
     * [How to capture Analytics for your plugin](https://github.com/BuildFire/sdk/wiki/How-to-capture-Analytics-for-your-plugin)
 
 * [Device Services](https://github.com/BuildFire/sdk/wiki/BuildFire-Device-Services)
     * [BuildFire Audio Player Service](https://github.com/BuildFire/sdk/wiki/BuildFire-Audio-Player-Service)
-    * [Deep Link](https://github.com/BuildFire/sdk/wiki/Deep-Links) 
+    * [Deep Link](https://github.com/BuildFire/sdk/wiki/Deep-Links)
+    * [GEO/GPS service] (https://github.com/BuildFire/sdk/wiki/BuildFire-Geo-Location-Feature) 
+    * [Local Notifications](https://github.com/BuildFire/sdk/wiki/Buildfire-Local-Notifications-API)
 
 * [Plugin Service](https://github.com/BuildFire/sdk/wiki/BuildFire-Widget-Services)
     * [BuildFire Services](https://github.com/BuildFire/sdk/wiki/BuildFire-Services)
