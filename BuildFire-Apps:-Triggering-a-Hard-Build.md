@@ -9,4 +9,4 @@ An app will need to go through a build process and be approved in order for cert
 
 * Changing the Splash Screen from the Appearance page in the BuildFire Control Panel.
 * Changing the App Icon from the Appearance page in the BuildFire Control Panel.
-* Changing the App name from the appearance page in the BuildFire Control Panel.
+* Changing the App name from the Appearance page in the BuildFire Control Panel.
