@@ -75,7 +75,7 @@ This file is meant to configure the related preferences for your plugin.
    ` "languages" : ["en" , "fr"] `
   * _Note_ : you **must use** the abbreviation for the language.
 
-* `enableOfflineSupport`: this element will be used to specify whether the plugin on the mobile app side supports working without an online connection or does not. for example if your plugin pulls content from third party servers it cannot work in offline mode.
+* `enableOfflineSupport`: this element will be used to specify whether the plugin on the mobile device side supports working offline (without an internet connection) or does the plugin not support this feature. An example is if your plugin pulls content from third party server, it will work on offline mode.
 
    _example_ : 
 
