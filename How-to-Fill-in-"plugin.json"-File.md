@@ -59,8 +59,8 @@ This file is meant to configure the related preferences for your plugin.
      "widget":{
       "enabled": false or true / default : true
     }
-  
-```
+  ```
+
 
 * `features`: the supported features for your plugin.
 
@@ -75,27 +75,33 @@ This file is meant to configure the related preferences for your plugin.
    ` "languages" : ["en" , "fr"] `
   * _Note_ : you **must use** the abbreviation for the language.
 
-***
+* `enableOfflineSupport`: this element will be used to specify whether the plugin on the mobile app side supports working without an online connection or does not. for example if your plugin pulls content from third party servers it cannot work in offline mode.
+
+   _example_ : 
+
+   ` "enableOfflineSupport" : true `
+  * _Note_ : Datastore operations are supported in both online and offline mode.
+
 
 ## Here is a full example for plugin.json file : 
-```
-{
-  "author":"Harry Poter"
-  ,"pluginName":"Event Calendar "
-  ,"pluginDescription":"This is a simple Event Calendar"
-  ,"supportEmail":"support@buildfire.com"
-  ,"control":{
-    "content":{
-      "enabled":true
-    }
-    , "design":{
-      "enabled":true
-    }
-    , "settings":{
-      "enabled":false
-    }
-  },
-  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
-  "languages" : ["en" , "fr"]
-}
-```
+
+	{
+	  "author":"Harry Poter"
+	  ,"pluginName":"Event Calendar "
+	  ,"pluginDescription":"This is a simple Event Calendar"
+	  ,"supportEmail":"support@buildfire.com"
+	  ,"control":{
+		"content":{
+		  "enabled":true
+		}
+		, "design":{
+		  "enabled":true
+		}
+		, "settings":{
+		  "enabled":false
+		}
+	  },
+	  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
+	  "languages" : ["en" , "fr"],
+	  "enableOfflineSupport": true
+	}
