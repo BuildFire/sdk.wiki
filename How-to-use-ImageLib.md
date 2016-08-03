@@ -2,9 +2,10 @@
 Image library is used **to store and manipulate images on the BuildFire image server.** This article goes through the steps for using Image Lib in your plugin.
 
 There are 3 ways you can access your Image Library images:
-1- Directly. When an image is selected from the image lib you are given a url that allows you to access the image directly from the image server
-2- CDN. When you pass the image lib url to the `buildfire.imagelib` framework for resizing or cropping the framework redirects you to a cached version of the manipulated image for speed. However, this still requires an internet connection
-3- Locally. When you pass the image lib url to the `buildfire.imagelib.local` framework for resizing or cropping. The buildfire.js then checks if the image is available locally. If so, it will then serve the image from the local file system for speed and offline more. If not found, then will revert back to the CDN.
+
+1. Directly. When an image is selected from the image lib you are given a url that allows you to access the image directly from the image server
+2. CDN. When you pass the image lib url to the `buildfire.imagelib` framework for resizing or cropping the framework redirects you to a cached version of the manipulated image for speed. However, this still requires an internet connection
+3. (DEPRECATED) Locally. When you pass the image lib url to the `buildfire.imagelib.local` framework for resizing or cropping. The buildfire.js then checks if the image is available locally. If so, it will then serve the image from the local file system for speed and offline more. If not found, then will revert back to the CDN.
 
 The level of complexity of implementation increases from 1 to 3 how ever the  performance increases with each step.
 
@@ -120,6 +121,8 @@ var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/lo
 
 ***
 
+=== 
+## (DEPRECATED) 
 ### `buildfire.imageLib.local.resizeImage(url, options,callback);` (local mode)
 This option will attempt to fetch the file from the local device if not found it will default back to CDN mode. Because this is meant for use on a physical device. When on the web it will revert to CDN mode. If the file is not located on the device it will also revert back to CDN mode automatically. 
 
@@ -143,7 +146,7 @@ buildfire.imageLib.local.resizeImage('[imageurl]', {width:400}, function(err,img
 ```
 
 ***
-
+## (DEPRECATED) 
 ### `buildfire.imageLib.local.cropImage(url, options,callback);` (local mode)
 This option will attempt to fetch the file from the local device if not found it will default back to CDN mode. Because this is meant for use on a physical device. When on the web it will revert to CDN mode. If the file is not located on the device it will also revert back to CDN mode automatically. 
 
