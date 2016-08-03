@@ -63,7 +63,7 @@ The **Resources** is the **default images** which will be used for your **widget
 
  * **Note**: This folder is only for default widget icon and default widget image. You can replace those two files if you need to override the default widget image and default icon image. **Don't add any other files in this folder, any dependencies in this folder WILL NOT be carried over to the app.**
 
-![Control Panel](http://gdriv.es/appfactory/AppFActoryPanel.png)
+![Control Panel](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/Control+Panel.png?v=1)
 
 #### So where do I put my resources and assets?
 You can place your resources and assets like javascript files, images, css files ...etc in the same folder and the `widget` or `control`. You can also add them into subfolders as you would a web project. One important note is to reference the assets through a **relative path** and not absolute path since they will be moved around. 
