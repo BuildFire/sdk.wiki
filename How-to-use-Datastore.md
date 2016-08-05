@@ -111,7 +111,7 @@ function addContactRecord(contacts){
 		if(err)
 			alert('there was a problem saving your data');
 		else
-			alert( contact.name + ' saved successfully');
+			alert(' saved successfully');
 	});
 };
 
