@@ -141,7 +141,7 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 	else{
 		var rec = records[0];
 		rec.tel='555-333-3333';
-		buildfire.datastore.update(rec.id,'contactInfo',function(err, status){
+		buildfire.datastore.update(rec.id,rec,'contactInfo',function(err, status){
 			if(err)
 				alert('there was a problem saving your data');
 			else
