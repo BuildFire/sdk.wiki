@@ -60,7 +60,7 @@ this method calls the datastore to update **all** plugin data objects that have 
 
 *example*
 ```
-buildfire.datastore.save({name:"Daniel Hindi", tel:"555-555-5555"}, 'contactInfo',function(err,data){
+buildfire.datastore.save({name:"your name", tel:"555-555-5555"}, 'contactInfo',function(err,data){
     if(err)
         alert('there was a problem saving your data');
     else
