@@ -34,5 +34,27 @@ buildfire.localStorage.setItem("myName","Daniel Hindi", function(error,result){
           console.error("something went wrong!", error);
      else
           console.log("All is well, data saved and other plugins can now access it");
-     });
+});
+```
+
+
+## `buildfire.localStorage.getItem(key,callback)`
+This method will retrieve the previously saved value under this `key'. 
+###Parameters
+* key (string): this is the unique identifier for your data. 
+* callback (function) : this is the function that will be called with the operation is completed. 
+    *Parameters*
+    * error: if there is an error this will be set with the error object
+    * value: will return a string or undefined if not found.
+
+###Example
+```
+buildfire.localStorage.getItem("myName", function(error,value){
+     if(error)
+          console.error("something went wrong!", error);
+     else if (value)
+          console.log("name: " , value);
+     else
+          console.log("nothing was previously saved");
+});
 ```
