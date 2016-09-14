@@ -58,3 +58,23 @@ buildfire.localStorage.getItem("myName", function(error,value){
           console.log("nothing was previously saved");
 });
 ```
+
+
+## `buildfire.localStorage.removeItem(key,callback)`
+This method will remove the previously saved value under this `key'. 
+###Parameters
+* key (string): this is the unique identifier for your data. 
+* callback (function) : this is the function that will be called with the operation is completed. 
+    *Parameters*
+    * error: if there is an error this will be set with the error object
+    * value: will return true if all went well.
+
+###Example
+```
+buildfire.localStorage.removeItem("myName", function(error,result){
+     if(error)
+          console.error("something went wrong!", error);   
+     else
+          console.log("value removed");
+});
+```
