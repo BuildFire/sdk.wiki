@@ -29,10 +29,10 @@ This method will tell the app to save the `value` under this `key'.
 
 ###Example
 ```
-       buildfire.localStorage.setItem("myName","Daniel Hindi", function(error,result){
-            if(error)
-                console.error("something went wrong!", error);
-            else
-                console.log("All is well, data saved and other plugins can now access it");
-        });
+buildfire.localStorage.setItem("myName","Daniel Hindi", function(error,result){
+     if(error)
+          console.error("something went wrong!", error);
+     else
+          console.log("All is well, data saved and other plugins can now access it");
+     });
 ```
