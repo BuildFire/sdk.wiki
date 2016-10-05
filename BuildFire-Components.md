@@ -1,4 +1,4 @@
-BuildFire Components are helper java script classes that help you add common functionality to your plugins with ease.
+BuildFire Components are helper JavaScript classes that help you add common functionality to your plugins with ease.
 
 #Components
 * [Image Carousel](https://github.com/BuildFire/sdk/wiki/BuildFire-Carousel-Component)
