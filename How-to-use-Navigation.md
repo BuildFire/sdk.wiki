@@ -4,11 +4,11 @@ Use this property to navigate to other plugins, home or even an external web pag
 ### `buildfire.navigation.navigateTo (pluginData)`
 Use this method to **navigate away to a different plugin**. This is used commonly in **Launcher or Folder type plugins.** 
 
-* pluginData: object
-    * pluginId: string. The id of the plugin type you'd like to navigate to.
-    * instanceId: string. The the instance of the plugin you'd like to navigate to.
-    * folderName: string. The folder name of the plugin that you'd like to navigate to.
-    * title: string. The title that should show up in the title bar once the plugin is loaded.
+* `pluginData` (object)
+    * `pluginId` (string) The id of the plugin type you'd like to navigate to.
+    * `instanceId` (string) The the instance of the plugin you'd like to navigate to.
+    * `folderName` (string) The folder name of the plugin that you'd like to navigate to.
+    * `title` (string) The title that should show up in the title bar once the plugin is loaded.
 
 ***
 ### `buildfire.navigation.navigateHome ()`
