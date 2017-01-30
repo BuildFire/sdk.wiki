@@ -5,7 +5,7 @@ Mobile app users are extremely demanding and do not tolerate lag very well. So w
 ##Perception is King
 There will be times when the app will need to call a function that will take long and there is no way around it. When you encounter this is important to change the perception of the user to better tolerate the wait. A simple example of this is lazy loading. Technically if i were to load 100 images all at once, the total wait time for the list to load is much less than loading 10 at a time then waiting for a scroll event to load the next 10. However, for the user it felt almost instant.
 
-## Cache when you can
+## Cache me when you can
 BuildFire [Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore) helps cache your data when loaded on the device. However, you shouldn't rely on this in your design. When possible cache results and images for subsequent loads then in the back end check if there has been an update and gracefully update the content. If possible don't re-render the entire DOM just update what needs to be updated.
 
 ##Pick your JS framework wisely
