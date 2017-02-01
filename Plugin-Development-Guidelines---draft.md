@@ -45,15 +45,6 @@ https://developers.google.com/web/fundamentals/performance/rendering/optimize-ja
 https://developers.google.com/web/fundamentals/performance/poor-connectivity/
 
 
-Readability is not a concern. Merge as much into one file as possible
-Designs/Layouts are only allowed to be implemented via CSS. if CSS is not enough then cancel the layout
-Images are to reserve the area it needs even before the src is loaded. i.e. no expanding as images are loaded
-No DOM thrashing!!! 
-Control Constraints:
-I dont care do whatever you want. You can reuse the current folder plugin as a starting point if you like
-
-
-
 #Ref
 https://developers.google.com/web/fundamentals/performance/rendering/
 
