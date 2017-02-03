@@ -26,6 +26,7 @@ none. The audio player is a singleton
         * if `number` then it tries to find that track index from the playlist
         * if `object` then it assumes its of type `Track` see below
 * `pause()` : this will pause the current track
+* `isPaused(callback)` : this will check if audio is playing or not. `callback` is a `function(err, paused)` where `paused` is a `boolean`
 * `skip(sec)`: skips forward the indicated seconds forward
 * `next()`: plays the next item in the playlist
 * `previous()`: plays the previous item in the playlist
