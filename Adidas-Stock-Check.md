@@ -33,7 +33,7 @@
                     <h4 class="modal-title">Donate</h4>
                 </div>
                 <div class="modal-body">
-                    <p class="bold">Donators who have donated more than &euro; 3,00 are placed at the bottom of the page.</p>
+     
                     <form action="">
                         <!--<div class="form-group">-->
                         <!--Donation amount (&euro;)-->
@@ -59,7 +59,7 @@
         <div class="row">
             <div class="col-md-8">
                 <div class="pull-left">
-                    <h1>YZY.IO
+                    <h1>exw16
                         <small>Adidas Stock Checker</small>
                     </h1>
                 </div>
