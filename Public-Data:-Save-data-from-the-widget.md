@@ -17,7 +17,7 @@ this method calls the publicData to retrieve plugin data objects in JSON format 
 
 *arguments*
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `callback`: is a function that is called when the data is retrieved from the userData. 
+* `callback`: is a function that is called when the data is retrieved from the publicData. 
 `function(err,data){}`
 
 *example*
@@ -36,7 +36,7 @@ this method calls the publicData to retrieve plugin data objects in JSON format
 *arguments*
 * `id`: is used to specify a particular object to get
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `callback`: is a function that is called when the data is retrieved from the userData. 
+* `callback`: is a function that is called when the data is retrieved from the publicData. 
 `function(err,data){}`
 
 *example*
@@ -126,7 +126,7 @@ this method calls the publicData to **update** the data object that matches that
 * `id` : is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
 * `obj`: can be one of two options 
     1. The JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
-    2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the userData to influence certain properties only
+    2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the publicData to influence certain properties only
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
