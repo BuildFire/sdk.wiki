@@ -2,7 +2,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Adidas Stock Checker :: YZY.IO Tools</title>
+    <title>Adidas Stock Checker :: STOCK</title>
 
     <meta name="description" content="Check real-time Adidas stock levels. Check NMD and Yeezy stock live in your browser! Support for US, CA, US and AU.">
     <meta name="keywords"
@@ -18,7 +18,7 @@
     <link rel="stylesheet" href="/assets/fonts.css">
 
     <meta name="twitter:card" content="summary"/>
-    <meta name="twitter:site" content="@yzyio"/>
+    <meta name="twitter:site" content="@roiis_royce"/>
     <meta name="twitter:title" content="Online Adidas stock checker"/>
     <meta name="twitter:description" content="View total and specific stock for Adidas NMD, Yeezy or other items."/>
     <meta name="twitter:image" content="http://tools.yzy.io/assets/logo.png"/>
@@ -67,7 +67,7 @@
             <div class="col-md-4">
                 <div class="pull-right">
                     <div class="top-right text-right">
-                        <a href="http://tools.yzy.io">Tools</a> - <a href="https://github.com/yzyio/adidas-stock-checker" target="_blank">Source Code</a> - <a href="https://twitter.com/TerryBommels" target="_blank">Twitter</a>
+                        <a href="http://luxurymafia.xyz</a> - <a href="https://github.com/yzyio/adidas-stock-checker" target="_blank">Source Code</a> - <a href="https://twitter.com/roiis_royce" target="_blank">Twitter</a>
                     </div>
                 </div>
             </div>
