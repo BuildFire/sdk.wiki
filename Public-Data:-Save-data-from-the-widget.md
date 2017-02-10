@@ -188,6 +188,7 @@ buildfire.datastore.searchAndUpdate({"active":false},{$set:{"active":true}},'con
 ```
 
 *example*
+The below example explain how to update and set values in side array of the data object
 ```
 function addContactRecord(contacts){
 	buildfire.publicData.bulkInsert(contacts, 'contactInfo', function(err,data){
@@ -201,8 +202,8 @@ function addContactRecord(contacts){
 addContactRecord ( [{name:"John Doe", tel:"555-111-1111", addresses:[{city:"San Diego"}]},{name:"Mike Rotch", tel:"555-222-2222"}] );
 
 
-//update all object has name="John Doe" and add new address to addresses list
-buildfire.datastore.searchAndUpdate({"name":"John Doe"},{ $push: { addresses: {city:"Los Angeles"}} } },'contactInfo',function(err,data){
+//update all object has name="John Doe" and has city="San Diego" and add state "CA"
+buildfire.datastore.searchAndUpdate({"name":"John Doe", "addresses.city": "San Diego"}, { $set: { "addresses.$.state": "CA"}} ,'contactInfo',function(err,data){
 	console.log(data);
 });
 
