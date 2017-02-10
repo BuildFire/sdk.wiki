@@ -188,7 +188,6 @@ buildfire.datastore.searchAndUpdate({"active":false},{$set:{"active":true}},'con
 ```
 
 *example*
-Another example
 ```
 function addContactRecord(contacts){
 	buildfire.publicData.bulkInsert(contacts, 'contactInfo', function(err,data){
