@@ -153,6 +153,63 @@ buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,recor
 ```
 
 ***
+### `buildfire.datastore.searchAndUpdate(search, obj, tag <optional>, callback)`
+this method calls the datastore to **search and update** the data object that matches that tag and search query. Use this method to update a multiple records or to update spacific element on each record.
+
+*arguments*
+* `search` : is a JSON object that contains the filter.
+* `obj`: can be one of two options 
+    1. The JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit).
+    2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the datastore to influence certain properties only
+* `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
+* `callback`: is a function that is called with the status of your save. 
+`function(err,status){}`
+
+*example*
+The below exmaple show you how to update multiple that macthed the tag and search query
+```
+function addContactRecord(contacts){
+	buildfire.datastore.bulkInsert(contacts, 'contactInfo', function(err,data){
+		if(err)
+			alert('there was a problem saving your data');
+		else
+			alert( ' saved successfully');
+	});
+};
+
+addContactRecord ( [{name:"John Doe", tel:"555-111-1111", active:false},{name:"John Doe", tel:"555-222-2222", active:true}] );
+
+
+//update all objects that has value active=false to active=true
+buildfire.datastore.searchAndUpdate({"active":false},{$set:{"active":true}},'contactInfo',function(err,data){
+	console.log(data);
+});
+
+```
+
+*example*
+The below example explain how to update and set values in side array of the data object
+```
+function addContactRecord(contacts){
+	buildfire.datastore.bulkInsert(contacts, 'contactInfo', function(err,data){
+		if(err)
+			alert('there was a problem saving your data');
+		else
+			alert( ' saved successfully');
+	});
+};
+
+addContactRecord ( [{name:"John Doe", tel:"555-111-1111", addresses:[{city:"San Diego"}]},{name:"Mike Rotch", tel:"555-222-2222"}] );
+
+
+//update all object has name="John Doe" and has city="San Diego" and add state "CA"
+buildfire.datastore.searchAndUpdate({"name":"John Doe", "addresses.city": "San Diego"}, { $set: { "addresses.$.state": "CA"}} ,'contactInfo',function(err,data){
+	console.log(data);
+});
+
+```
+
+***
 ### `buildfire.datastore.delete(id, tag <optional>, callback)`
 this method calls the datastore to **delete** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*.
 
