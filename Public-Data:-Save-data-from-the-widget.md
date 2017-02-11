@@ -181,7 +181,7 @@ addContactRecord ( [{name:"John Doe", tel:"555-111-1111", active:false},{name:"J
 
 
 //update all objects that has value active=false to active=true
-buildfire.datastore.searchAndUpdate({"active":false},{$set:{"active":true}},'contactInfo',function(err,data){
+buildfire.publicData.searchAndUpdate({"active":false},{$set:{"active":true}},'contactInfo',function(err,data){
 	console.log(data);
 });
 
@@ -203,7 +203,7 @@ addContactRecord ( [{name:"John Doe", tel:"555-111-1111", addresses:[{city:"San 
 
 
 //update all object has name="John Doe" and has city="San Diego" and add state "CA"
-buildfire.datastore.searchAndUpdate({"name":"John Doe", "addresses.city": "San Diego"}, { $set: { "addresses.$.state": "CA"}} ,'contactInfo',function(err,data){
+buildfire.publicData.searchAndUpdate({"name":"John Doe", "addresses.city": "San Diego"}, { $set: { "addresses.$.state": "CA"}} ,'contactInfo',function(err,data){
 	console.log(data);
 });
 
