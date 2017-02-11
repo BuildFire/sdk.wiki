@@ -336,7 +336,7 @@ buildfire.publicData.search( searchOptions , 'contactInfo',function(err,data){
 ```
 
 ### `buildfire.publicData.onUpdate(callback,[allowMultipleHandlers])`
-this method allows you to pass a callback function that is called whenever the control updates data in the datastore. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
+this method allows you to pass a callback function that is called whenever the control updates data in the publicData. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
 
 *arguments*
 * `callback`: is a function that is called with the status of your save. 
