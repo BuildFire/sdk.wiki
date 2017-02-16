@@ -43,8 +43,8 @@ none. `inAppPurchase` is a singleton
     * `callback (err, products)`: callback function called when command is completed. may not be called if user leaves the purchase. Will return the result of the purchase request if request is successful (the request not the purchase itself). result will be one of these: 
 
         * `{ product: approvedProduct, isApproved: true }` if payment is approved
-        * `{ product: approvedProduct, hasErrors: true }` if an error happened
-        * `{ product: approvedProduct, isCancelled: true }` if payment is cancelled
+        * `{ product: product, hasErrors: true }` if an error happened
+        * `{ product: cancelledProduct, isCancelled: true }` if payment is cancelled
 
 #### Example
 
