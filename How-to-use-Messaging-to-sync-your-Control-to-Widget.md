@@ -1,7 +1,7 @@
 Use messaging to communicate messages to and from the widget and control. Use this *within the Control Panel Only*.
 
 
-# `buildfire.messaging.sendMessageToControl(message)`
+#`buildfire.messaging.sendMessageToControl(message)`
 this method allows you to send a message from the widget to the active control (content, design or settings) 
 
 *arguments*
