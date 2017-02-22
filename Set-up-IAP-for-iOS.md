@@ -34,6 +34,7 @@ For further information, please see [this link](https://developer.apple.com/libr
 ## Setting products up in BuildFire. 
 
 * From the BuildFire control panel, select Settings->Purchase Settings:
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/BF-purchase-settings.png)
 * On this menu, you add the products for both iOS and Android. Please note, for iOS, there is no key needed, your products are automatically associated with your application's bundle ID. Enter the product ID that you entered into iTunesConnect exactly as you entered it. This field is case sensitive and if there is any difference between your product ID in BuildFire and your productID in iTunes connect, IAP will not work.
 * Once you have entered all the products that your app will be using, it is time to associate your product with a plugin that a user can purchase. The easiest way to do this is to navigate to a plugin you would like to sell. You will notice there is now a purchase tab on the plugin. Select "Require Purchase" and associate the product with the product you entered:
 * Finally, hit publish, so your settings are reflected on user's apps.
