@@ -17,11 +17,14 @@ If you need help with your tax info, please contact an certified accountant.
 ### Set up products in iTunes Connect.
      
 * Once you have your agreements, set up in iTunes, you need to create products for your app.
+
 ![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/my-apps.png)
 * Under the app that you want to add purchases to, select "Features" and select "In- App Purchases"
 
 ![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/IAP+Menu.png)
 * Add an In App Purchase by selecting the + button
+
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/add-products.png)
 * Select Non-Consumable Product. Note: Only Non-Consumable products are supported currently.
 * Complete the form for your product. All information needs to be completed before your IAP will be valid. The most important field on this form is Product ID. This is a unique identifier which your app will use when completing transactions. It will also be needed when you enter these products into BuildFire. Also make sure that your product is "cleared for sale." If you have completed all fields, your list of purchases should look like this:
 
