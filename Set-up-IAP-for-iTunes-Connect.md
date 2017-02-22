@@ -19,6 +19,7 @@ If you need help with your tax info, please contact an certified accountant.
 * Once you have your agreements, set up in iTunes, you need to create products for your app.
 ![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/my-apps.png)
 * Under the app that you want to add purchases to, select "Features" and select "In- App Purchases"
+
 ![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/IAP+Menu.png)
 * Add an In App Purchase by selecting the + button
 * Select Non-Consumable Product. Note: Only Non-Consumable products are supported currently.
