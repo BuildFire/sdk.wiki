@@ -14,6 +14,7 @@ For more information on setting up contracts, please read [this article](https:/
 If you need help with your tax info, please contact an certified accountant.
 
 2. Set up products in iTunes Connect.
+     
      A. Once you have your agreements, set up in iTunes, you need to create products
 for your app.
 
