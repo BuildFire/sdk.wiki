@@ -14,6 +14,8 @@ If you haven't setup your app for IAP in buildfire or have added products go thr
 
 https://github.com/BuildFire/sdk/wiki/Setup-IAP-for-Google-Play
 
+https://github.com/BuildFire/sdk/wiki/Set-up-IAP-for-iOS
+
 ### `buildfire.services.commerce.inAppPurchase`
 Use this service on the widget side to retrieve products and make purchases. This service can also be used on the control side also but only for products retrieval.
 
