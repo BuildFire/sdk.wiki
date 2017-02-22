@@ -11,4 +11,4 @@ You need to request the Paid Applications contract. Then you need to fill out yo
 ![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/agreements-setup.png)
 
 For more information on setting up contracts, please read [this article](https:// developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/ iTunesConnect_Guide/Chapters/ManagingContractsandBanking.html).
-If you need help with your Tax info, please contact an certified accountant.
+If you need help with your tax info, please contact an certified accountant.
