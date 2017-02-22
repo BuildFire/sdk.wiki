@@ -1,0 +1,15 @@
+## Setting up agreements, tax and banking in iTunes Connect
+
+Note: The first submission of IAP, requires a new version to be submitted to Apple. Subsequent submissions of IAPs do not require a new app submission.
+1. Set up Agreements, Tax and Banking. This is very important. If you do not have a paid apps contract with Apple, you cannot use IAP. In iTunes Connect select the Agreements, Tax and Banking icon:
+
+![](	 https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/agreements-tax-bankinbg.png)     ￼
+    
+You need to request the Paid Applications contract. Then you need to fill out your contact, banking and tax information. If any of these are not completed, IAP will not work. 
+    When you are completed, your contracts should look like this (Note, contract number has been redacted)
+    ￼
+![](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/iOS/agreements-setup.png)
+
+    For more information on setting up contracts, please read [this article](https://developer.apple.com/library/content/documentation/LanguagesUtilities/Conceptual/iTunesConnect_Guide/Chapters/ManagingContractsandBanking.html)
+    If you need help with your Tax info, please contact an certified accountant.
+
