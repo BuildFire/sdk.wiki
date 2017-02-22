@@ -1,8 +1,10 @@
 ## Getting Your License Key from Google Play
  
 In order to be able to use in app purchases for Google Play the license key must be retrieved which will next be saved in Buildfire.
- 
-This key can be retrieved from Google play developer account under “Services & APIs” for that Buildfire app as highlighted below in red.
+
+From the Google Play Developer Console navigate first to the Buildfire app you wish to enable purchases for.
+
+The license key can be retrieved from the Google Play app under “Services & APIs” as highlighted below in red.
 
 ![Key](https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/IAP/KEY.png)
 
