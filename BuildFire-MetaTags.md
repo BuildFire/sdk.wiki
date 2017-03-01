@@ -18,9 +18,9 @@ Here is a list of the available Meta Tags and the functionality for each :
 * disableExternalLinkOverride : by adding this meta tags all the anchor elements in your page will not be opened through InAppBrowser plugin instead it will allow the anchor element to be open in the standard cordova webview . for more information about InAppBrowser plugin please check https://github.com/apache/cordova-plugin-inappbrowser.
 
 
-#### Note
+### Note
 
-If you need to use a combination of BuildFire meta tags you have to do it like the following and not adding multiple BuildFire meta tags to your page : 
+**If you need to use a combination of BuildFire meta tags** you have to do it like the following and not adding multiple BuildFire meta tags to your page : 
 
 ``` <meta name="buildfire" content="disableTheme,disableFastClick"> ```
 
