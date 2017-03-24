@@ -263,11 +263,11 @@ this method calls the publicData to **search** through objects that matches that
  ***and for pagination you can either use:***
 
 * `page` : is number that determine the page that need to retrieve.
-* `pageSize`: is a number of record per page , the max value is ***20***.
+* `pageSize`: is a number of record per page , the max value is ***50***.
 
  ***Or use:***
 * `skip` : is number of record that you need to skip.
-* `limit`: is a number of record for this call, the max value is ***20***.
+* `limit`: is a number of record for this call, the max value is ***50***.
 
 ***
 
