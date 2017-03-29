@@ -29,7 +29,7 @@ _example:_
  
 ***
 
-### Poping Breadcrumbs: ###
+### Popping Breadcrumbs: ###
 
 Whenever you would want to go back one level in your own plugin breadcrumbs and wish to reflect this in the breadcrumb simply use `pop` to pop the latest breadcrumb in breadcrumb history.
 
