@@ -278,8 +278,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"page":"0",
-"pageSize":"10"
+"page":0,
+"pageSize":10
 };
 
 buildfire.publicData.search( searchOptions , 'contactInfo',function(err,records){
