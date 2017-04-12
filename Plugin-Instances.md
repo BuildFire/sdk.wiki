@@ -21,7 +21,7 @@ Used typically on the control side. This method will display a dialog that allow
 ```
 buildfire.pluginInstance.showDialog({
     prop1:""
-},function(instances){
+},function(error, instances){
 
 });
 
@@ -33,7 +33,7 @@ Will fetch a plugins based on  `instanceId` that were passed in
 * `callback` is a function that is called with the results
 #### example
 ```
-buildfire.pluginInstance.get(['123','321'],function(instances){
+buildfire.pluginInstance.get(['123','321'],function(error,instances){
 
 });
 
@@ -48,7 +48,7 @@ Will search all the plugins and return results paginated
 * `callback` is a function that is called with the results
 #### example
 ```
-buildfire.pluginInstance.search({},function(instances){
+buildfire.pluginInstance.search({},function(error, instances){
 
 });
 
@@ -64,7 +64,7 @@ Used typically on the control side. This method will display a dialog that allow
 ```
 buildfire.pluginInstance.showCreatePluginInstancesDialog({
     prop1:""
-},function(instance){
+},function(error, instance){
 
 });
 
