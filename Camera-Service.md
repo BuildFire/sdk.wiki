@@ -1,4 +1,4 @@
-This service accesses the devices camera.
+This service accesses the device's camera.
 
 # Using the service
 
