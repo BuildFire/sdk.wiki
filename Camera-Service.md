@@ -15,7 +15,7 @@ A new namespace becomes avaiable `buildfire.services.camera`. This represents a 
 ###Methods:
 `buildfire.services.camera.getPicture(options, callback)` this will open the device's default camera application that allows users to snap pictures by default. It may also ask the user for permission to access the Camera if it hasn't previously.
 * `options`: this is an object containing the various options available
-    `https://github.com/apache/cordova-plugin-camera#cameracameraoptions--object`
+    [https://github.com/apache/cordova-plugin-camera#cameracameraoptions--object](https://github.com/apache/cordova-plugin-camera#cameracameraoptions--object)
 
 * `callback`: callback function that provides the image data or err incase there is an error
 
