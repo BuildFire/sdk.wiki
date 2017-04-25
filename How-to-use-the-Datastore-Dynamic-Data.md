@@ -11,7 +11,7 @@ While this doesnt apply everywhere, there are some instances where you cannot st
 If you were developing a **folder plugin** that the app owner could add other plugin instances in. You cant simply save the selected plugin instances `titles` , `images` ,...etc because these are referencing data that may be changes outside of your plugin. If you do save ti locally it would simply be a snapshot in time.
 With Dynamic Data injection you can just keep reference to the plugins and at run time the datastore will inject the latest data properties into your object.
  
-##Data Structure
+## Data Structure
 
 The `_buildfire` object should have the following structure:
 
@@ -107,7 +107,7 @@ It is recommended to use the regular datastore get method when there is no use o
 
 ### Supported Data Types
 
-####pluginInstance:
+#### pluginInstance:
 
 Retrieves plugin instances. data holds a plugin instance id or an array of ids to be retrieved in result as an array.
 
@@ -137,7 +137,7 @@ Retrieves plugin instances. data holds a plugin instance id or an array of ids t
 }
 ```
 
-####pluginType:
+#### pluginType:
 
 Retrieves plugin types. data holds a plugin type id or an array of ids to be retrieved in result as an array.
 
