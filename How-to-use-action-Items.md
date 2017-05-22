@@ -42,6 +42,11 @@ body : "We are testing action Item send Email"
 email: "support@buildfire.com",
 action: "sendEmail"
 ```
+* callNumber
+```
+phoneNumber: "+1-541-754-3010",
+action: "callNumber"
+```
 
 * sendSMS
 ```
