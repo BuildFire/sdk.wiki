@@ -127,14 +127,3 @@ function fileWritten(error){
 
 buildfire.services.fileManager.writeFileAsText(options, fileWritten  );
 ````
-    /*
-     * options= {
-     *    path // where is the file
-     *   , fileName // whats the file name
-     *   , content // the string you want to save to the file
-     *   , append // add to end
-     * }
-     */
-    fm.writeFileAsText = function (options,  callback) {
-        buildfire._sendPacket(new Packet(null,"fileManager.writeFileAsText",options),callback);
-    };
