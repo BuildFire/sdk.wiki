@@ -1,8 +1,8 @@
 This service accesses the device camera and scans for barcodes in their various forms.
 
-#Using the service
+# Using the service
 
-##Prerequisites 
+## Prerequisites 
 This only works on the Widget side of a plugin. On the widget page you need to include `scripts/buildfire/services/camera/barcodeScanner.js`:
 ````
 <script src="../../../scripts/buildfire/services/camera/barcodeScanner.js"></script>
@@ -10,10 +10,10 @@ This only works on the Widget side of a plugin. On the widget page you need to i
 
 Your plugin also needs to include the [Feature](https://github.com/BuildFire/sdk/wiki/Features-List) `BarCodeScanner`
 
-##Implementation
+## Implementation
 A new namespace becomes avaiable `buildfire.services.camera.barcodeScanner`. This represents a singleton object `barcodeScanner`
 
-###Methods:
+### Methods:
 `barcodeScanner.scan(options, callback)` this will invoke the scanning process. It may also ask the user for permission to access the Camera if it hasn't previously.
 * `options`: this is an object containing the various options available
     * `preferFrontCamera` : bool. Preference to start with the Front Camera or Back if available on the device.
@@ -40,7 +40,7 @@ buildfire.services.camera.barcodeScanner.scan(
     );
 ````
  
-##Supported Barcode Formats
+## Supported Barcode Formats
 The following barcode types are currently supported:
 
 ### Android
@@ -62,7 +62,7 @@ Not by default, but supported if you pass in the "formats" option:
 * PDF417
 * AZTEC
 
-###iOS
+### iOS
 * QR_CODE
 * DATA_MATRIX
 * UPC_E
