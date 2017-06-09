@@ -2,7 +2,8 @@ File Services are services that allow you to access the file system in a limited
 
 NOTE: This only works on the device. You cannot use this on the Control side of a plugin nor- on the web version of the widget
 
-# File Manager `buildfire.services.fileSystem.fileManager`
+# File Manager 
+## `buildfire.services.fileSystem.fileManager`
 Must include:
 ````
 <script src="../../../scripts/buildfire/services/fileSystem/fileManager.js"></script>
