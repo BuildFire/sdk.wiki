@@ -29,3 +29,26 @@ You can customize the behavior of your control panel using these optional plugin
    _example_ : 
 
    ` "singleton": true `
+
+### Menu Elements: 
+
+This features allows you to add a link to your plugin instance(s) from the left hand navigation of the control panel. The menu item can be a top level link, or can be a submenu item under "Plugins". You can specify the text used for the menu item, and the order to display the menu item. (The sort is ordered from lowest to highest.)
+
+_example_ : 
+
+  ```
+    "menu":{
+        "root": "Plugins" //Submenu item under Plugins
+        , "item": "My Plugin"
+        , "sort": -1 //Appear as the first item in the submenu
+      }
+``` 
+_example_ : 
+
+  ```
+    "menu":{
+        "root": "" //Top level menu item
+        , "item": "My Plugin"
+        , "sort": 1 //Appear on the bottom
+      }
+``` 
