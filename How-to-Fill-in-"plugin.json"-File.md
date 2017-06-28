@@ -32,6 +32,18 @@ This file is meant to configure the related preferences for your plugin.
 
    ` "supportEmail":"support@buildfire.com" `
 
+* `disableDelete ` : if set to true, once the plugin has been added to an app, it can't be deleted.
+
+   _example_ : 
+
+   ` "disableDelete": true `
+
+* `singleton ` :  if set to true, once the plugin has been added to an app, another instance can't be added.
+
+   _example_ : 
+
+   ` "singleton": true `
+
 * `control` (**required**) : this element will be used to enable/disable the plugin major components (**Control, Design, Settings**) and allows defining additional **Custom Tabs** to show on the control.
 
    _example_ : 
@@ -110,10 +122,8 @@ This file is meant to configure the related preferences for your plugin.
 	  "languages" : ["en" , "fr"],
 	  "enableOfflineSupport": true
 	}
+```
 
-## Customize Control Panel Behavior in Plugin.JSON
- 
-You can customize the behavior of your control panel using these optional plugin.json values. Note: These features are not yet in production, but are coming soon.
 
 ### Control Elements: 
 
@@ -128,20 +138,6 @@ You can customize the behavior of your control panel using these optional plugin
    _example_ : 
 
    ` "height": 600 `
-
-### Root Elements: 
-
-* `disableDelete ` : if set to true, once the plugin has been added to an app, it can't be deleted.
-
-   _example_ : 
-
-   ` "disableDelete": true `
-
-* `singleton ` :  if set to true, once the plugin has been added to an app, another instance can't be added.
-
-   _example_ : 
-
-   ` "singleton": true `
 
 ### Menu Elements: 
 
