@@ -65,8 +65,13 @@ This file is meant to configure the related preferences for your plugin.
             { "title": "Custom Control", "url": "/customTab/index.html" }
         ]
       }
-```
-    * `customTabs` (**not required**) : tabs defined here will be appended to the control tabs and will have the specified URL loaded into the tab when opened. If the URL is a relative URL then it must map to a local file under **Control** folder.
+      ```
+
+
+
+* `customTabs` (**not required**) : tabs defined here will be appended to the control tabs and will have the specified URL loaded into the tab when opened. If the URL is a relative URL then it must map to a local file under 
+
+**Control** folder.
 * `widget` (**not required**) : this element will be used to show/hide the emulator on the BuildFire control panel and make your plugin controller full width when your plugin gets loaded on the control panel .
    
 
