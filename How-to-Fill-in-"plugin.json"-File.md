@@ -1,5 +1,5 @@
 # Plugin.JSON
- 
+
 This file is meant to configure the related preferences for your plugin.
 
 ***
@@ -44,7 +44,7 @@ This file is meant to configure the related preferences for your plugin.
 
    ` "singleton": true `
 
-* `control` (**required**) : this element will be used to enable/disable the plugin major components (**Control, Design, Settings**) and allows defining additional **Custom Tabs** to show on the control.
+* `control` (**required**) : this element will be used to enable/disable the plugin major components (**Content, Design, Settings**) and allows defining additional **Custom Tabs** to show on the control, **Remove Header** to hide the control's header and **Height** to set the height of the control (in pixels).
 
    _example_ : 
 
@@ -64,6 +64,8 @@ This file is meant to configure the related preferences for your plugin.
             { "title": "BuildFire.com", "url": "http://www.buildfire.com" },
             { "title": "Custom Control", "url": "/customTab/index.html" }
         ]
+        , "removeHeader": true 
+        , "height": 600
       }
       ```
 
@@ -127,21 +129,6 @@ This file is meant to configure the related preferences for your plugin.
 	  "enableOfflineSupport": true
 	}
        ```
-
-
-### Control Elements: 
-
-* `removeHeader` : hides the head of the plugin control, when set to true
-
-    _example_ : 
-
-   ` "removeHeader": true ` 
-
-* `height` : sets the height of the control area, in pixels
-
-   _example_ : 
-
-   ` "height": 600 `
 
 ### Menu Elements: 
 
