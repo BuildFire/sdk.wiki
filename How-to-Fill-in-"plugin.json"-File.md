@@ -127,7 +127,7 @@ This file is meant to configure the related preferences for your plugin.
 	  "languages" : ["en" , "fr"],
 	  "enableOfflineSupport": true
 	}
-```
+       ```
 
 
 ### Control Elements: 
