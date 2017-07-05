@@ -1,0 +1,103 @@
+The purpose of this feature is to allow app *users* to login using Business Partner's (BP) authentication service.
+
+At a high level, this functionality will allow the user to enter a Username and Password then POST it to their servers and get back a User Access Token. Once you have the access token you then send it to a BuildFire's validation api that the third party api returns a user profile. BuildFire will take that user profile and update  records and use a BuildFire access token to use BuildFire resources. 
+
+## Authorization procedure
+
+     +--------+                               +---------------+
+     |        |--(A)- Authorization Request ->|      BP       |
+     |        |                               |   Resource    |
+     |        |<-(B)-- Authorization Grant ---|     Owner     |
+     |        |                               +---------------+
+     |        |
+     |        |                               +---------------+
+     |        |--(C)-- Authorization Grant -->|      BP       |   
+     | Client |                               | Authorization |
+     |        |<-(D)----- Access Token -------|     Server    |
+     |        |                               +---------------+
+     |        |
+     |        |                               +---------------+
+     |        |--(E)----- Access Token ------>|       BP      |
+     |        |                               |    Resource   |
+     |        |<-(F)--- Protected Resource ---|     Server    |
+     +--------+                               +---------------+
+
+Following oAuth2 standards, BuildFires app uses the password grant type. In this grant type, we send a user's username and password to our business partner (BP). This is a HTTP POST with the body object as follows:
+    
+    {
+       grant_type: 'password',
+       username: <USERNAME>,
+       password: <PASSWORD>,
+       client_id: <CLIENT_ID>  //This is so the BP can validate the client_id
+    }
+   
+This is posted to the BP's authentication server. If the username/password is successful, The authentication server responds with a userToken object with the following format:
+
+    {
+       issued_at: <EPOCH TIMESTAMP>,
+       status: "approved",
+       "expires_in": "1799",  
+       "token_type": "BearerToken",   //only support Bearer Token
+       "access_token": "I6daIgMSiUgYX1K2qgQWPi37ztS6",
+       "client_id": <client ID>  //keep client id in sync
+    } 
+
+If the username/password is unsuccessful, the BP's authentication server will send a HTTP 400 (bad request) (per RFC 6749 section 5.2). Here are the response fields
+
+    error 
+        REQUIRED. 
+           invalid_request: The request is missing a required parameter, includes an
+               unsupported parameter value (other than grant type),
+               repeats a parameter, includes multiple credentials,
+               utilizes more than one mechanism for authenticating the
+               client, or is otherwise malformed.
+          invalid_client
+               Client authentication failed (e.g., unknown client, no
+               client authentication included, or unsupported
+               authentication method).  
+          unauthorized_client
+               The authenticated client is not authorized to use the password
+               authorization grant type.
+
+    error_description
+         OPTIONAL.  Human-readable ASCII [USASCII] text providing
+         additional information, used to assist the client developer in
+         understanding the error that occurred.
+         Values for the "error_description" parameter MUST NOT include
+         characters outside the set %x20-21 / %x23-5B / %x5D-7E.
+
+    error_uri
+         OPTIONAL.  A URI identifying a human-readable web page with
+         information about the error, used to provide the client
+         developer with additional information about the error.
+         Values for the "error_uri" parameter MUST conform to the
+         URI-reference syntax and thus MUST NOT include characters
+         outside the set %x21 / %x23-5B / %x5D-7E.
+
+                    
+When the BuildFire app receives the authorization token. We will then HTTP GET with access token in header (authorization field) to the protected user profile resource and our BP will return the following user fields:
+
+    {
+        first_name: String,
+        last_name: String,
+        email: String,
+        user_name: String,
+        display_name: String,
+        profile_pic: String (URL)
+    }  
+
+Here is an example of the HTTP header:
+
+     GET /resource HTTP/1.1
+     Host: server.example.com
+     Authorization: Bearer mF_9.B5f-4.1JqM
+
+We will store BP's authorization token in local storage and issue our own access token to access BuildFire resources. This will allow for backward compatibility. The user will now be able to use the BuildFire app as a login user. We will make a modification to buildfire.js auth.getUserProfile to append the field SSOToken to the returned object. This will allow the app and any plugins to make API calls to BP's resources. The BP will send back an expires_in field and an issued_at field. Add these together and store these in the kAuth's users table. This field, expired_at, will signify when the token has expired. 
+
+Create a new service in kAuth that runs every 5 seconds. This service will query users whose expired_at field is in the past. For expired tokens, set the access token to null.
+
+## Forgot/Reset Password
+
+If the user forget's their password, then they can send a request through the BuildFire app. BuildFire will do a HTTP GET with the username in the querystring of the URL. From there, our BP can send an email to the user detailing how to change the password. An example of this would be :  
+ 
+    https://www.example.com?email=person@example.com
