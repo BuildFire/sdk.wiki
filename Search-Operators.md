@@ -9,7 +9,7 @@
 * `$in`	Matches any of the values specified in an array.
 * `$nin`	Matches none of the values specified in an array.
 
-#Logical
+# Logical
 * `$or`	Joins query clauses with a logical OR returns all documents that match the conditions of either clause.
 * `$and`	Joins query clauses with a logical AND returns all documents that match the conditions of both clauses.
 * `$not`	Inverts the effect of a query expression and returns documents that do not match the query expression.
@@ -37,8 +37,8 @@
     "qty": {"$gt": 0} // for quantities greater than zero
     ,"discontinued": 0 // and not discontinued
     , "$or" : [
-              {"description": {"$regEx":"/new /"}} // that has the word "new" in it
-              ,{"description": {"$regEx":"/hot /"}} // that has the word "hot" in it
+              {"description": {"$regex":"/new /"}} // that has the word "new" in it
+              ,{"description": {"$regex":"/hot /"}} // that has the word "hot" in it
     ]
 }
 ```
