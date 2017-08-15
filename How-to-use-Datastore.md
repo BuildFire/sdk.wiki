@@ -133,7 +133,7 @@ this method calls the datastore to **update** the data object that matches that 
 
 *example*
 ```
-buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,records){  // see search below
+buildfire.datastore.search( {filter: {"$json.name":"Jane Doe"} }, "contactInfo",function(err,records){  // see search below
     if(err)
         alert('there was a problem retrieving your data');
     else if ( records.length == 0)
@@ -222,7 +222,7 @@ this method calls the datastore to **delete** the data object that matches that 
 
 *example*
 ```
-buildfire.datastore.search( {name:'Jane Doe'} , 'contactInfo',function(err,records){  // see search below
+buildfire.datastore.search( {filter: {"$json.name":"Jane Doe"} , 'contactInfo',function(err,records){  // see search below
     if(err)
         alert('there was a problem retrieving your data');
     else if ( records.length == 0)
