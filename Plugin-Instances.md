@@ -1,4 +1,4 @@
-#`buildfire.pluginInstance`
+# `buildfire.pluginInstance`
 
 This is an object within the `buildfire` singleton that is for retrieving other plugins instances that are added to the current app context.
 
