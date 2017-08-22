@@ -1,4 +1,4 @@
-# `buildfire.navigation.navigation`
+# `buildfire.navigation`
 Use this property to navigate to other plugins, home or even an external web page
 
 ### `buildfire.navigation.navigateTo (pluginData)`
