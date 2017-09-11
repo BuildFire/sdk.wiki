@@ -23,7 +23,6 @@
 # Evaluation
 * `$mod`	Performs a modulo operation on the value of a field and selects documents with a specified result.
 * `$regex`	Selects documents where values match a specified regular expression.
-* `$where`	Matches documents that satisfy a JavaScript expression.
 
 #Array
 * `$all`	Matches arrays that contain all elements specified in the query.
