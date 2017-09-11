@@ -15,7 +15,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 ## Topics
 ### <a href="https://www.youtube.com/playlist?list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I" target="_blank">Tutorials</a>
 ### [Getting Started](https://github.com/BuildFire/sdk/wiki/Getting-Started)
-* [How to setup your dev evnvironment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
+* [How to setup your dev environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
 * [How to create a Plugin](https://github.com/BuildFire/sdk/wiki/How-to-create-a-Plugin)
 * [How to test your Plugin locally](https://github.com/BuildFire/sdk/wiki/How-to-test-your-Plugin-locally)
 * [How to submit your Plugin](https://github.com/BuildFire/sdk/wiki/How-to-submit-your-plugin)
