@@ -41,7 +41,7 @@ _arguments_
 * `callback`: the `callback` function contains the current loggedin user.
 * `allowMultipleHandlers`: optional `bool param` that tells the method to override all other handlers. **Default `false`**
 
-##`buildfire.auth.onLogout(callback, [allowMultipleHandlers]);`
+## `buildfire.auth.onLogout(callback, [allowMultipleHandlers]);`
 This method allows you to pass a `callback` function that is called whenever the user is logged out. 
 
 _arguments_
@@ -49,7 +49,7 @@ _arguments_
 * `allowMultipleHandlers`: optional `bool param` that tells the method to override all other handlers. **Default `false`**
 
 
-##`buildfire.auth. getUserProfile(options,callback);`
+## `buildfire.auth. getUserProfile(options,callback);`
 This method will pull a public profile for a user if you have the `userId`.
 
 _arguments_
@@ -57,7 +57,7 @@ _arguments_
 * `callback (err, profile)` it’s a callback function contains the profile user.
 
 
-##`buildfire.auth.openProfile(userId);`
+## `buildfire.auth.openProfile(userId);`
 This method will redirect the app to view user profile page.
 
 _arguments_
