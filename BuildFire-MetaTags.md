@@ -1,4 +1,4 @@
-#`BuildFire MetaTags`
+# `BuildFire MetaTags`
 
 There are different functionalities which affect your widget index page and it may be useful in your case by adding an HTML Meta Tags with name buildfire like the following : 
 
