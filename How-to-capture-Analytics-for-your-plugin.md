@@ -4,7 +4,7 @@ BuildFire provides a way for developers to **track plugin views and user actions
 
 These events will be sent to our **analytics server** and then forwarded to the developer [segment.io](https://segment.io/) account which will be set by the developer. [Our Intergration](https://segment.io/integrations) with [segment.io](https://segment.io/), will **allows developers to receive events** at any of the endpoints supported by [segment.io](https://segment.io/).
 
-**Events will be also accessible to BuildFire, White Label owners and the app owner so it is very important NOT to use it to send sensitive information such as user passwords or anything that may violate users privacy.**
+** Events will be also accessible to BuildFire, White Label owners and the app owner so it is very important NOT to use it to send sensitive information such as user passwords or anything that may violate users privacy.**
 
 ***
 
@@ -12,7 +12,7 @@ These events will be sent to our **analytics server** and then forwarded to the 
 
 Views can be tracked using the **trackView function:**
 
-###`buildfire.analytics.trackView([event name],[meta data obj]);`
+### `buildfire.analytics.trackView([event name],[meta data obj]);`
 
 _arguments:_
 
@@ -31,7 +31,7 @@ _example:_
 ### Tracking Actions: ###
 
 User actions, such as **a button click**, can be tracked by using the **trackAction function:**
-###`buildfire.analytics.trackAction([event name],[meta data obj]);`
+### `buildfire.analytics.trackAction([event name],[meta data obj]);`
 
 _arguments:_
 
