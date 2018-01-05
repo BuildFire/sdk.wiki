@@ -1,7 +1,7 @@
-#BuildFire Device Features
+# BuildFire Device Features
 This section of `buildfire.js` helps you access different features on the device that normally wouldnt be accessible to a browser
 
-##`buildfire.device.calendar`
+## `buildfire.device.calendar`
 ### `buildfire.device.calendar.addEvent(event,callback)`
 this function allows you to add an event to the devices calendar
 #### Arguments
