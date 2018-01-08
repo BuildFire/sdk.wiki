@@ -2,7 +2,7 @@ This section of `buildfire.js` helps you request and watch the location of the d
 
 #Prerequisite
 In you `plugin.json` file make sure you add in the `GEO` feature
-`"features" : ['GEO']`
+`"features" : ["GEO"]`
 If you skip this it will work however it will be using html5 to resolve.
 note: While HTML5 allows you to request the users location it will ask for additional permissions and lack additional features provided in the BuildFire framework.
 
