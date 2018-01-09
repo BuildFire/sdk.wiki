@@ -17,12 +17,24 @@ Used typically on the control side. This method will display a dialog that allow
     * `skipPluginInstances` : boolean by default it will be false , which shows create plugin instance dialog directly. without showing select plugin instances dialog .
     * `hideAddPlugin` : boolean by default false , which hide the add plugin button on the plugin instances dialog .
 * `callback` is a function that is called when the dialog is complete
+    * 'error': Error object
+    * 'instances': array of selected plugin instances
+        * folderName: string
+        * iconUrl: string url of plugin instance icon
+        * instanceId: string
+        * pluginTypeId: string
+        * pluginTypeName: string with the plugin type name
+        * title:string with the title of the plugin
+
 #### example
 ```
 buildfire.pluginInstance.showDialog({
     prop1:""
 },function(error, instances){
-
+    if(err)
+        console.error(err);
+    else if (instances.length > 0)
+        console.log(instances[0].title)
 });
 
 ```
