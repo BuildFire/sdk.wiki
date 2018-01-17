@@ -6,7 +6,7 @@ This service requires you to include
 `buildfire/services/notifications/pushNotifications.js`
 with your plugin
 
-Running Example:
+Running Example: _in progress_
 https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNotifications/widget/index.html
 
 
