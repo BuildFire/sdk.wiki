@@ -1,1 +1,32 @@
-_coming soon_
+### `buildfire.notifications.pushNotification`
+
+This is a built in API that allows your control or widget to schedule push notifications.
+
+This service requires you to include
+`buildfire/services/notifications/pushNotifications.js`
+with your plugin
+
+Running Example:
+https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNotifications/widget/index.html
+
+
+#### Methods
+* `schedule(options, callback)`: use to schedule a push notification
+  * options: object
+    * title: string
+    * text: string
+    * at: Date, representing the time to send the push notification.
+    * users: array of usersIds (optional), send the push notification to specific users
+    * groupName: string (optional),send the push notification to specific group
+    * queryString: string (optional), 
+ * `callback(err, data)`: callback function after the push notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled push notification.
+
+* `subscribe(options, callback)`: use to subscribe current user to group.
+  * options: object
+    * groupName: string (optional), to subscribe current user to specific group
+  * `callback(err, data)`: callback function when the subscribtion is completed.
+
+* `unsubscribe(options, callback)`: use to unsubscribe current user from group.
+  * options: object
+    * groupName: string (optional), to unsubscribe current user from specific group
+  * `callback(err, data)`: callback function when the unsubscribtion is completed.
