@@ -15,7 +15,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
   * options: object
     * `title`: string
     * `text`: string
-    * `at`: Date, representing the time to send the push notification.
+    * `at`: Date (optional), representing the time to send the push notification.
     * `users`: array of usersIds (optional), send the push notification to specific users
     * `groupName`: string (optional),send the push notification to specific group
     * `queryString`: string (optional), will be added to the plugin when the push notification triggers the plugin to open
