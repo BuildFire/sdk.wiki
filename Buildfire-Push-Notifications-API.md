@@ -23,10 +23,10 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
 
 * `subscribe(options, callback)`: use to subscribe current user to group.
   * options: object
-    * groupName: string (optional), to subscribe current user to specific group
+    * `groupName`: string (optional), to subscribe current user to specific group
   * `callback(err, data)`: callback function when the subscribtion is completed.
 
 * `unsubscribe(options, callback)`: use to unsubscribe current user from group.
   * options: object
-    * groupName: string (optional), to unsubscribe current user from specific group
+    * `groupName`: string (optional), to unsubscribe current user from specific group
   * `callback(err, data)`: callback function when the unsubscribtion is completed.
