@@ -13,12 +13,12 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
 #### Methods
 * `schedule(options, callback)`: use to schedule a push notification
   * options: object
-    * title: string
-    * text: string
-    * at: Date, representing the time to send the push notification.
-    * users: array of usersIds (optional), send the push notification to specific users
-    * groupName: string (optional),send the push notification to specific group
-    * queryString: string (optional), 
+    * `title`: string
+    * `text`: string
+    * `at`: Date, representing the time to send the push notification.
+    * `users`: array of usersIds (optional), send the push notification to specific users
+    * `groupName`: string (optional),send the push notification to specific group
+    * `queryString`: string (optional), will be added to the plugin when the push notification triggers the plugin to open
  * `callback(err, data)`: callback function after the push notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled push notification.
 
 * `subscribe(options, callback)`: use to subscribe current user to group.
