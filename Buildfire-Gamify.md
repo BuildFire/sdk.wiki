@@ -7,12 +7,16 @@ Typically whenever there is a scoring system that you dont mind being public. Th
 
 ### Requirements
 From the Widget
+````
 <script src="../../../scripts/buildfire/services/gamify/scoreboard.min.js"></script>
 <script src="../../../scripts/buildfire/services/notifications/pushNotifications.js"></script>
+````
 
 From the Control
+````
 <script src="../../../../scripts/buildfire/services/gamify/scoreboard.min.js"></script>
 <script src="../../../../scripts/buildfire/services/notifications/pushNotifications.js"></script>
+````
 
 ### Constructor
 `buildfire.gamify.Scoreboard(tagName, size, autoSubscribeToPushNotification)`
