@@ -39,11 +39,11 @@ From the Control
             * `rankedAt`: integer. If you make it to the scoreboard it will inform you at what position.
 
 * `reset`: this method is used to reset the scoreboard
-* `getScoreboard`:
-        * `error`: error object if any
-        * `result`: object with the scoreboard data
-            * `gamesPlayed`: integrer with the number of scores logged over time
-            * `topScores`: array of score record objects. records are sorted in the array by score
-                * `user`: user object
-                * `score`: integer with the score of the user
-                * `createdOn`: date object with the timestamp of when the record was created
+* `getScoreboard`: this returns an object with the scoreboard data and number plays made
+    * `error`: error object if any
+    * `result`: object with the scoreboard data
+        * `gamesPlayed`: integrer with the number of scores logged over time
+        * `topScores`: array of score record objects. records are sorted in the array by score
+            * `user`: user object
+            * `score`: integer with the score of the user
+            * `createdOn`: date object with the timestamp of when the record was created
