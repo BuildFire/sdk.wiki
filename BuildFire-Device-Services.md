@@ -12,4 +12,4 @@ BuildFire Services are helper javascript singletons that help you access data an
 [How to create a background service](https://github.com/BuildFire/sdk/wiki/BuildFire-Widget-Services)
 
 # Gamification Services
-* [https://github.com/BuildFire/sdk/wiki/Buildfire-Gamify]
+* [Scoreboard](https://github.com/BuildFire/sdk/wiki/Buildfire-Gamify)
