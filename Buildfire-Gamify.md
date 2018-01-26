@@ -29,7 +29,20 @@ From the Control
     * `user`: object representing the user you want to log the current score for. 
     * `score`: integer representing the user's score
     * `callback(error,result)`: function returning 
-        * `error`:
-        * `result`
-* `reset`
-* `getScoreboard`
+        * `error`: error object if any
+        * `result`: object with the scoreboard data
+                * `gamesPlayed`: integrer with the number of scores logged over time
+                * `topScores`: array of score record objects. records are sorted in the array by score
+                    * `user`: user object
+                    * `score`: integer with the score of the user
+                    * `createdOn`: date object with the timestamp of when the record was created
+
+* `reset`: this method is used to reset the scoreboard
+* `getScoreboard`:
+        * `error`: error object if any
+        * `result`: object with the scoreboard data
+                * `gamesPlayed`: integrer with the number of scores logged over time
+                * `topScores`: array of score record objects. records are sorted in the array by score
+                    * `user`: user object
+                    * `score`: integer with the score of the user
+                    * `createdOn`: date object with the timestamp of when the record was created
