@@ -1,4 +1,4 @@
-BuildFire Device Services are helper javascript singletons that help you access data and functions on the app level.
+BuildFire Services are helper javascript singletons that help you access data and functions on the app level.
 
 # Device Services
 * [Audio Player](https://github.com/BuildFire/sdk/wiki/BuildFire-Audio-Player-Service)
@@ -10,3 +10,6 @@ BuildFire Device Services are helper javascript singletons that help you access 
 
 # Background Services
 [How to create a background service](https://github.com/BuildFire/sdk/wiki/BuildFire-Widget-Services)
+
+# Gamification Services
+* [https://github.com/BuildFire/sdk/wiki/Buildfire-Gamify]
