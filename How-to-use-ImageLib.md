@@ -162,7 +162,7 @@ This option will attempt to fetch the file from the local device if not found it
 
 When the `callback` function is called with a successful result it will return a local url or fall back to a CDN url. Either way may be used as any other image url would be
 
-####DEPENDENCY
+#### DEPENDENCY
 BuildFire uses [smartCrop.js](https://github.com/jwagner/smartcrop.js/) to intelligently crop the image locally. This is extremely useful. However requires you to import `smartcrop.js` from the SDK scripts folder
 ```
 <script src='../../scripts/smartcop.js'></script>
@@ -175,7 +175,7 @@ buildfire.imageLib.local.cropImage('[imageurl]', {width:400}, function(err,imgUr
 });
 ```
 
-####EXAMPLE
+#### EXAMPLE
 There is an example of how to use local images in the SDK repository:
 ```
 https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleOfflineImage/widget/index.html
