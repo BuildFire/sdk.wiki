@@ -9,7 +9,7 @@
 ## Supported Frameworks
 Developers can import any of their favorite client-side JS __frameworks like, but not limited to:__
 
-<img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/AngularJSEmberJSReact.jpg" width="300px" />
+<img src="https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/AngularJSEmberJSReact.jpg" width="300px" />
 
 
 ## Topics
