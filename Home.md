@@ -1,4 +1,4 @@
-![BuildFireJS](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png)
+![BuildFireJS](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png?v1)
 
 ## What is BuildFireJS?
 `buildfire.js` is a framework that allows `javascript` developers to develop on and extent the __[BuildFire Mobile App Building Platform](http://buildfire.com)__. JS developers can develop "plugins" using the technology stack they already know.
