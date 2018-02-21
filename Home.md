@@ -63,7 +63,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 * [BuildFire Carousel Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Carousel-Component)
 * [BuildFire Thumbnail Component](https://github.com/BuildFire/sdk/wiki/BuildFire-Thumbnail-Component)
 
-### [Open Source Plugin](https://github.com/search?q=org%3ABuildFire+plugin)
+### [Open Source Plugins](https://github.com/search?q=org%3ABuildFire+plugin)
 
 
 
