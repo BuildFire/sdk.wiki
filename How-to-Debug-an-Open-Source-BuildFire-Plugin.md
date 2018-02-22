@@ -1,5 +1,5 @@
 # Context
-BuildFire is a mobile app building platform that allows developers through HTML, JS and CSS to create plugins for the platform to extend mobile app functionality 
+BuildFire is a mobile app building platform that allows developers through HTML, JS and CSS to create plugins for the platform to extend mobile app functionality. learn more at https://buildfire.com
 
 # Prerequisites
 - NodeJS - [download](https://nodejs.org/en/)
