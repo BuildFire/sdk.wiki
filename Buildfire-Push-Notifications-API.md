@@ -11,7 +11,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
 
 
 ### Methods
-* `schedule(options, callback)`: use to schedule a push notification
+#### `schedule(options, callback)`: use to schedule a push notification
   * options: object
     * `title`: string
     * `text`: string
@@ -20,7 +20,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
     * `userTags`: array of tags (optional), send the push notification to specific user tags
     * `groupName`: string (optional),send the push notification to specific group
     * `queryString`: string (optional), will be added to the plugin when the push notification triggers the plugin to open
- * `callback(err, data)`: callback function after the push notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled push notification.
+  * `callback(err, data)`: callback function after the push notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled push notification.
 
 #### Example
 ````
@@ -34,12 +34,12 @@ buildfire.notifications.pushNotification.schedule({
 ````
 
 
-* `subscribe(options, callback)`: use to subscribe current user to group.
+#### `subscribe(options, callback)`: use to subscribe current user to group.
   * options: object
     * `groupName`: string (optional), to subscribe current user to specific group
   * `callback(err, data)`: callback function when the subscribtion is completed.
 
-#### Example
+##### Example
 ````
 buildfire.notifications.pushNotification.subscribe({groupName:"scoreboard"},function(err){
           if(err)console.error(err);
@@ -47,12 +47,12 @@ buildfire.notifications.pushNotification.subscribe({groupName:"scoreboard"},func
 ````
 
 
-* `unsubscribe(options, callback)`: use to unsubscribe current user from group.
+#### `unsubscribe(options, callback)`: use to unsubscribe current user from group.
   * options: object
     * `groupName`: string (optional), to unsubscribe current user from specific group
   * `callback(err, data)`: callback function when the unsubscribtion is completed.
 
-#### Example
+##### Example
 ````
 buildfire.notifications.pushNotification.unsubscribe({groupName:"scoreboard"},function(err){
           if(err)console.error(err);
