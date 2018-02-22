@@ -1,3 +1,6 @@
+# Context
+BuildFire is a mobile app building platform that allows developers through HTML, JS and CSS to create plugins for the platform to extend mobile app functionality 
+
 # Prerequisites
 - NodeJS - [download](https://nodejs.org/en/)
 - npm
@@ -24,3 +27,7 @@ to learn more [click here](https://github.com/BuildFire/sdk/wiki/How-to-create-a
 # Submit a pull request
 - After fixing the issue navigate to the folder with the plugin. example `cd BuildFireSDK/plugins/folderPlugin`
 - submit `pull-request` on github https://help.github.com/articles/creating-a-pull-request/
+
+# Additional Information
+- BuildFire SDK https://github.com/BuildFire/sdk/wiki
+- BuildFire open source plugins https://github.com/BuildFire?q=plugin
