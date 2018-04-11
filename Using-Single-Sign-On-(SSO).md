@@ -92,7 +92,7 @@ Here is an example of the HTTP header:
      Host: server.example.com
      Authorization: Bearer mF_9.B5f-4.1JqM
 
-We will store BP's authorization token in local storage (under the item "SSO_USER") and issue our own access token to access BuildFire resources. This will allow for backward compatibility. The user will now be able to use the BuildFire app as a login user. We will make a modification to buildfire.js auth.getUserProfile to append the field SSOToken to the returned object. This will allow the app and any plugins to make API calls to BP's resources. The BP will send back an expires_in field and an issued_at field. Add these together and store these in the kAuth's users table. This field, expired_at, will signify when the token has expired. 
+We will store BP's authorization token with the user (in a SSO object) and issue our own access token to access BuildFire resources. This will allow for backward compatibility. The user will now be able to use the BuildFire app as a login user. In a plugin, you can call buildfire.auth.getCurrentUser() and it will return the SSO object. This will allow the app and any plugins to make API calls to BP's resources. The BP will send back an expires_in field and an issued_at field. Add these together and store these in the kAuth's users table. This field, expired_at, will signify when the token has expired. 
 
 Create a new service in kAuth that runs every 5 seconds. This service will query users whose expired_at field is in the past. For expired tokens, set the access token to null.
 
@@ -101,3 +101,9 @@ Create a new service in kAuth that runs every 5 seconds. This service will query
 If the user forget's their password, then they can send a request through the BuildFire app. BuildFire will do a HTTP GET with the username in the querystring of the URL. From there, our BP can send an email to the user detailing how to change the password. An example of this would be :  
  
     https://www.example.com?email=person@example.com
+
+## Word Press Integrations
+
+SSO is often used in conjunction with Word Press. The plugin WP OAuth Server is often used. The relevant documentation for this plugin is found here:
+
+https://wp-oauth.com/documentation/grant-types/user-credentials/
