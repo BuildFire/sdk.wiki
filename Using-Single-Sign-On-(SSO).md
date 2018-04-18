@@ -111,3 +111,10 @@ https://wp-oauth.com/documentation/grant-types/user-credentials/
 
 For Wordpress, we recommend using the following route to verify the token:
 https://<mydomain>.com/wp-json/wp/v2/users/me
+
+## Content Type
+
+SSO supports the following content types for SSO:
+1. application/x-www-form-urlencoded - For this content type, the body keys and values will be URI encoded and separated by an ampersand (&).
+2. mulipart/form-data - For this content type, the body will be separated into fields and passed to token URL.
+3. Legacy - Only to be used for previous implementations.
