@@ -28,7 +28,8 @@ Following oAuth2 standards, BuildFires app uses the password grant type. In this
        grant_type: 'password',
        username: <USERNAME>,
        password: <PASSWORD>,
-       client_id: <CLIENT_ID>  //This is so the BP can validate the client_id
+       client_id: <CLIENT_ID>,  //This is so the BP can validate the client_id
+       client_secret: <CLIENT_SECRET>
     }
    
 This is posted to the BP's authentication server. If the username/password is successful, The authentication server responds with a userToken object with the following format:
@@ -78,8 +79,8 @@ If the username/password is unsuccessful, the BP's authentication server will se
 When the BuildFire app receives the authorization token. We will then HTTP GET with access token in header (authorization field) to the protected user profile resource and our BP will return the following user fields:
 
     {
-        first_name: String,
-        last_name: String,
+        first_name: String,  //firstname is acceptable too
+        last_name: String,   //lastname is acceptable too
         email: String,
         user_name: String,
         display_name: String,
@@ -107,3 +108,6 @@ If the user forget's their password, then they can send a request through the Bu
 SSO is often used in conjunction with Word Press. The plugin WP OAuth Server is often used. The relevant documentation for this plugin is found here:
 
 https://wp-oauth.com/documentation/grant-types/user-credentials/
+
+For Wordpress, we recommend using the following route to verify the token:
+https://<mydomain>.com/wp-json/wp/v2/users/me
