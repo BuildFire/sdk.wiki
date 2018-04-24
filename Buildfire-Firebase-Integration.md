@@ -26,8 +26,8 @@ Then you will have to assign whatever plugins you need to allow them to integrat
 * `callback(err, data)`: callback function after create custom token is completed. Data contains a token property, which is the custom token gererated by firebase.
 
 ### Example
-`buildfire.services.firebase.createCustomToken({integrationToken: "Your Integration token"}, function (e, r) {`
-           `if(r) console.log(r.token); `
-        `});`
+```
+buildfire.services.firebase.createCustomToken({integrationToken: "Your Integration token"}, function (e, r) { if(r) console.log(r.token); });
+```
 
 > After calling the custom token you will have the buildfire user added to your firebase under buildfire database that you provided in the integration page.
