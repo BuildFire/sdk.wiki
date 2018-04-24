@@ -2,8 +2,6 @@ The purpose of this feature is to allow app *users* to login using Business Part
 
 At a high level, this functionality will allow the user to enter a Username and Password then POST it to their servers and get back a User Access Token. Once you have the access token you then send it to a BuildFire's validation api that the third party api returns a user profile. BuildFire will take that user profile and update  records and use a BuildFire access token to use BuildFire resources. 
 
-This implementation requires that CORS be disabled on the server side.
-
 ## Authorization procedure
 
      +--------+                               +---------------+
@@ -114,9 +112,14 @@ https://wp-oauth.com/documentation/grant-types/user-credentials/
 For Wordpress, we recommend using the following route to verify the token:
 https://<mydomain>.com/wp-json/wp/v2/users/me
 
+After getting a token from the BP auth, then the user can use the BuildFire webview plugin (https://github.com/BuildFire/webviewPlugin). In the route, we expect the URL to be in the following format:
+
+https://<www.mydomain.com>?access_token={{SSO}}
+
+The plugin will then replace {{SSO}} with the token. The BP site owner should then add a cookie so as the user navigates from page to page, they will not need to re-login.
+
 ## Content Type
 
 SSO supports the following content types for SSO:
 1. application/x-www-form-urlencoded - For this content type, the body keys and values will be URI encoded and separated by an ampersand (&).
 2. mulipart/form-data - For this content type, the body will be separated into fields and passed to token URL.
-3. Legacy - Only to be used for previous implementations.
