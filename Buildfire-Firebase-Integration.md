@@ -6,7 +6,7 @@ This is a built in API that allows your control or widget to integrate with **Fi
 
 This service requires you to include `buildfire/services/firebase/firebase.js` with your plugin
 
-Running Example: https://github.com/BuildFire/firebaseIntegrationPlugin/
+Running Example: https://github.com/BuildFire/simpleBuildFireJSExamples/tree/master/exampleFirebaseIntegrationplugin
 
 ##  Prerequisites
 
