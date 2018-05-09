@@ -1,4 +1,4 @@
-#Shared Local Storage 
+# Shared Local Storage 
 
 While `window.localStorage` is available to each plugin. It is secured to not be accessible to other plugins. However, there are scenarios where you would want to have a data shared and carried over from plugin to plugin. In this case one way to do this on the app level is `buildfire.localStorage`. All data will be saved on the device as a string. This data will persist even if the device is rebooted.
 
