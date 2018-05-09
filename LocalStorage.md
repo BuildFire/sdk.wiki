@@ -19,7 +19,7 @@ Acting very similar to `window.localStorage`. However, called _asynchronously wi
 
 ## `buildfire.localStorage.setItem(key,value, callback)`
 This method will tell the app to save the `value` under this `key`. 
-###Parameters
+### Parameters
 * key (string): this is the unique identifier for your data. Make sure this is unique since other plugins are sharing the same storage there is potential overrides. 
 * value (string): this is the data you want to save. If a non-string is passed in a stringification will occur and when the item is retrieved again you it will be in string format. To return to its non-string type you will need to parse it. (see parseInt, parseFloat, JSON.parse ...etc)
 * callback (function) : this is the function that will be called with the operation is completed. 
