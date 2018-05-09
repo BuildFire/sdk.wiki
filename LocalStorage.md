@@ -27,7 +27,7 @@ This method will tell the app to save the `value` under this `key`.
     * error: if there is an error this will be set with the error object
     * result: will return `true` if the save occurred successfully 
 
-###Example
+### Example
 ```
 buildfire.localStorage.setItem("myName","Daniel Hindi", function(error,result){
      if(error)
@@ -40,14 +40,14 @@ buildfire.localStorage.setItem("myName","Daniel Hindi", function(error,result){
 
 ## `buildfire.localStorage.getItem(key,callback)`
 This method will retrieve the previously saved value under this `key'. 
-###Parameters
+### Parameters
 * key (string): this is the unique identifier for your data. 
 * callback (function) : this is the function that will be called with the operation is completed. 
     *Parameters*
     * error: if there is an error this will be set with the error object
     * value: will return a string or undefined if not found.
 
-###Example
+### Example
 ```
 buildfire.localStorage.getItem("myName", function(error,value){
      if(error)
@@ -62,14 +62,14 @@ buildfire.localStorage.getItem("myName", function(error,value){
 
 ## `buildfire.localStorage.removeItem(key,callback)`
 This method will remove the previously saved value under this `key'. 
-###Parameters
+### Parameters
 * key (string): this is the unique identifier for your data. 
 * callback (function) : this is the function that will be called with the operation is completed. 
     *Parameters*
     * error: if there is an error this will be set with the error object
     * value: will return true if all went well.
 
-###Example
+### Example
 ```
 buildfire.localStorage.removeItem("myName", function(error,result){
      if(error)
