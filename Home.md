@@ -44,6 +44,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
     * [How to use User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget)
     * [How to use Auth](https://github.com/BuildFire/sdk/wiki/How-to-use-auth)
     * [How to use the Image Library](https://github.com/BuildFire/sdk/wiki/How-to-use-ImageLib)
+    * [How to use the Color Library](https://github.com/BuildFire/sdk/wiki/How-to-user-Color-Lib)
     * [How to capture Analytics for your plugin](https://github.com/BuildFire/sdk/wiki/How-to-capture-Analytics-for-your-plugin)
 
 * [Device Services](https://github.com/BuildFire/sdk/wiki/BuildFire-Device-Services)
