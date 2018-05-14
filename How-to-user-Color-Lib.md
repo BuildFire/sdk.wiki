@@ -56,10 +56,12 @@ arguments
 
 Example:
 
-`var options = { backdrop : false, position:"left",data:{}};`
+```
+var options = { backdrop : false, position:"left",data:{}};
 
-`var callback=function(error,result){`
-  `//do your magic...`
-`};`
+var callback=function(error,result){
+  //do your magic...
+};
 
-`buildfire.colorLib.showDialog(options, callback);`
+buildfire.colorLib.showDialog(options, callback);
+```
