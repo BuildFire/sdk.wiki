@@ -31,6 +31,7 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 * [How to fill in "plugin.json" File](https://github.com/BuildFire/sdk/wiki/How-to-Fill-in-%22plugin.json%22-File)
 * [How to use Navigation](https://github.com/BuildFire/sdk/wiki/How-to-use-Navigation)
 * [How to use Notifications](https://github.com/BuildFire/sdk/wiki/How-to-use-Notifications)
+* [How to use Push Notifications](https://github.com/BuildFire/sdk/wiki/Buildfire-Push-Notifications-API)
 * [How to use Breadcrumbs](https://github.com/BuildFire/sdk/wiki/How-to-use-Breadcrumbs)
 * [How to use Appearance](https://github.com/BuildFire/sdk/wiki/How-to-use-Appearance)
 * [How to use Messaging to sync Control and Widget](https://github.com/BuildFire/sdk/wiki/How-to-use-Messaging-to-sync-your-Control-to-Widget)
