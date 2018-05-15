@@ -11,14 +11,19 @@ This builtin dialog helps you, to manage the colors for your plugin. To open col
 * `data`: object
     * `colorType`: string, Specifies color type ("solid","gradient"), (Default: "gradient")
     * `gradient`: object
-```            
+
+```
+
             {
                 colors: [{color: "#COLOR_NUMBER",percentage: 0-100, opacity: 0-100}]
                 ,gradientType: string, you can choose on of the following: ("to bottom","to right","to top left","to top right","to top","to left","to bottom left","to bottom right")
                 ,backgroundCSS: string, "CSS Ready to use as background color"
             }
+
 ```
-    * `solid`: object    
+
+    * solid: object    
+
 ```
             {
                 color: "#COLOR_NUMBER"
@@ -66,6 +71,7 @@ This builtin dialog helps you, to manage the colors for your plugin. To open col
                     ,backgroundCSS: string, CSS Ready to use as background color
                 }
 ```
+
         * `solid`: object  
 ```      
                 {
