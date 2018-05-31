@@ -36,7 +36,8 @@ This builtin dialog helps you, to manage the colors for your plugin. To open col
 
     * `backdrop`: bool, Specifies if you want to show the backdrop for the dialog (Default: true)
     * `position` string, Specifies the dialog position, you can choose either "left" or "right" (Default: "center")
-
+    * `hideGradient`: bool, Specifies if you want to hide the Gradient UI (Default: false)
+    * `hideSolid`: bool, Specifies if you want to hide the Solid UI (Default: false)
 
 * `onchange(err,result)`: function will be invoked on any changes happening on color lib dialog
     
