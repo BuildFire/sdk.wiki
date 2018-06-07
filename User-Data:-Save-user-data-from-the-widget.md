@@ -304,8 +304,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"skip":"20",
-"limit":"10"
+"page":"0",
+"pageSize":"10"
 };
 
 buildfire.userData.search( searchOptions , 'contactInfo',function(err,records){
@@ -325,8 +325,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"skip":"20",
-"limit":"10",
+"page":"0",
+"pageSize":"10",
 "recordCount":true
 };
 
