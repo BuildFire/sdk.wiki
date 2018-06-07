@@ -140,7 +140,7 @@ buildfire.datastore.search( {filter: {"$json.name":"Jane Doe"} }, "contactInfo",
 		alert('no records found');
 	else{
 		var rec = records[0];
-		rec.tel='555-333-3333';
+		rec.data.tel='555-333-3333';
 		buildfire.datastore.update(rec.id,rec,'contactInfo',function(err, status){
 			if(err)
 				alert('there was a problem saving your data');
@@ -222,7 +222,7 @@ this method calls the datastore to **delete** the data object that matches that 
 
 *example*
 ```
-buildfire.datastore.search( {filter: {"$json.name":"Jane Doe"} , 'contactInfo',function(err,records){  // see search below
+buildfire.datastore.search( {filter: {"$json.name":"Jane Doe"}} , 'contactInfo',function(err,records){  // see search below
     if(err)
         alert('there was a problem retrieving your data');
     else if ( records.length == 0)
