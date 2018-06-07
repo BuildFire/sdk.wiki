@@ -234,7 +234,7 @@ buildfire.userData.search( {name:'Jane Doe'} , 'contactInfo',function(err,record
 		alert('no records found');
 	else{
 		var rec = records[0];
-		buildfire.userData.delete(rec.id,'contactInfo',function(err, status){
+		buildfire.userData.delete(rec.id,'contactInfo','1555644732378-06843910305760801',function(err, status){
 			if(err)
 				alert('there was a problem deleteing your data');
 			else
