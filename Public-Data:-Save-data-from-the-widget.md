@@ -140,7 +140,7 @@ buildfire.publicData.search({name:'Jane Doe'}, 'contactInfo', function(err,recor
 		alert('no records found');
 	else{
 		var rec = records[0];
-		rec.tel='555-333-3333';
+		rec.data.tel='555-333-3333';
 		buildfire.publicData.update(rec.id,rec,'contactInfo',function(err, status){
 			if(err)
 				alert('there was a problem saving your data');
@@ -266,8 +266,8 @@ this method calls the publicData to **search** through objects that matches that
 * `pageSize`: is a number of record per page , the max value is ***50***.
 
  ***Or use:***
-* `skip` : is number of record that you need to skip.
-* `limit`: is a number of record for this call, the max value is ***50***.
+* `skip` : is number of record that you need to skip, should be set as integer in Json..
+* `limit`: is a number of record for this call, the max value is ***50*** , should be set as integer in Json..
 
 ***
 
@@ -278,8 +278,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"page":0,
-"pageSize":10
+"page":"0",
+"pageSize":"10"
 };
 
 buildfire.publicData.search( searchOptions , 'contactInfo',function(err,records){
@@ -298,8 +298,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"skip":"20",
-"limit":"10"
+"skip":20,
+"limit":10
 };
 
 buildfire.publicData.search( searchOptions , 'contactInfo',function(err,records){
@@ -319,8 +319,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"skip":"20",
-"limit":"10",
+"skip":20,
+"limit":10,
 "recordCount":true
 };
 
