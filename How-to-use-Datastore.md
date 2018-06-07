@@ -267,8 +267,8 @@ this method calls the datastore to **search** through objects that matches that 
 * `pageSize`: is a number of record per page , the max value is ***50***.
 
  ***Or use:***
-* `skip` : is number of record that you need to skip.
-* `limit`: is a number of record for this call, the max value is ***50***.
+* `skip` : is number of record that you need to skip, should be set as integer in Json.
+* `limit`: is a number of record for this call, the max value is ***50***, should be set as integer in Json..
 
 ***
 
@@ -299,8 +299,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"skip":"20",
-"limit":"10"
+"skip":20,
+"limit":10
 };
 
 buildfire.datastore.search( searchOptions , 'contactInfo',function(err,records){
@@ -320,8 +320,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"skip":"20",
-"limit":"10",
+"skip":20,
+"limit":10,
 "recordCount":true
 };
 
