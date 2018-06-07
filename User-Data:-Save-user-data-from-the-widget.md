@@ -272,8 +272,8 @@ this method calls the userData to **search** through objects that matches that *
 * `pageSize`: is a number of record per page , the max value is ***20***.
 
  ***Or use:***
-* `skip` : is number of record that you need to skip.
-* `limit`: is a number of record for this call, the max value is ***20***.
+* `skip` : is number of record that you need to skip,should be sent as integer in Json.
+* `limit`: is a number of record for this call, the max value is ***20***,should be sent as integer in Json.
 
 ***
 
@@ -304,8 +304,8 @@ var searchOptions={
 "filter":{"$or":[{"$json.rank": { "$gt": "600", $lt:"900" }},{"$json.name":"Jane Doe"}]},
 "sort":{"rank":1 , "lastName":-1 },
 "fields":["rank","lastName"],
-"page":"0",
-"pageSize":"10"
+"skip":20,
+"limit":10
 };
 
 buildfire.userData.search( searchOptions , 'contactInfo',function(err,records){
