@@ -144,7 +144,7 @@ buildfire.userData.search( {name:'Jane Doe'} , 'contactInfo',function(err,record
 		alert('no records found');
 	else{
 		var rec = records[0];
-		rec.tel='555-333-3333';
+		rec.data.tel='555-333-3333';
 		buildfire.userData.update(rec.id,rec,'contactInfo',function(err, status){
 			if(err)
 				alert('there was a problem saving your data');
