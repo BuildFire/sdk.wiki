@@ -266,8 +266,8 @@ this method calls the publicData to **search** through objects that matches that
 * `pageSize`: is a number of record per page , the max value is ***50***.
 
  ***Or use:***
-* `skip` : is number of record that you need to skip, should be set as integer in Json..
-* `limit`: is a number of record for this call, the max value is ***50*** , should be set as integer in Json..
+* `skip` : is number of record that you need to skip, should be set as integer in JSON.
+* `limit`: is a number of record for this call, the max value is ***50*** , should be set as integer in JSON.
 
 ***
 
