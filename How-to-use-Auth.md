@@ -15,7 +15,7 @@ This method will check if the current user is logged in or not. If not, buildfir
  
 _arguments_
 * `options`: _default: `null` .. not used._
-* `callback`: is a function that is called when the data is retrieved from the datastore. The `callback` function is called after login or registration is successful.
+* `callback(err, user)`: is a function that is called when the data is retrieved from the datastore. The `callback` function is called after login or registration is successful.
 
 ## `buildfire.auth.logout();`
 This method is seen when you logout from auth.
