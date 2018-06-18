@@ -20,3 +20,31 @@ Use this to force showing the title bar on the app emulator or the mobile app. t
 ### `buildfire.appearance.titlebar.hide()`
 
 Use this to force hiding the title bar on the app emulator or the mobile app. this function only works inside the widget.
+
+
+### `buildfire.appearance.getAppTheme(callback)`
+
+use this to retrive the appTheme object in the callback as follows 
+
+```
+{
+"appName":"test App",
+"colors":{"backgroundColor":"#0b0c0b",
+  "titleBar":"#09a3ee",
+  "titleBarTextAndIcons":"#ffffff",
+  "headerText":"#09a3ee",
+  "bodyText":"#3765c1",
+  "icons":"#09a3ee",
+  "primaryTheme":"#09a3ee",
+  "successTheme":"#14cb5d",
+  "infoTheme":"#69d5ff",
+  "warningTheme":"#faba41",
+  "dangerTheme":"#ed4b4b",
+  "defaultTheme":"#0677ae",
+  "footerMenuBackgroundColor":"#f05524",
+  "footerMenuIconColor":"#f19969"
+  },
+"fontId":"Helvetica",
+"fontName":"Helvetica"
+}
+```
