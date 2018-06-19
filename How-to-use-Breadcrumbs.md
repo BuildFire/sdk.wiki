@@ -47,7 +47,7 @@ _example:_
 
 To be able to retrieve the breadcrumbs list use 'get'.
 
-###`buildfire.history.get([options], [callback]);`
+### `buildfire.history.get([options], [callback]);`
 
 _arguments:_
 
