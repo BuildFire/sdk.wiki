@@ -70,7 +70,7 @@ _example:_
 When the user clicks on the breadcrumb, that would cause the breadcrumb to pop along with any subsequent breadcrumb.
 
 You should capture that event using the **onPop function:**
-###`buildfire.history.onPop([callback],[allowMultipleHandlers]);`
+### `buildfire.history.onPop([callback],[allowMultipleHandlers]);`
 
 _arguments:_
 
