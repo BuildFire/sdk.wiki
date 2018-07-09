@@ -31,7 +31,9 @@ This function used to unregister an event for your plugin.
 
 * `callback(err,result):` (Function)
 
-**Example (Control Side):** 
+## Example:
+
+** (Control Side) **
 
 ```
  //register plugin events for analytics
