@@ -1,5 +1,5 @@
 ## Description
-Plugin events are useful to give the customer detailed analytics of the user's behavior in your plugin. You can do that by registering you plugin events in the control side of your plugin, and then you track those events on  the widget side.
+Plugin events are useful to give the customer detailed analytics of the user's behavior in your plugin. You can do that by registering your plugin events in the control side of your plugin, and then you track those events on the widget side.
 
 ## Register Event
 
