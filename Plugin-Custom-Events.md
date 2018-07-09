@@ -33,7 +33,7 @@ This function used to unregister an event for your plugin.
 
 ## Example:
 
-** (Control Side) **
+**Control Side:**
 
 ```
  //register plugin events for analytics
@@ -51,7 +51,7 @@ This function used to unregister an event for your plugin.
  registerEvent('Help', 'help', 'Customers who clicked on Help');
 ```
 
-**Example (Widget Side):** 
+**Widget Side:** 
 
 ```
  buildfire.analytics.trackAction('contact_us');
