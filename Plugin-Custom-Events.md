@@ -19,7 +19,9 @@ This function used to register an event for your plugin.
 
 * `callback(err,result):` (Function)
 
-### **`buildfire.analytics.unregisterEvent(key,callback);`**
+### Unregister Event
+
+**`buildfire.analytics.unregisterEvent(key,callback);`**
 
 This function used to unregister an event for your plugin.
 
