@@ -7,7 +7,7 @@ Plugin events are useful to give the customer detailed analytics of the user's b
 
 This function used to register an event for your plugin.
 
-### **arguments**
+**arguments**
 
 * `event:` (Object)
 	* `title:` Event name, customer will see this on the control side under analytics tab. (String)
@@ -25,7 +25,7 @@ This function used to register an event for your plugin.
 
 This function used to unregister an event for your plugin.
 
-### **arguments**
+**arguments**
 
 * `key:` Your plugin event key. (String)
 
