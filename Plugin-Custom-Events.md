@@ -1,7 +1,7 @@
 ## Description
 Plugin events are useful to give the customer detailed analytics of the user's behavior in your plugin. You can do that by registering you plugin events in the control side of your plugin, and then you track those events on  the widget side.
 
-### Register Event
+## Register Event
 
 **`buildfire.analytics.registerEvent(event, options, callback);`**
 
@@ -19,7 +19,7 @@ This function used to register an event for your plugin.
 
 * `callback(err,result):` (Function)
 
-### Unregister Event
+## Unregister Event
 
 **`buildfire.analytics.unregisterEvent(key,callback);`**
 
