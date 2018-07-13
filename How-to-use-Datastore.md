@@ -74,7 +74,7 @@ this method calls the datastore to **insert** a data object. *if an object alrea
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `checkDuplicate`: is a Boolean flag ,if true it will prevent insert duplicate records if false it will allow duplicate 
+* `checkDuplicate`: is a Boolean flag; if true it will prevent insertion of duplicate records, If false it will allow duplicate 
 * `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
 
