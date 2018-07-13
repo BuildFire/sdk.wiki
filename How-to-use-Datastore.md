@@ -120,7 +120,7 @@ function addContactRecord(contacts){
 
 ***
 ### `buildfire.datastore.update(id,obj, tag <optional>, callback)`
-this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method to update a single record.
+this method calls the datastore to **update** the data object that matches that tag and object Id. *if an object doesn't exist this operation will fail*. Use this method to update a single record.
 
 *arguments*
 * `id` : is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
