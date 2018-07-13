@@ -258,7 +258,7 @@ this method calls the datastore to **search** through objects that matches that 
 * `sort` : is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
 * `fields` : is a JSON Array and its optional and should contain the fields name that you'd like to return it back , if this option not provided the saved data with all its fields will return.
 
-* `recordCount` : is boolean indicator , if true the result will return the total number of records according the same filter and the return object will contains a property `totalRecord` and an array of the filtered result. 
+* `recordCount` : is boolean indicator , if true the result will return the total number of records according the same filter and the return object will contain a property `totalRecord` and an array of the filtered result. 
 
 
  ***and for pagination you can either use:***
