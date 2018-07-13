@@ -166,7 +166,7 @@ this method calls the datastore to **search and update** the data object that ma
 `function(err,status){}`
 
 *example*
-The below exmaple show you how to update multiple that macthed the tag and search query
+The below example shows you how to update multiple that matched the tag and search query
 ```
 function addContactRecord(contacts){
 	buildfire.datastore.bulkInsert(contacts, 'contactInfo', function(err,data){
