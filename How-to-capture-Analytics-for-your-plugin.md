@@ -43,3 +43,84 @@ _arguments:_
 _example:_
 
 `buildfire.analytics.trackAction('add-entry', { totalEntries : myTotalEntries } );`
+
+## How to create Custom Event for your plugin
+Plugin events are useful to give the customer detailed analytics of the user's behavior in your plugin. You can do that by registering your plugin events in the control side of your plugin. Once you register your custom events, you can track them using the above examples using `buildfire.analytics.trackAction([event name],[meta data obj]);`.
+
+The Analytics tab in the Control side, will have three reports: 
+1. **Daily Report:** Will show the total count of the selected event.
+
+![Daily Report](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/daily-events-report.png?v=3)
+
+2. **Top Users Report:** Will show the top users for the selected event.
+
+![Top Users](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/top-users-report.png?v=3)
+
+3. **Details Report:** will show detail info about each user.
+
+![Details Report](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/details-users-report.png?v=3)
+
+These three reports will recalculate the data depending on the selected event from the list on the left top corner, or when changing the selected days period on the right top corner.
+
+![Registered Events](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/events-dropdownlist.png?v=3)
+
+### **`buildfire.analytics.registerEvent(event, options, callback);`**
+
+This function used to register an event for your plugin.
+> You can use this in the **Control Side** only.
+
+### **arguments**
+
+* `event:` (Object)
+	* `title:` Event name, customer will see this on the control side under analytics tab. (String)
+	* `key:` Unique key for the registered event. (String)
+	* `description:` Description of the plugin event. (String)
+
+* `options:` (Object)
+	* `silentNotification`: Determine wether you want to display a notification to the customer, with the new registered event. (Boolian, Default: false)
+
+* `callback(err,result):` (Function)
+
+**Example:**
+
+```
+ //register plugin events for analytics
+ function registerEvent(title, key, description, silentNotification) {
+     buildfire.analytics.registerEvent({
+         title: title,
+         key: key,
+         description: description
+     }, {silentNotification: silentNotification});
+ }
+
+
+ registerEvent('Contact Us', 'contact_us', 'Customers who clicked on Contact Us');
+ registerEvent('Purchase', 'purchase', 'Customers who clicked on Purchase');
+ registerEvent('Add To Cart', 'add_to_cart', 'Customers who clicked on Add To Cart');
+ registerEvent('Help', 'help', 'Customers who clicked on Help');
+```
+Once you register your plugins in the control side, the customers will see a notification in the Analytics tab, to inform them that there is a new event registered to the plugin, so they can check the reports related to the new event.
+
+![Notification](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/register-event-notificaiton.png)
+
+
+### **`buildfire.analytics.unregisterEvent(key,callback);`**
+
+This function used to unregister an event for your plugin.
+> You can use this in the **Control Side** only.
+
+### **arguments**
+
+* `key:` Your plugin event key. (String)
+
+* `callback(err,result):` (Function)
+
+**Example (Control Side):** 
+
+```
+//unregister plugin events for analytics
+buildfire.analytics.unregisterEvent('contact_us');
+buildfire.analytics.unregisterEvent('purchase');
+buildfire.analytics.unregisterEvent('add_to_cart');
+buildfire.analytics.unregisterEvent('help');
+```
