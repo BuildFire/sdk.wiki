@@ -44,7 +44,9 @@ _example:_
 
 `buildfire.analytics.trackAction('add-entry', { totalEntries : myTotalEntries } );`
 
-## How to create Custom Event for your plugin
+
+## How to create Custom Event for your plugin ##
+
 Plugin events are useful to give the customer detailed analytics of the user's behavior in your plugin. You can do that by registering your plugin events in the control side of your plugin. Once you register your custom events, you can track them using the above examples using `buildfire.analytics.trackAction([event name],[meta data obj]);`.
 
 The Analytics tab in the Control side, will have three reports: 
