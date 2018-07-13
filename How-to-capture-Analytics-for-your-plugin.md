@@ -44,6 +44,7 @@ _example:_
 
 `buildfire.analytics.trackAction('add-entry', { totalEntries : myTotalEntries } );`
 
+***
 
 ## How to create Custom Event for your plugin ##
 
