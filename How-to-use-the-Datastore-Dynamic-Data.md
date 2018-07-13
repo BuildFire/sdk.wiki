@@ -8,7 +8,7 @@ Dynamic Data can be used by adding a special `_buildfire` object inside your mai
 ## Why use Dynamic Data?
 While this doesnt apply everywhere, there are some instances where you cannot store data locally within your data object because it keeps changing. 
 ### Example
-If you were developing a **folder plugin** that the app owner could add other plugin instances in. You cant simply save the selected plugin instances `titles` , `images` ,...etc because these are referencing data that may be changes outside of your plugin. If you do save ti locally it would simply be a snapshot in time.
+If you were developing a **folder plugin** that the app owner could add other plugin instances in. You cant simply save the selected plugin instances `titles` , `images` ,...etc because these are referencing data that may be changes outside of your plugin. If you do save it locally it would simply be a snapshot in time.
 With Dynamic Data injection you can just keep reference to the plugins and at run time the datastore will inject the latest data properties into your object.
  
 ## Data Structure
