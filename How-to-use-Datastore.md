@@ -19,6 +19,7 @@ this method calls the datastore to retrieve plugin data objects in JSON format ,
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the data is retrieved from the datastore. 
 `function(err,data){}`
+* If no entry is found, the callback **will still return a data object with NO ID**.
 
 *example*
 ```
