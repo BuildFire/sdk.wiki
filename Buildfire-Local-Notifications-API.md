@@ -24,7 +24,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleLocalN
     * text: string
     * at: Date, representing the time to send the notification.
     * data: object (optional), data that you want to persist for when the notification is clicked or triggered.
-    * returnToPluginInstanceId string (optional)
+    * returnToPluginInstanceId string (optional). The ID of the plugin instance to return to. If the value of 'none' is specified, then it will simply open the app without navigation to a specific plugin.
  * `callback(err, data)`: callback function after the notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled notification.
 
 * `send(options, callback)`: use to send a notification immediately
@@ -32,7 +32,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleLocalN
     * title: string
     * text: string
     * data: object (optional), data that you want to persist for when the notification is clicked or triggered.
-    * returnToPluginInstanceId string (optional)
+    * returnToPluginInstanceId string (optional). The ID of the plugin instance to return to. If the value of 'none' is specified, then it will simply open the app without navigation to a specific plugin.
  * `callback(err, data)`: callback function after the notification is completed. Data contains an id property, which is the id of the newly scheduled notification.
 
 * `cancel(notificationId, callback)`: use to cancel a scheduled notification.
