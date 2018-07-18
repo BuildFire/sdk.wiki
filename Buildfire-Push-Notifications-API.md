@@ -33,6 +33,16 @@ buildfire.notifications.pushNotification.schedule({
 });
 ````
 
+#### `cancel(id, callback)`: use to cancel a scheduled push notification
+  * `id`: string, the id of the notification that you wish to cancel
+  * `callback(err, result)`: callback function after the push notification cancelling is completed.
+
+#### Example
+````
+buildfire.notifications.pushNotification.cancel(`3333`,function(e){
+             if(e) console.error(e);
+});
+````
 
 #### `subscribe(options, callback)`: use to subscribe current user to group.
   * options: object
