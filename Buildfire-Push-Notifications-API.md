@@ -39,7 +39,7 @@ buildfire.notifications.pushNotification.schedule({
 
 #### Example
 ````
-buildfire.notifications.pushNotification.cancel(`3333`,function(e){
+buildfire.notifications.pushNotification.cancel('3333',function(e){
              if(e) console.error(e);
 });
 ````
