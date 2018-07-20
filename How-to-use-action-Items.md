@@ -3,7 +3,7 @@
 
 ***
 
-##How to use an Action Item
+## How to use an Action Item
 
 ### `buildfire.actionItems.showDialog (actionItem <optional> , options <optional> , callback)`
 
