@@ -16,7 +16,7 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 * `options`
     * `showIcons` {bool}: Specifies if you want to show the “icons” tab (Default: true)
     * `showFiles` {bool}: Specifies if you want to show the “my files” tab (Default: true)
-    * `multiSelect` {bool}: allows the user to choose multiple icons and multiple files (Default: true)
+    * `multiSelection` {bool}: allows the user to choose multiple icons and multiple files (Default: true)
 
 * `callback` it’s a callback function for the selected icons and files.
 	the result will be in this format
