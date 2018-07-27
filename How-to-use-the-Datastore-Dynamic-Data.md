@@ -71,7 +71,8 @@ After the object has been saved to the datastore (save / insert / update) using 
 								"token": "6372b101-addf-45da-bb0a-9208a09e7b6b",
 								"title": "YouTube Plugin",
 								"iconUrl": "http://s3-us-west-2.amazonaws.com/pluginserver/plugins/6372b101-addf-45da-bb0a-9208a09e7b6b/resources/image.png",
-							}
+							},
+							"hasAccess": true //if the current loggedIn user has access to the plugin
 						}
 					]
 				}
