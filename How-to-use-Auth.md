@@ -60,5 +60,13 @@ _arguments_
 ## `buildfire.auth.openProfile(userId);`
 This method will redirect the app to view user profile page.
 
+
+## `buildfire.auth.getUserPictureUrl(params);`
+This method will return user picture url by userId or email.
+
+_arguments_
+* `options`: {userId: 'XXX' } or {email:'XXXX@XXX.com'}
+
+
 _arguments_
 * `userId`: 'XXX'
