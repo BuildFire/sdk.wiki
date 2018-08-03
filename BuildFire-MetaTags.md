@@ -7,7 +7,7 @@ There are different functionalities which affect your widget index page and it m
 
 Here is a list of the available Meta Tags and the functionality for each :
 
-* disableTheme : by adding this meta tag your html page will not be affected by the whole app theme which has been selected by the app owner .
+* disableTheme : by adding this meta tag your html page will not be affected by the whole app theme which has been selected by the app owner . (If still wish to obtain the theme settings, but not the actual CSS, you can utilize the [buildfire.appearance.getAppTheme](https://github.com/BuildFire/sdk/wiki/How-to-use-Appearance#buildfireappearancegetappthemecallback) function.)
 
 ``` <meta name="buildfire" content="disableTheme"> ```
 
