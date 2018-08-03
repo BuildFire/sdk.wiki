@@ -48,3 +48,5 @@ use this to retrive the appTheme object in the callback as follows
 "fontName":"Helvetica"
 }
 ```
+
+It's possible that the appearance settings can change after the app has been loaded. If you wish to keep track of these changes, override the **buildfire.appearance.triggerOnUpdate** function with your own customer function. Within your custom function you can make an additional call to **buildfire.appearance.getAppTheme** and update the styling of your plugin as necessary.
