@@ -1,6 +1,6 @@
 This section of `buildfire.js` helps you request and watch the location of the device. 
 
-#Prerequisite
+# Prerequisite
 In you `plugin.json` file make sure you add in the `GEO` feature
 `"features" : [{"name": "Geo"}]`
 If you skip this it will work however it will be using html5 to resolve.
@@ -11,7 +11,7 @@ Running Example:
 https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/exampleGPSTracker/widget/index.html
 ```
 
-##`getCurrentPosition `
+## `getCurrentPosition `
 ### `buildfire.geo.getCurrentPosition(options,callback)`
 this function allows you get the devices current location
 #### Arguments
@@ -56,7 +56,7 @@ this function allows you get the devices current location
         );
 ```
 
-##`watchPosition `
+## `watchPosition `
 ### `buildfire.geo.watchPosition(options,callback)`
 this function allows you watch the devices location and will update you when a change occurs
 
@@ -96,7 +96,7 @@ this function allows you watch the devices location and will update you when a c
 ```
 
 
-##`clearWatch`
+## `clearWatch`
 ### `buildfire.geo.clearWatch(watchId,callback)`
 this function allows you stop watching the location changes of the device
 
