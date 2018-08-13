@@ -1,4 +1,4 @@
-##iBeacon
+## iBeacon
 iBeacon is a protocol developed by Apple and introduced at the Apple Worldwide Developers Conference in 2013.[1] Various vendors have since made iBeacon-compatible hardware transmitters - typically called beacons - a class of Bluetooth low energy (BLE) devices that broadcast their identifier to nearby portable electronic devices. The technology enables smartphones, tablets and other devices to perform actions when in close proximity to an iBeacon
 _ref: https://en.wikipedia.org/wiki/IBeacon_
 
@@ -40,12 +40,12 @@ none. `iBeacon` is a singleton
 
 
 
-###Events/Handlers
+### Events/Handlers
 * `onRegionEntered: function(err, beaconRegion)`: gets called when entering a new beacon region matching a region you are monitoring
     * `err`: error object if any detected
     * `beaconRegion` : object containing the region detected
 
-#####Example
+##### Example
 ````
 beaconRegion:
 {
@@ -69,7 +69,7 @@ beaconRegion:
     * `err`: error object if any detected
     * `beaconRegion` : object containing the region detected
 
-#####Example
+##### Example
 ````
 beaconRegion:
 {
@@ -90,7 +90,7 @@ beaconRegion:
 * `onRangingUpdate: function(err, beaconRegion)`: gets called when an update on beacon region is detected.
     * `err`: error object if any detected
     * `beaconRegion` : object containing the region detected and an array of beacons detected in that region
-#####Example
+##### Example
 ````
 beaconRegion:
 {
@@ -112,7 +112,7 @@ beaconRegion:
 
 ***
 
-###Notes: 
+### Notes: 
 * because this only works on a mobile device. iBeacons only work on the widget side of your plugins
 * There is a limit from the OS on how many `uuid`'s you can monitor. However, you can have thousands of `major` and `minor` ranges
 * Monitoring a beacon region will trigger events even if your app is killed (unlike ranging). The app will wake up in the background and only live for a few seconds before its killed again
