@@ -23,6 +23,11 @@ Before start working with this service, first you need to generate your own inte
 In the integration page you will need to add your private firebase certificate. You can download your certificate from **[Firebase Console](https://console.firebase.google.com")** ➡️**Project settings** ➡️**Service Accounts (TAB)**, then click on **GENREATE NEW PRIVATE KEY** to download the certificate **JSON** file.
 Then you will have to assign whatever plugins you need to allow them to integration to your firebase database, then take the generated integration token to use it in your plugin.
 
+#### NOTE:
+Reminder you still need to include your own firebase sdk
+`<script src="https://www.gstatic.com/firebasejs/XXX.XXXX.XXX/firebase.js"></script>`
+
+
 ### Methods
 
 **`createCustomToken(options, callback)`** : used for FireBase custom login. This will integrate on the server-side to create an authenticated custom token on firebase. It will also port over a buildfire user record to your database.
