@@ -25,7 +25,7 @@ Then you will have to assign whatever plugins you need to allow them to integrat
 
 ### Methods
 
-**`createCustomToken(options, callback)`** : user to generate firebase custom token
+**`createCustomToken(options, callback)`** : used for FireBase custom login. This will integrate on the server-side to create an authenticated custom token on firebase. It will also port over a buildfire user record to your database.
 
 * `options`: object
 	* `integrationToken`: string
