@@ -25,7 +25,8 @@ Then you will have to assign whatever plugins you need to allow them to integrat
 
 #### NOTE:
 Reminder you still need to include your own firebase sdk
-` <script src="https://www.gstatic.com/firebasejs/XXX.XXXX.XXX/firebase.js"></script> `
+
+`<script src="https://www.gstatic.com/firebasejs/XXX.XXXX.XXX/firebase.js"></script> `
 
 
 ### Methods
