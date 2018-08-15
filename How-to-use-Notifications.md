@@ -11,7 +11,13 @@ You need to use buildfire:
 
 ***
 
-##Methods:	
+
+## Callback:
+```javascript
+(err, result) => {...}
+```
+
+## Methods:	
 
 ### **`buildfire.notifications.alert(options, callback)`**
 
