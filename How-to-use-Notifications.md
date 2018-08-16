@@ -5,10 +5,6 @@
 This is a built in API that allows your control or widget to use built in notifications
 
 
-Running Example:
-https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNotifications/widget/index.html
-
-
 ### Methods
 #### `alert(options, callback)` 
 The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
