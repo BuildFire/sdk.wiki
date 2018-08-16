@@ -8,7 +8,7 @@ This is a built in API that allows your control or widget to use built in notifi
 ### Methods
 #### `alert(options, callback)` 
 The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
-  * options: object
+  * `options`: object
     * `title`: string (optional), by default 'Alert'
     * `message`: string
     * `size`: string (optional), by default 'sm', sizes available: `sm` small popup, `md` medium popup ,`lg` large popup
@@ -32,7 +32,7 @@ buildfire.notifications.alert({
 
 #### `confirm(options, callback)`
 The confirm method displays a confirm popup with a specified message, along with an OK and a Cancel button. A confirm popup is often used if you want the user to verify or accept something.
-  * options: object
+  * `options`: object
     * `title`: string (optional), by default 'Are you sure?'
     * `message`: string
     * `size`: string (optional), by default 'sm', sizes available: `sm` small popup, `md` medium popup ,`lg` large popup
@@ -61,7 +61,7 @@ buildfire.notifications.confirm({
 
 #### `showDialog(options, callback)`
 *This function only available on Content section*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
-  * options: object
+  * `options`: object
     * `title`: string
     * `message`: string (optional)
     * `size`: string (optional), by default 'sm', sizes available: `sm` small popup, `md` medium popup ,`lg` large popup
@@ -85,7 +85,7 @@ buildfire.notifications.showDialog({
 
 #### `prompt(options, callback)`: 
 *This function only available on widget section*
-  * options: object
+  * `options`: object
     * `title`: string
     * `message`: string (optional)
     * `buttonLabels`: Array of strings specifying button labels (Array) (Optional, defaults to ["OK","Cancel"])
