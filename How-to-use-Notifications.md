@@ -10,7 +10,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
 
 
 ### Methods
-#### `alert(options, callback)`: 
+#### `alert(options, callback)` 
 The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
   * options: object
     * `title`: string (optional), by default 'Alert'
@@ -34,7 +34,8 @@ buildfire.notifications.alert({
 });
 ````
 
-#### `confirm(options, callback)`: The confirm method displays a confirm popup with a specified message, along with an OK and a Cancel button. A confirm popup is often used if you want the user to verify or accept something.
+#### `confirm(options, callback)`
+The confirm method displays a confirm popup with a specified message, along with an OK and a Cancel button. A confirm popup is often used if you want the user to verify or accept something.
   * options: object
     * `title`: string (optional), by default 'Are you sure?'
     * `message`: string
@@ -62,7 +63,8 @@ buildfire.notifications.confirm({
 });
 ````
 
-#### `showDialog(options, callback)`: *This function only available on Content section*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
+#### `showDialog(options, callback)`
+*This function only available on Content section*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
   * options: object
     * `title`: string
     * `message`: string (optional)
@@ -85,7 +87,8 @@ buildfire.notifications.showDialog({
 });
 ````
 
-#### `prompt(options, callback)`: *This function only available on widget section*
+#### `prompt(options, callback)`: 
+*This function only available on widget section*
   * options: object
     * `title`: string
     * `message`: string (optional)
@@ -94,12 +97,14 @@ buildfire.notifications.showDialog({
   * `callback(err, data)`
 
 
-#### `beep(options, callback)`: *This function only available on widget section*
+#### `beep(options, callback)`: 
+*This function only available on widget section*
   * `times`: The number of times to repeat the beep. (Number)
   * `callback(err, data)`
 
 
-#### `vibrate(options, callback)`: *This function only available on widget section*
+#### `vibrate(options, callback)`: 
+*This function only available on widget section*
   * `milliseconds`: Milliseconds to vibrate the device, where 1000 milliseconds equals 1 second. (Number).
   * `callback(err, data)`
 
