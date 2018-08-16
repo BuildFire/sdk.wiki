@@ -10,7 +10,8 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
 
 
 ### Methods
-#### `alert(options, callback)`: The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
+#### `alert(options, callback)`: 
+The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
   * options: object
     * `title`: string (optional), by default 'Alert'
     * `message`: string
