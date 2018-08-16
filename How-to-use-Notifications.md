@@ -1,67 +1,104 @@
-#Notifications
-**Notifications** is used to serve the notifications in the app. App Notifications are short form of messages you can send to people using your app to reengage them. They are one of the most **effective ways to communicate** important events, invites or also actions people need to take. The app owner can use app notifications to send these messages to people who have authorized the notification in your app. This article **goes through the steps** for using notifications in your plugin.
+### `buildfire.notifications`
 
-***
+**Notifications** is used to serve the notifications in the app and Control Panel. Notifications are short form of messages you can send to people using your app or your content section in control panel to reengage them. They are one of the most **effective ways to communicate** important events, invites or also actions people need to take. This article **goes through the steps** for using notifications in your plugin.
 
-##How to use notifications
-You need to use buildfire:
-
-### **`         var options={};`**
-###  	 **`buildfire.notifications.alert(options, callback);`**
-
-***
+This is a built in API that allows your control or widget to use built in notifications
 
 
-## Callback:
-```javascript
-(err, result) => {...}
-```
-
-## Methods:	
-
-### **`buildfire.notifications.alert(options, callback)`**
-
-_options_:
-
-* `message`: Dialog message. (String)
-
-* `title`: Dialog title. (String) (Optional, defaults to Alert)
-
-* `buttonName`: Button name. (String) (Optional, defaults to OK)
+Running Example:
+https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNotifications/widget/index.html
 
 
-### **`buildfire.notifications.confirm(options, callback)`**
-_options_:
+### Methods
+#### `alert(options, callback)`: The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
+  * options: object
+    * `title`: string (optional), by default 'Alert'
+    * `message`: string
+    * `size`: string (optional), by default 'sm', sizes available: `sm` small popup, `md` medium popup ,`lg` large popup
+    * `okButton`: object (optional)
+        * `text`: string (optional), button text, by default the value is `Ok`
+        * `key`: string (optional), button key, by default the value is `ok`, to be use in the callback to know what button the user clicked
+        * `type`: string (optional), to be use to show the button style, by default the value is 'primary'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
+  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: {selectedButton:{text:"Ok", key:'ok'}}
 
-* `message`: Dialog message. (String)
+#### Example
+````
+buildfire.notifications.alert({
+        title:"Access Deined"
+        ,message:"You don't have the permission to access this section!"
+        ,okButton: {text:'Ok'}
+        },function(e,data){
+             if(e) console.error(e); 
+             if(data) console.log(data);
+});
+````
 
-* `title`: Dialog title. (String) (Optional, defaults to Confirm)
+#### `confirm(options, callback)`: The confirm method displays a confirm popup with a specified message, along with an OK and a Cancel button. A confirm popup is often used if you want the user to verify or accept something.
+  * options: object
+    * `title`: string (optional), by default 'Are you sure?'
+    * `message`: string
+    * `size`: string (optional), by default 'sm', sizes available: `sm` small popup, `md` medium popup ,`lg` large popup
+    * `confirmButton`: object (optional)
+        * `text`: string (optional), button text, by default the value is `Confirm`
+        * `key`: string (optional), button key, by default the value is `confirm`, to be use in the callback to know what button the user clicked
+        * `type`: string (optional), to be use to show the button style, by default the value is 'primary'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
+    * `cancelButton`: object (optional)
+        * `text`: string (optional), button text, by default the value is `Cancel`
+        * `key`: string (optional), button key, by default the value is `cancel`, to be use in the callback to know what button the user clicked
+        * `type`: string (optional), to be use to show the button style, by default the value is 'default'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
+  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: {selectedButton:{text:"Confirm", key:'confirm'}}
 
-* `buttonLabels`: Array of strings specifying button labels. (Array) (Optional, defaults to [OK,Cancel])
+#### Example
+````
+buildfire.notifications.confirm({
+        title:"Are you sure?"
+        ,message:"Are you sure to delete this record?"
+        ,confirmButton: {text: 'Yes', key:'yes', type: 'danger'}
+        ,cancelButton: {text: 'No', key:'no', type: 'default'}
+        },function(e,data){
+             if(e) console.error(e);
+             if(data) console.log(data);
+});
+````
+
+#### `showDialog(options, callback)`: *This function only available on Content section*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
+  * options: object
+    * `title`: string
+    * `message`: string (optional)
+    * `size`: string (optional), by default 'sm', sizes available: `sm` small popup, `md` medium popup ,`lg` large popup
+    * `buttons`: array of objects (optional)
+        * `text`: string
+        * `key`: string, to be use in the callback to know what button the user clicked
+        * `type`: string (optional), to be use to show the button style, by default the value is 'default'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
+  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: {selectedButton:{text:"Confirm", key:'confirm'}}
+
+#### Example
+````
+buildfire.notifications.showDialog({
+        title:"options available"
+        ,message:"Please select the t-shirt size"
+        ,buttons: [{text: 'Small', key:'small', type: 'default'}, {text: 'Medium', key:'medium', type: 'default'}, {text: 'Large', key:'large', type: 'default'}]
+        },function(e,data){
+             if(e) console.error(e);
+             if(data) console.log(data);
+});
+````
+
+#### `prompt(options, callback)`: *This function only available on widget section*
+  * options: object
+    * `title`: string
+    * `message`: string (optional)
+    * `buttonLabels`: Array of strings specifying button labels (Array) (Optional, defaults to ["OK","Cancel"])
+    * `defaultTex`t: Default textbox input value (String) (Optional, Default: empty string)
+  * `callback(err, data)`
 
 
-### **`buildfire.notifications.prompt(options, callback)`**
-
-_options_:
-
-* `message`: Dialog message. (String)
-
-* `title`: Dialog title (String) (Optional, defaults to Prompt)
-
-* `buttonLabels`: Array of strings specifying button labels (Array) (Optional, defaults to ["OK","Cancel"])
-
-* `defaultTex`t: Default textbox input value (String) (Optional, Default: empty string)
+#### `beep(options, callback)`: *This function only available on widget section*
+  * `times`: The number of times to repeat the beep. (Number)
+  * `callback(err, data)`
 
 
-### **`buildfire.notifications.beep(options, callback)`**
+#### `vibrate(options, callback)`: *This function only available on widget section*
+  * `milliseconds`: Milliseconds to vibrate the device, where 1000 milliseconds equals 1 second. (Number).
+  * `callback(err, data)`
 
-_options_:
-
-* `times`: The number of times to repeat the beep. (Number)
-
-
-### **` buildfire.notifications.vibrate(options, callback)`**
-
-_options_:
-
-* `milliseconds`: Milliseconds to vibrate the device, where 1000 milliseconds equals 1 second. (Number).
