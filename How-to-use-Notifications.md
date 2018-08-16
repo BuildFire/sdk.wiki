@@ -1,6 +1,6 @@
 ### `buildfire.notifications`
 
-**Notifications** is used to serve the notifications in App and Control Panel. Notifications are short form of messages you can send to people using your app or your content section in control panel to reengage them. They are one of the most **effective ways to communicate** important events, invites or also actions people need to take. This article **goes through the steps** for using notifications in your plugin.
+**Notifications** is used to serve the notifications in the app and Control Panel. Notifications are short form of messages you can send to people using your app or your content section in control panel to reengage them. They are one of the most **effective ways to communicate** important events, invites or also actions people need to take. This article **goes through the steps** for using notifications in your plugin.
 
 This is a built in API that allows your control or widget to use built in notifications
 
@@ -16,7 +16,7 @@ The alert method displays an alert popup with a specified message and an OK butt
         * `text`: string (optional), button text, by default the value is `Ok`
         * `key`: string (optional), button key, by default the value is `ok`, to be use in the callback to know what button the user clicked
         * `type`: string (optional), to be use to show the button style, by default the value is 'primary'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
-  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: {selectedButton:{text:"Ok", key:'ok'}}
+  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: `{selectedButton:{text:"Ok", key:'ok'}}`
 
 #### Example
 ````
@@ -44,7 +44,7 @@ The confirm method displays a confirm popup with a specified message, along with
         * `text`: string (optional), button text, by default the value is `Cancel`
         * `key`: string (optional), button key, by default the value is `cancel`, to be use in the callback to know what button the user clicked
         * `type`: string (optional), to be use to show the button style, by default the value is 'default'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
-  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: {selectedButton:{text:"Confirm", key:'confirm'}}
+  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: `{selectedButton:{text:"Confirm", key:'confirm'}}`
 
 #### Example
 ````
@@ -69,7 +69,7 @@ buildfire.notifications.confirm({
         * `text`: string
         * `key`: string, to be use in the callback to know what button the user clicked
         * `type`: string (optional), to be use to show the button style, by default the value is 'default'. types available: `default`, `primary`, `success`, `info`, `warning`, `danger`
-  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: {selectedButton:{text:"Confirm", key:'confirm'}}
+  * `callback(err, data)`: callback function after the end user clicked on button. Data contains the selected button object ex: `{selectedButton:{text:"button text", key:'button key'}}`
 
 #### Example
 ````
