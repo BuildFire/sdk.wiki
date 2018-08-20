@@ -13,8 +13,9 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
 ### Methods
 #### `schedule(options, callback)`: use to schedule a push notification
   * options: object
-    * `title`: string
-    * `text`: string
+    * `title`: string, A short string describing the purpose of the notification
+    * `text`: string, The text of the alert message
+    * `inAppMessage`: string (optional), The html text of the message in the app
     * `at`: Date (optional), representing the time to send the push notification.
     * `users`: array of usersIds (optional), send the push notification to specific users
     * `userTags`: array of tags (optional), send the push notification to specific user tags
