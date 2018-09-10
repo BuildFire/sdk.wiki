@@ -14,7 +14,9 @@ Methods:
 This method will check if the current user is logged in or not. If not, buildfire.js will open the login UI.
  
 _arguments_
-* `options`: _default: `null` .. not used._
+* `options`: {allowCancel: true|false , showMenu: true|false }.
+    * allowCancel: a flag to show or hide the cancel link on the login screen. _default_: `true`
+    * showMenu: a flag to show or hide the menu link on the login screen. _default_: `true`
 * `callback(err, user)`: is a function that is called when the data is retrieved from the datastore. The `callback` function is called after login or registration is successful.
 
 ## `buildfire.auth.logout();`
