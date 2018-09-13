@@ -48,7 +48,7 @@ this function allows you to add an event to the devices calendar
 ```
 
 
-##`buildfire.device.share`
+## `buildfire.device.share`
 ### `buildfire.device.share(messageObj,callback)`
 this function allows you to share a message 
 #### Arguments
@@ -92,7 +92,7 @@ this function allows you to share a message
 
 
 
-##`buildfire.device.onAppBackgrounded`
+## `buildfire.device.onAppBackgrounded`
 ### `buildfire.device.calendar.onAppBackgrounded(event,callback)`
 this function allows you to add an event to fires when an application is put into the background.
 #### Arguments  
@@ -110,7 +110,7 @@ this function allows you to add an event to fires when an application is put int
 
 
 
-##`buildfire.device.onAppResumed`
+## `buildfire.device.onAppResumed`
 ### `buildfire.device.calendar.onAppResumed(event,callback)`
 this function allows you to add an event to fires when an application is retrieved from the background.
 #### Arguments  
