@@ -353,7 +353,7 @@ this method allows you to pass a callback function that is called whenever the c
 *example*
 ```
 var e = buildfire.datastore.onUpdate(function(event){    
-    alert('data has been updated ' + JSON.strigify(event.obj) );	
+    alert('data has been updated ' + JSON.stringify(event.data) );	
 });
 
 // when you want to stop listening
