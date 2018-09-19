@@ -14,7 +14,14 @@ _buildfire :{
 }
 
 ```
-> To know more about the available **GeoJSON Types** check [Mongodb GeoJSON](https://docs.mongodb.com/manual/reference/geojson/)
+> Available GeoJSON types :
+> * **Point**
+> * **MultiPoint**
+> * **LineString**
+> * **MultiLineString**
+> * **Polygon**
+> * **MultiPolygon**
+> * **GeometryCollection**
 
 ***
 
@@ -66,4 +73,8 @@ buildfire.publicData.search( searchOptions , 'places',function(err,records){
     }
 });
 ```
-> To know more about the available **Geospatial Query Operators** check [MongoDB geospatial queries](https://docs.mongodb.com/manual/geospatial-queries/#geospatial-query-operators)
+> Available Geospatial query operators: 
+> * **$near**: Returns geospatial objects in proximity to a point. Requires a geospatial index.
+> * **$geoWithin**: Selects geometries within a bounding GeoJSON geometry.
+> * **$geoIntersects**: Selects geometries that intersect with a GeoJSON geometry
+> * **$nearSphere**: Returns geospatial objects in proximity to a point on a sphere. 
