@@ -11,7 +11,7 @@ This only works on the widget side of a plugin. On the widget page you need to i
 
 # Methods 
 
-### **`buildfire.publicFiles.showUploadDialog({allowMultipleFileUpload:true},(percentage =>{ },(error, files)=>{ });`**
+### **`buildfire.services.publicFiles.showDialog({allowMultipleFileUpload:true},(percentage =>{ },(error, files)=>{ });`**
 
 This method will show up the browse dialog in order to be used by the app user to select the needed files.
 
