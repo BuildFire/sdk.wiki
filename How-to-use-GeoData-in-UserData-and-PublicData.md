@@ -31,9 +31,9 @@ _buildfire :{
 function addNewLocation(location){
 	buildfire.publicData.insert(location, 'places', false, function(err,data){
 		if(err)
-			alert('there was a problem saving your data');
+			console.log('there was a problem saving your data');
 		else
-			alert(saved successfully');
+			console.log('saved successfully');
 	});
 };
 
