@@ -60,7 +60,7 @@ var searchOptions={
   "filter":{
     "_buildfire.geo":{
       "$near":{
-            "$geometry": { "$geo.type": "Point",  "$geo.coordinates":[ -73.9667,40.78 ] },
+            "$geometry": { "type": "Point",  "coordinates":[ -73.9667,40.78 ] },
             "$minDistance": 1000,
             "$maxDistance": 5000
           }
