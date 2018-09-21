@@ -37,12 +37,14 @@ function addNewLocation(location){
 	});
 };
 
- var geoLocation = _buildfire :{ 
-     geo: {
-		type: "Point",
-		coordinates: [ -73.97, 40.77 ]
-	  }
-     };
+ var geoLocation = {
+    _buildfire :{ 
+      geo: {
+		    type: "Point",
+		    coordinates: [ -73.97, 40.77 ]
+	     }
+      }
+  };
   
  addNewLocation(geoLocation);
 ```
@@ -56,11 +58,13 @@ The following query uses the **$near geospatial query operator** to return docum
 ```
 var searchOptions={
   "filter":{
-    "$near":{
-            $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },
-            $minDistance: 1000,
-            $maxDistance: 5000
+    "_buildfire.geo":{
+      "$near":{
+            "$geometry": { "$geo.type": "Point",  "$geo.coordinates":[ -73.9667,40.78 ] },
+            "$minDistance": 1000,
+            "$maxDistance": 5000
           }
+      }
     }
  };
 
@@ -68,8 +72,8 @@ buildfire.publicData.search( searchOptions , 'places',function(err,records){
     if(err)
         alert('there was a problem retrieving your data');
     else {
-	    alert('found ' + records.length + ' record(s)');
-	    alert(JSON.strigify(records.length) );	
+      alert('found ' + records.length + ' record(s)');
+      alert(JSON.strigify(records.length) );  
     }
 });
 ```
