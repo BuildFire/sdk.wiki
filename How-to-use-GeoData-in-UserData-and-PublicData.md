@@ -190,7 +190,7 @@ buildfire.publicData.search( searchUsingGeoIntersects , 'places',function(err,re
 
 ```
 > Available Geospatial query operators: 
-> * **$near**: Returns geospatial objects in proximity to a point. Requires a geospatial index.
+> * **$near**: Returns geospatial objects in proximity to a point.
 > * **$geoWithin**: Selects geometries within a bounding GeoJSON geometry.
 > * **$geoIntersects**: Selects geometries that intersect with a GeoJSON geometry
 > * **$nearSphere**: Returns geospatial objects in proximity to a point on a sphere. 
