@@ -23,6 +23,8 @@ _buildfire :{
 > * **MultiPolygon**
 > * **GeometryCollection**
 
+> Please note that we will save whatever data you provide, even if it didn't follow the above structure, and this might break the GEO functionality, thus it won't work as expected.
+
 ***
 
 ## Insert Example
