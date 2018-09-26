@@ -14,7 +14,7 @@ _buildfire :{
 }
 
 ```
-> Available GeoJSON types :
+> Available **GeoJSON** types :
 > * **Point**
 > * **MultiPoint**
 > * **LineString**
@@ -23,7 +23,7 @@ _buildfire :{
 > * **MultiPolygon**
 > * **GeometryCollection**
 
-> Please note that we will save whatever data you provide, even if it didn't follow the above structure, and this might break the GEO functionality, thus it won't work as expected.
+> **IMPORTANT:** Please note that we will save whatever data you provide, even if it didn't follow the above JSON structure. This might break the GEO functionality, thus it won't work as expected.
 
 ***
 
@@ -140,6 +140,8 @@ NOTE:
 
 /* 
 The following query uses the $geoWithin operator to selects all Places data that exist entirely within a GeoJSON Polygon.
+
+IMPORTANT: Please note that Polygon has to close (the first and last point must be the same).
 */
 
 var searchUsingGeoWithin={
@@ -191,6 +193,8 @@ buildfire.publicData.search( searchUsingGeoIntersects , 'places',function(err,re
 });
 
 ```
+> **IMPORTANT:** Please note that **Polygon** has to close (the first and last point must be the same).
+
 > Available Geospatial query operators: 
 > * **$near**: Returns geospatial objects in proximity to a point.
 > * **$geoWithin**: Selects geometries within a bounding GeoJSON geometry.
