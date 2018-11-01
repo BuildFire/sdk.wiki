@@ -143,6 +143,6 @@ This function used to show the analytic reports for specific event.
 **Example (Control Side):** 
 
 ```
-//unregister plugin events for analytics
+//show reports for specific event
 buildfire.analytics.showReports({key:'contact_us'});
 ```
