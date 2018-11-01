@@ -127,3 +127,22 @@ buildfire.analytics.unregisterEvent('purchase');
 buildfire.analytics.unregisterEvent('add_to_cart');
 buildfire.analytics.unregisterEvent('help');
 ```
+
+### **`buildfire.analytics.showReports(params, callback);`**
+
+This function used to show the analytic reports for specific event.
+> You can use this in the **Control Side** only.
+
+### **arguments**
+
+* `params:` (Object)
+	* `eventKey:` The Unique key for the registered event. (String)
+
+* `callback(err,result):` (Function)
+
+**Example (Control Side):** 
+
+```
+//unregister plugin events for analytics
+buildfire.analytics.showReports({key:'contact_us'});
+```
