@@ -31,7 +31,7 @@ buildfire.services.camera.barcodeScanner.scan(
             showFlipCameraButton : true,
             formats : "QR_CODE,PDF_417", // default: all but PDF_417 and RSS_EXPANDED
         },
-        function (result, err) {
+        function (err, result) {
             buildfire.notifications.alert("We got a barcode\n" +
                 "Result: " + result.text + "\n" +
                 "Format: " + result.format + "\n" +
