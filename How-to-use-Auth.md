@@ -46,7 +46,7 @@ _arguments_
 This method allows you to pass a `callback` function that is called whenever the user is logged out. 
 
 _arguments_
-* `callback` it’s a callback function contains the current loggedin user.
+* `callback` Callback executed when logout is complete.
 * `allowMultipleHandlers`: optional `bool param` that tells the method to override all other handlers. **Default `false`**
 
 
