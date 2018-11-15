@@ -23,8 +23,7 @@ _arguments_
 This method is seen when you logout from auth.
 
 _arguments_
-* `options`: _default: `null` .. not used._
-* `callback`: is a function that is called when the data is retrieved from the datastore. The `callback` function is called after login or registration is successful.
+* This method does not accept any arguments.
 
 
 ## `buildfire.auth.getCurrentUser(callback);`
