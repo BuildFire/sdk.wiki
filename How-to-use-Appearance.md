@@ -58,3 +58,7 @@ buildfire.appearance.triggerOnUpdate = function(){
  });
 }
 ```
+
+### `buildfire.appearance.ready()`
+
+Called when plugin content is fully loaded, to hide the [buildfire spinner](https://github.com/BuildFire/sdk/wiki/Spinners) 
