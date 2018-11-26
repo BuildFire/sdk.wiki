@@ -21,6 +21,7 @@ Use this to force showing the title bar on the app emulator or the mobile app. t
 
 Use this to force hiding the title bar on the app emulator or the mobile app. this function only works inside the widget.
 
+***
 
 ### `buildfire.appearance.getAppTheme(callback)`
 
@@ -58,6 +59,8 @@ buildfire.appearance.triggerOnUpdate = function(){
  });
 }
 ```
+
+***
 
 ### `buildfire.appearance.ready()`
 
