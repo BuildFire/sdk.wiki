@@ -7,7 +7,7 @@ The Input API is a framework that allows your plugin to show a full-size view wi
 ## Usage
 
 ```
-buildfire.input.showDialog(options, callback)
+buildfire.input.showTextDialog(options, callback)
 ```
 
 **Options** _Object | [Object]_
@@ -29,14 +29,14 @@ buildfire.input.showDialog(options, callback)
 
 **Each result can contain the following properties depending on what was enabled**
 
-  * `value` - Text value the user entered
+  * `textValue` - Text value the user entered
   * `images` - Array of image urls
 
 ```
 data = {
 	cancelled: false,
 	results: [
-		{ value: "...", images: [] }
+		{ textValue: "...", images: [] }
 	]
 }
 ```
@@ -51,5 +51,5 @@ Some times you want the user to enter multiple things in order. To do this you c
 ```
 const steps = [options1, options2, options3];
 
-buildfire.input.showDialog(steps, callback);
+buildfire.input.showTextDialog(steps, callback);
 ```
