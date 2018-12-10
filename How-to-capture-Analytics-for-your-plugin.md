@@ -25,9 +25,7 @@ _arguments:_
 
      ```
      _buildfire: {
-       aggregationValue: 
-e
-10 // this needs to be inside _buildfire key
+       aggregationValue: 10 // this needs to be inside _buildfire key
      }
      ```
 	
@@ -38,7 +36,7 @@ _example:_
 `buildfire.analytics.trackView('contact-us', 
      {
       _buildfire: {
-       aggregationValue:10
+       aggregationValue: 10
       }
      });`
 
