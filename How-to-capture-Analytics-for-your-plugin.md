@@ -18,12 +18,29 @@ _arguments:_
 
 1. `[event name]`: The name of the view you wish to track
 
-2. `[meta data obj]`: Any extra information you would like to add to the user event (optional)
+2. `[meta data obj]`: Any extra information you would like to add to the user event (optional):
 
+    To have aggregation reports in **Control-Side**, you need to pass aggregation value inside metadata obj like 
+    so:
+
+     ```
+     _buildfire: {
+       aggregationValue: 
+e
+10 // this needs to be inside _buildfire key
+     }
+     ```
 	
 _example:_
 
 `buildfire.analytics.trackView('contact-us');`
+
+`buildfire.analytics.trackView('contact-us', 
+     {
+      _buildfire: {
+       aggregationValue:10
+      }
+     });`
 
 ***
 
@@ -37,12 +54,29 @@ _arguments:_
 
 1. `[event name]`: The name of the action you wish to track
 
-2. `[meta data obj]`: Any extra information you would like to add to the user event (optional)
+2. `[meta data obj]`: Any extra information you would like to add to the user event (optional):
+
+    To have aggregation reports in **Control-Side**, you need to pass aggregation value inside metadata obj like 
+    so:
+
+     ```
+     _buildfire: {
+       aggregationValue:10 // this needs to be inside _buildfire key
+     }
+     ```
 
 	
 _example:_
 
 `buildfire.analytics.trackAction('add-entry', { totalEntries : myTotalEntries } );`
+
+`buildfire.analytics.trackAction('add-entry'', 
+     {
+      _buildfire: {
+       aggregationValue: 10
+      }
+     });`
+
 
 ***
 
@@ -53,7 +87,13 @@ Plugin events are useful to give the customer detailed analytics of the user's b
 The Analytics tab in the Control side, will have three reports: 
 1. **Daily Report:** Will show the total count of the selected event.
 
-![Daily Report](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/daily-events-report.png?v=3)
+    **Daily report without Aggregation value:**
+
+    ![Daily Report](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/daily-events-report.png?v=3)
+
+    **Daily report with Aggregation value:**
+
+   ![Daily Report Aggregation](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/plugin-analytics/aggregation-event-report.png?v=1)
 
 2. **Top Users Report:** Will show the top users for the selected event.
 
