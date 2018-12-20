@@ -64,4 +64,4 @@ buildfire.appearance.triggerOnUpdate = function(){
 
 ### `buildfire.appearance.ready()`
 
-Called when plugin content is fully loaded, to hide the [buildfire spinner](https://github.com/BuildFire/sdk/wiki/Spinners) 
+Called when plugin content is fully loaded. Hides the [buildfire spinner](https://github.com/BuildFire/sdk/wiki/Spinners) and makes the plugin immediately available. 
