@@ -50,9 +50,9 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
        * **rss**
     * `feedConfig (object, required)`:
         * `url`: feed url (required)
-    * `feedItemConfig (object, required)`:
-        * `uniqueKey (string, required)`: the unique key for each item returned from rss service.
-        * `titleKey (string, required)`: the title key for each item returned from rss service.
+    * `feedItemConfig (object, optional)`:
+        * `uniqueKey (string, optional)`: the unique key for each item returned from rss service.
+        * `titleKey (string, optional)`: the title key for each item returned from rss service.
         * `description_key (string, optional)`: the description key for each item returned from rss service.
         * `urlKey (string, optional)`: the url key for each item returned from rss service.
         * `publishDateKey (string, optional)`: the publish date key for each item returned from rss service.
