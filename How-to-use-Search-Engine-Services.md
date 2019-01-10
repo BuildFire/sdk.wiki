@@ -35,7 +35,7 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
     * `searchText`: string (required), Your search text.
     * `linkedUser`: string (optional), If true this will return all public data and the data added by the current logged user.
     * `pageIndex`: string (optional, default: 0), Index of returned page.
-    * `pageSize`: string (optional, default: 10), Size of data returned per page size.
+    * `pageSize`: string (optional, default: 50), Size of data returned per page size.
     * `preHighlightTag`: string (optional), Use in conjunction with post_tags to define the HTML tags to use for the highlighted text.
     * `postHighlightTag`: string (optional), Use in conjunction with pre_tags to define the HTML tags to use for the highlighted text.
 
