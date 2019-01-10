@@ -1,4 +1,4 @@
-#`buildfire.deeplink`
+# `buildfire.deeplink`
 
 This is an object within the `buildfire` singleton that is responsible for receiving deep link data and compiling deep links for use.
 
