@@ -162,7 +162,6 @@ buildfire.services.searchEngine.feeds.get(getfeeds, function (err, response) {
 #### Delete Feed Example:
 
 ```
-
 var deleteFeed = {tag : "news", feedId :"feed_id_goes_here", removeFeedData : true};
 
 buildfire.services.searchEngine.feeds.delete(deleteFeed, function (err, response) {
