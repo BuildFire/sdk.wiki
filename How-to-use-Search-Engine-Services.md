@@ -17,6 +17,25 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
 
   * `callback(err, data)`: callback function after the data is saved. Data contains an id property, which is the id of the newly saved data.
 
+#### Example:
+
+```
+var insertData = {
+    tag: 'departments',
+    title: 'HR Department',
+    description: 'Performs human resource management',
+    keywords: 'hr, department, human resource, management'
+};
+
+buildfire.services.searchEngine.insert(insertData, function (err, response) {
+    if (err) {
+        console.error('Error in inserting data', err);
+    } else {
+        console.log('Data Inserted', 'document id: ' + response.id);
+    }
+});
+```
+
 #### `buildfire.searchEngine.update(options, callback)`
   * options: object
     * `id`: string (required), An id for your document to update it. 
@@ -29,6 +48,26 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
     * `data`: object (optional), you can add whatever you want here, this won't be searchable by our search engine.
 
   * `callback(err, data)`: callback function after the data is saved. Data contains an _id property, which is the id of the newly saved data.
+
+#### Example:
+
+```
+var updateData = {
+    id: "data_id_goes_here",
+    tag: 'departments',
+    title: 'HR Department',
+    description: 'Performs human resource management',
+    keywords: 'aywaaaaa'
+};
+
+buildfire.services.searchEngine.update(updateData, function (err, response) {
+    if (err) {
+        console.error('Error in updated data', err);
+    } else {
+        console.log('Data Updated', 'document id: ' + response.id);
+    }
+});
+```
 
 #### `buildfire.searchEngine.search(options, callback)`
   * options: object
@@ -60,13 +99,33 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
 
   * `callback(err, data)`: callback function. Data will return true if feed has been attached.
 
-#### `buildfire.searchEngine.feeds.delete(options,callback)`
-  * options: object
-    * `tag`: string (required), A unique key for your data, this is important for categorizing your data. 
-    * `feedId`: string (required), feed id that will be return from **feeds.list method**.
-    * `removeFeedData`: boolean (optional)`: if true, this will remove all feed data inside the app that's related to this feed.
+#### Example:
 
-  * `callback(err, data)`: callback function. Data will return true if the feed has been detached.
+```
+var insertfeed = {
+    tag: "news",
+    title : "CNN Latest News RSS",
+    description: "CNN Latest News",
+    feedType : "rss",
+    feedConfig: {
+      url: "http://rss.cnn.com/rss/cnn_latest.rss"
+    },
+    feedItemConfig: {
+      uniqueKey: "guid",
+      titleKey: "title",
+      urlKey: "link",
+      pubDateKey: "pubDate"
+    }
+};
+
+buildfire.services.searchEngine.feeds.insert(insertfeed, function (err, response) {
+    if (err) {
+        console.error('Error in inserting data', err);
+    } else {
+        console.log('Data Inserted', 'document id: ' + response.id);
+    }
+});
+```
 
 #### `buildfire.searchEngine.feeds.get(options,callback)`
   * options: object
@@ -75,3 +134,43 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
        * **rss**
 
   * `callback(err, data)`: callback function. Data will return all the attached feeds related to the specified **tag & type**.
+
+#### Example:
+
+```
+var getfeeds = {
+  tag: "news",
+  feedType : "rss"
+};
+
+buildfire.services.searchEngine.feeds.get(getfeeds, function (err, response) {
+    if (err) {
+        console.error('Error in getting data', err);
+    } else {
+        console.log('feeds list',response);
+    }
+});
+```
+
+#### `buildfire.searchEngine.feeds.delete(options,callback)`
+  * options: object
+    * `tag`: string (required), A unique key for your data, this is important for categorizing your data. 
+    * `feedId`: string (required), feed id that will be return from **feeds.list method**.
+    * `removeFeedData`: boolean (optional)`: if true, this will remove all feed data inside the app that's related to this feed.
+
+  * `callback(err, data)`: callback function. Data will return true if the feed has been detached.
+#### Delete Feed Example:
+
+```
+
+var deleteFeed = {tag : "news", feedId :"feed_id_goes_here", removeFeedData : true};
+
+buildfire.services.searchEngine.feeds.delete(deleteFeed, function (err, response) {
+    if (err) {
+        console.error('Error in deleting feed', err);
+        showAlert('error');
+    } else {
+        console.log(response);
+    }
+});
+```
