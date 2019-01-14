@@ -55,7 +55,7 @@ this function allows you to share a message
 - `messageObj` an object with the following properties (one or more of these properties must be filled)
        * `subject` a string representing the subject of the message
        * `text` a string representing the text of the message 
-       * `image` a string representing an image url
+       * `image` a string representing an image url (This option will cause issue with some share applications.)
        * `link` a string representing a url
 - `callback` is a function that is called on completion with two arguments 
     - `error` an object with error information, null it no error
