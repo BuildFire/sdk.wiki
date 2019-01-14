@@ -80,6 +80,27 @@ buildfire.services.searchEngine.update(updateData, function (err, response) {
 
   * `callback(err, data)`: callback function. Data contains the result for your search.
 
+#### Example:
+
+```
+var searchData = {
+    searchText: 'hr',
+    linkedUser: false, // if false, will get you only the public data. If true, it will get all the public data & the current logged user private data.
+    pageSize: 30,
+    pageIndex: 0,
+    preHighlightTag: '<b>',
+    postHighlightTag: '</b>'
+};
+
+buildfire.services.searchEngine.search(searchData, function (err, response) {
+    if (err) {
+        console.error('Error in searching data', err);
+    } else {
+        console.log(response.hits);
+    }
+});
+```
+
 #### `buildfire.searchEngine.feeds.insert(options,callback)`
   * options: object
     * `tag`: string (required), A unique key for your data, this is important for categorizing your data.
