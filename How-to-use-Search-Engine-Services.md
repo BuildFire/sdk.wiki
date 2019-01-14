@@ -80,27 +80,6 @@ buildfire.services.searchEngine.update(updateData, function (err, response) {
 
   * `callback(err, data)`: callback function. Data contains the result for your search.
 
-#### Example:
-
-```
-var searchData = {
-    searchText: 'hr',
-    linkedUser: false, // if false, will get you only the public data. If true, it will get all the public data & the current logged user private data.
-    pageSize: 30,
-    pageIndex: 0,
-    preHighlightTag: '<b>',
-    postHighlightTag: '</b>'
-};
-
-buildfire.services.searchEngine.search(searchData, function (err, response) {
-    if (err) {
-        console.error('Error in searching data', err);
-    } else {
-        console.log(response.hits);
-    }
-});
-```
-
 #### `buildfire.searchEngine.feeds.insert(options,callback)`
   * options: object
     * `tag`: string (required), A unique key for your data, this is important for categorizing your data.
@@ -177,7 +156,7 @@ buildfire.services.searchEngine.feeds.get(getfeeds, function (err, response) {
   * options: object
     * `tag`: string (required), A unique key for your data, this is important for categorizing your data. 
     * `feedId`: string (required), feed id that will be return from **feeds.list method**.
-    * `removeFeedData`: boolean (optional)`: if true, this will remove all feed data inside the app that's related to this feed.
+    * `removeFeedData`: boolean (optional): if true, this will remove all feed data inside the app that's related to this feed.
 
   * `callback(err, data)`: callback function. Data will return true if the feed has been detached.
 #### Delete Feed Example:
