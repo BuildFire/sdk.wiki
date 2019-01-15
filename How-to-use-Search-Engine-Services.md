@@ -88,7 +88,7 @@ buildfire.services.searchEngine.delete(deleteData, function (err, response) {
     if (err) {
         console.error('Error in deleting data', err);
     } else {
-        console.log('Data Deleted: 'response);
+        console.log('Data Deleted: ' + response);
     }
 });
 ```
