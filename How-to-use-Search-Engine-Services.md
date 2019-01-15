@@ -15,7 +15,7 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
     * `imageUrl`: image url (optional), this will be searchable by our search engine.
     * `data`: object (optional), you can add whatever you want here, this won't be searchable by our search engine.
 
-  * `callback(err, data)`: callback function after the data is saved. Data contains an id property, which is the id of the newly saved data.
+  * `callback(err, result)`: callback function. result contains an id property, which is the id of the newly saved data.
 
 #### Example:
 
@@ -47,7 +47,7 @@ buildfire.services.searchEngine.insert(insertData, function (err, response) {
     * `imageUrl`: image url (optional), this will be searchable by our search engine.
     * `data`: object (optional), you can add whatever you want here, this won't be searchable by our search engine.
 
-  * `callback(err, data)`: callback function after the data is saved. Data contains an _id property, which is the id of the newly saved data.
+  * `callback(err, result)`: callback function. result contains an id property, which is the id of the updated data.
 
 #### Example:
 
@@ -57,14 +57,38 @@ var updateData = {
     tag: 'departments',
     title: 'HR Department',
     description: 'Performs human resource management',
-    keywords: 'aywaaaaa'
+    keywords: 'hr'
 };
 
 buildfire.services.searchEngine.update(updateData, function (err, response) {
     if (err) {
-        console.error('Error in updated data', err);
+        console.error('Error in updating data', err);
     } else {
         console.log('Data Updated', 'document id: ' + response.id);
+    }
+});
+```
+
+#### `buildfire.searchEngine.delete(options, callback)`
+  * options: object
+    * `id`: string (required), An id for your document to delete it.
+    * `tag`: string (required), A unique key for your data, this is important for categorizing your data.
+
+  * `callback(err, result)`: callback function. result returns true if the data has been deleted.
+
+#### Example:
+
+```
+var deleteData = {
+    id: "data_id_goes_here",
+    tag: 'departments'
+};
+
+buildfire.services.searchEngine.delete(deleteData, function (err, response) {
+    if (err) {
+        console.error('Error in deleting data', err);
+    } else {
+        console.log('Data Deleted: 'response);
     }
 });
 ```
