@@ -104,6 +104,27 @@ buildfire.services.searchEngine.delete(deleteData, function (err, response) {
 
   * `callback(err, data)`: callback function. Data contains the result for your search.
 
+#### Example:
+
+```
+var searchData = {
+    tag: 'departments',
+    searchText: 'hr',
+    pageSize: 30,
+    pageIndex: 0,
+    preHighlightTag : "<b>",
+    postHighlightTag : "</b>",
+};
+
+buildfire.services.searchEngine.search(searchData, function (err, response) {
+    if (err) {
+        console.error('Error in searching data', err);
+    } else {
+        console.log(response.hits);
+    }
+});
+```
+
 #### `buildfire.searchEngine.feeds.insert(options,callback)`
   * options: object
     * `tag`: string (required), A unique key for your data, this is important for categorizing your data.
