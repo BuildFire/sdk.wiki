@@ -137,7 +137,7 @@ buildfire.services.searchEngine.search(searchData, function (err, response) {
     * `feedItemConfig (object, optional)`:
         * `uniqueKey (string, optional)`: the unique key for each item returned from rss service.
         * `titleKey (string, optional)`: the title key for each item returned from rss service.
-        * `description_key (string, optional)`: the description key for each item returned from rss service.
+        * `descriptionKey (string, optional)`: the description key for each item returned from rss service.
         * `urlKey (string, optional)`: the url key for each item returned from rss service.
         * `publishDateKey (string, optional)`: the publish date key for each item returned from rss service.
         * `imageUrlKey (string, optional)`: the image url for each item returned from rss service.
@@ -147,7 +147,7 @@ buildfire.services.searchEngine.search(searchData, function (err, response) {
 #### Example:
 
 ```
-var insertfeed = {
+var insertFeed = {
     tag: "news",
     title : "CNN Latest News RSS",
     description: "CNN Latest News",
@@ -159,13 +159,39 @@ var insertfeed = {
       uniqueKey: "guid",
       titleKey: "title",
       urlKey: "link",
-      pubDateKey: "pubDate"
+      publishDateKey: "pubDate"
     }
 };
 
-buildfire.services.searchEngine.feeds.insert(insertfeed, function (err, response) {
+buildfire.services.searchEngine.feeds.insert(insertFeed, function (err, response) {
     if (err) {
         console.error('Error in inserting data', err);
+    } else {
+        console.log('Data Inserted', 'document id: ' + response.id);
+    }
+});
+
+var insertYoutubeFeed = {
+    tag: "news",
+    title : "CNN Youtube feed",
+    description: "CNN Youtube Channel",
+    feedType : "rss",
+    feedConfig: {
+      url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCupvZG-5ko_eiXAupbDfxWw"
+    },
+    feedItemConfig: {
+      uniqueKey: "id",
+      titleKey: "title",
+      urlKey: "link",
+      descriptionKey: "media:group.media:description"
+      publishDateKey: "published",
+      imageUrlKey : "media:group.media:thumbnail.$.url"
+    }
+};
+
+buildfire.services.searchEngine.feeds.insert(insertYoutubeFeed, function (err, response) {
+    if (err) {
+        console.error('Error in inserting youtube feed data', err);
     } else {
         console.log('Data Inserted', 'document id: ' + response.id);
     }
