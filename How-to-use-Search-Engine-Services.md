@@ -165,9 +165,9 @@ var insertFeed = {
 
 buildfire.services.searchEngine.feeds.insert(insertFeed, function (err, response) {
     if (err) {
-        console.error('Error in inserting data', err);
+        console.error('Error in inserting feeds', err);
     } else {
-        console.log('Data Inserted', 'document id: ' + response.id);
+        console.log('Feed Inserted', 'Feed id: ' + response.id);
     }
 });
 
@@ -193,7 +193,7 @@ buildfire.services.searchEngine.feeds.insert(insertYoutubeFeed, function (err, r
     if (err) {
         console.error('Error in inserting youtube feed data', err);
     } else {
-        console.log('Data Inserted', 'document id: ' + response.id);
+        console.log('Feed Inserted', 'Feed id: ' + response.id);
     }
 });
 ```
