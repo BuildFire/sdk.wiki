@@ -135,12 +135,12 @@ buildfire.services.searchEngine.search(searchData, function (err, response) {
     * `feedConfig (object, required)`:
         * `url`: feed url (required)
     * `feedItemConfig (object, optional)`:
-        * `uniqueKey (string, optional)`: the unique key for each item returned from rss service.
-        * `titleKey (string, optional)`: the title key for each item returned from rss service.
-        * `descriptionKey (string, optional)`: the description key for each item returned from rss service.
-        * `urlKey (string, optional)`: the url key for each item returned from rss service.
-        * `publishDateKey (string, optional)`: the publish date key for each item returned from rss service.
-        * `imageUrlKey (string, optional)`: the image url for each item returned from rss service.
+        * `uniqueKey (string, optional, default: "guid")`: the unique key for each item returned from rss service.
+        * `titleKey (string, optional, default: "title")`: the title key for each item returned from rss service.
+        * `descriptionKey (string, optional, default: "description")`: the description key for each item returned from rss service.
+        * `urlKey (string, optional, default: "link")`: the url key for each item returned from rss service.
+        * `publishDateKey (string, optional, default: "pubDate")`: the publish date key for each item returned from rss service.
+        * `imageUrlKey (string, optional, default: "thumbnail")`: the image url for each item returned from rss service.
 
   * `callback(err, data)`: callback function. Data will return true if feed has been attached.
 
