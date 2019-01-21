@@ -183,7 +183,7 @@ var insertYoutubeFeed = {
       uniqueKey: "id",
       titleKey: "title",
       urlKey: "link",
-      descriptionKey: "media:group.media:description"
+      descriptionKey: "media:group.media:description",
       publishDateKey: "published",
       imageUrlKey : "media:group.media:thumbnail.$.url"
     }
