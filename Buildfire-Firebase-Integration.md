@@ -1,4 +1,4 @@
-# Buildfire Firebase Integration
+# BuildFire Firebase Integration
 
 **buildfire.services.firebase**
 
