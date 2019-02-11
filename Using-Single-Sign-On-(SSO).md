@@ -123,3 +123,22 @@ The plugin will then replace {{SSO}} with the token. The BP site owner should th
 SSO supports the following content types for SSO:
 1. application/x-www-form-urlencoded - For this content type, the body keys and values will be URI encoded and separated by an ampersand (&).
 2. mulipart/form-data - For this content type, the body will be separated into fields and passed to token URL.
+
+## Registration Form
+
+If the app owner has page for registration, BuildFire app will open the registration form in iframe.
+To integrate with BF platform, the registration page should run javascript after registration complete to make full integrate with BuildFire app.
+
+#### response:
+* status: has two values 'success' or 'close', if the value 'success' the BF app will close the page and take the username and access_token to login the user automatically to the app.
+* username: username created from the registration form.
+* access_token: access_token returned from the registration form.
+
+#### Example:
+```
+
+var result= {status:'success',user:{username:'user@domain.com', access_token:'access_token'}};
+window.parent.postMessage(JSON.stringify(result), '*');
+
+```
+
