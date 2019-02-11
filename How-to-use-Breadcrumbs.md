@@ -21,7 +21,7 @@ _arguments:_
 
 *  `[label]`: The label for the breadcrumb
 
-*  `[options obj]`: Options object where you can pass in data that is needed to take the user back to the view when breadcrumb is clicked (optional)
+*  `[options obj]`: Options object where you can pass in data that is needed to take the user back to the view when breadcrumb is clicked (optional). When the property `showLabelInTitlebar` is set `true` in the options object it will cause the label to displayed in the app title bar instead of the plugin title.
 
 _example:_
 
