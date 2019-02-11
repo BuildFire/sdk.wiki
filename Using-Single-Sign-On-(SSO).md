@@ -127,7 +127,7 @@ SSO supports the following content types for SSO:
 ## Registration Form
 
 If the app owner has page for registration, BuildFire app will open the registration form in iframe.
-To integrate with BF platform, the registration page should run javascript after registration complete to make full integrate with BuildFire app.
+To integrate with BF platform, the registration page should execute javascript code after registration complete to make full integrate with BuildFire app by send a post message to BuildFire app.
 
 #### response object:
 * status: has two values 'success' or 'close', if the value 'success' the BF app will close the page and take the username and access_token to login the user automatically to the app.
