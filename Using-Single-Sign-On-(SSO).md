@@ -137,36 +137,40 @@ To integrate with BF platform, the registration page should execute javascript c
 #### Example:
 
 ```
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<script>
-	function afterRegister(username, access_token){
-	   var result= {status: 'success', user: {username: username, access_token: access_token}};
-	   window.parent.postMessage(JSON.stringify(result), '*');
-	}
+    <script>
+        function afterRegister(username, access_token) {
+            var result = {
+                status: 'success',
+                user: {username: username, access_token: access_token}
+            };
+            window.parent.postMessage(JSON.stringify(result), '*');
+        }
 
-	function createUser(){
-	   //call your register api to create user
-	   //on callback call afterRegister with passing the username and access_token 
-	   afterRegister(username, access_token);
-	}
-</script>
+        function createUser() {
+            //call your register api to create user
+            //on callback call afterRegister with passing the username and access_token 
+            afterRegister(username, access_token);
+        }
+    </script>
 </head>
 <body>
 <div>
-<label>First Name</label>
-<input type="text" name="firstName"/>
+    <label>First Name</label>
+    <input type="text" name="firstName"/>
 </div>
 <div>
-<label>Last Name</label>
-<input type="text" name="lastName"/>
+    <label>Last Name</label>
+    <input type="text" name="lastName"/>
 </div>
 <div>
-<label>Email</label>
-<input type="text" name="username"/>
+    <label>Email</label>
+    <input type="text" name="username"/>
 </div>
 <div>
-<button onclick="createUser();">click to exit</button>
+    <button onclick="createUser();">Register</button>
 </div>
 </body>
 </html>
