@@ -170,6 +170,10 @@ To integrate with BF platform, the registration page should execute javascript c
     <input type="text" name="username"/>
 </div>
 <div>
+    <label>Password</label>
+    <input type="password" name="password"/>
+</div>
+<div>
     <button onclick="createUser();">Register</button>
 </div>
 </body>
