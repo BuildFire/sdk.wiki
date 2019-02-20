@@ -75,7 +75,9 @@ If the username/password is unsuccessful, the BP's authentication server will se
          URI-reference syntax and thus MUST NOT include characters
          outside the set %x21 / %x23-5B / %x5D-7E.
 
-                    
+
+## After authorization
+                  
 When the BuildFire app receives the authorization token. We will then HTTP GET with access token in header (authorization field) to the protected user profile resource and our BP will return the following user fields:
 
     {
