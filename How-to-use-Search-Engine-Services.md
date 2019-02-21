@@ -36,6 +36,39 @@ buildfire.services.searchEngine.insert(insertData, function (err, response) {
 });
 ```
 
+#### `buildfire.searchEngine.save(options,callback)`
+  * options: object
+    * `linkedUser`: boolean (optional), This will make the data linked to the current logged user, which means it will be private.
+    * `key`: string (required), A unique key for your document, this is the id for your document.
+    * `tag`: string (required), A unique key for your data, this is important for categorizing your data.
+    * `title`: string (required), title for your data, this will be searchable by our search engine.
+    * `description`: string (optional), description for your data, this will be searchable by our search engine.
+    * `keywords`: string (optional), any keywords related to your data, this will be searchable by our search engine.
+    * `imageUrl`: image url (optional), this will be searchable by our search engine.
+    * `data`: object (optional), you can add whatever you want here, this won't be searchable by our search engine.
+
+  * `callback(err, result)`: callback function. result contains an id property, which is the id of the saved data.
+
+#### Example:
+
+```
+var saveData = {
+    key: 'your_unique_key',
+    tag: 'departments',
+    title: 'HR Department',
+    description: 'Performs human resource management',
+    keywords: 'hr, department, human resource, management'
+};
+
+buildfire.services.searchEngine.save(saveData, function (err, response) {
+    if (err) {
+        console.error('Error in saving data', err);
+    } else {
+        console.log('Data Saved', 'document id: ' + response.id);
+    }
+});
+```
+
 #### `buildfire.searchEngine.update(options, callback)`
   * options: object
     * `id`: string (required), An id for your document to update it. 
