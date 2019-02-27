@@ -31,7 +31,8 @@ Reminder you still need to include your own firebase sdk
 
 ### Methods
 
-#### `createCustomToken(options, callback)` : used for FireBase custom login. This will integrate on the server-side to create an authenticated custom token on firebase. It will also port over a buildfire user record to your database.
+#### `createCustomToken(options, callback)` : 
+Used for FireBase custom login. This will integrate on the server-side to create an authenticated custom token on firebase. It will also port over a buildfire user record to your database.
 
 * `options`: object
 	* `integrationToken`: string
@@ -51,7 +52,8 @@ buildfire.services.firebase.createCustomToken(
 
 > After calling the custom token you will have the buildfire user added to your firebase under buildfire database that you provided in the integration page.
 
-#### `getRootPath(options, callback)` : used to return the root path for collections to use this path where you can build your collections for the current appId.
+#### `getRootPath(options, callback)` : 
+Used to return the root path for collections to use this path where you can build your collections for the current appId.
 
 * `options`: object
 	* `scope`: string, to get the collection that where you want to save and access data, default value is `instance`
@@ -72,7 +74,8 @@ buildfire.services.firebase.getRootPath(
 );
 ```
 
-#### `getCollectionPath(options, callback)` : used to return the collection path for collection name to use this path where you can save data in the specified scope.
+#### `getCollectionPath(options, callback)` : 
+Used to return the collection path for collection name to use this path where you can save data in the specified scope.
 
 * `options`: object
 	* `scope`: string, to get the collection that where you want to save and access data, default value is `instance`
