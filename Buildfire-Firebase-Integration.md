@@ -31,7 +31,7 @@ Reminder you still need to include your own firebase sdk
 
 ### Methods
 
-**`createCustomToken(options, callback)`** : used for FireBase custom login. This will integrate on the server-side to create an authenticated custom token on firebase. It will also port over a buildfire user record to your database.
+####`createCustomToken(options, callback)`** : used for FireBase custom login. This will integrate on the server-side to create an authenticated custom token on firebase. It will also port over a buildfire user record to your database.
 
 * `options`: object
 	* `integrationToken`: string
@@ -39,7 +39,7 @@ Reminder you still need to include your own firebase sdk
 
 * `callback(err, data)`: callback function after create custom token is completed. Data contains a token property, which is the custom token gererated by firebase.
 
-### Example
+* Example
 ```
 buildfire.services.firebase.createCustomToken(
    {integrationToken: "Your Integration token"},
@@ -50,3 +50,47 @@ buildfire.services.firebase.createCustomToken(
 ```
 
 > After calling the custom token you will have the buildfire user added to your firebase under buildfire database that you provided in the integration page.
+
+####`getRootPath(options, callback)`** : used to return the root path for collections to use this path where you can build your collections for the current appId.
+
+* `options`: object
+	* `scope`: string, to get the collection that where you want to save and access data, default value is `instance`
+		scope values:
+		* `app`: To share data and collections between all plugins and instances.
+		* `plugin`: To share data and collections between all instances for the same plugin.
+		* `instance`: Every instance has its own data and collections.
+
+* `callback(err, rootPath)`: callback function contains the root path for the collections
+
+* Example
+```
+buildfire.services.firebase.getRootPath(
+   {scope: "instance"},
+   function (e, rootPath) { 
+    //access your data from the root path
+   }
+);
+```
+
+####`getCollectionPath(options, callback)`** : used to return the collection path for collection name to use this path where you can save data in the specified scope.
+
+* `options`: object
+	* `scope`: string, to get the collection that where you want to save and access data, default value is `instance`
+		scope values:
+		* `app`: To share data and collections between all plugins and instances.
+		* `plugin`: To share data and collections between all instances for the same plugin.
+		* `instance`: Every instance has its own data and collections.
+
+	* `collectionName`: string
+
+* `callback(err, collectionPath)`: callback function contains the collection path for the collection name
+
+* Example
+```
+buildfire.services.firebase.getCollectionPath(
+   {scope: "instance", collectionName: "cities"},
+   function (e, collectionPath) { 
+    //access your data from the collection path
+   }
+);
+```
