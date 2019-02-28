@@ -4,7 +4,7 @@ API accessible via the plugin SDK that allows plugin developers to upload file o
 
 # Prerequisites
 
-This only works on the widget side of a plugin. On the widget page you need to include scripts/buildfire/services/publicFiles/publicFiles.js:
+On the widget page or control page you need to include scripts/buildfire/services/publicFiles/publicFiles.js:
 
 ``` <script src="../../../scripts/buildfire/services/publicFiles/publicFiles.js"></script> ```
 
