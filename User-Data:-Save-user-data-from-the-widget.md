@@ -277,6 +277,9 @@ this method calls the userData to **search** through objects that matches that *
 * `skip` : is number of record that you need to skip, should be set as integer in JSON.
 * `limit`: is a number of record for this call, the max value is ***20***, should be set as integer in JSON.
 
+> **Important**:
+>  _**You can use [User data indexed fields](https://github.com/BuildFire/sdk/wiki/UserData-and-PublicData-Indexed-Fields) to enhance search query performance.**_
+
 ***
 
 
