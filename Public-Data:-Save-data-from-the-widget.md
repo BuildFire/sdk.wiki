@@ -271,6 +271,9 @@ this method calls the publicData to **search** through objects that matches that
 * `skip` : is number of record that you need to skip, should be set as integer in JSON.
 * `limit`: is a number of record for this call, the max value is ***50*** , should be set as integer in JSON.
 
+> **Important**:
+>  _**You can use [Public data indexed fields](https://github.com/BuildFire/sdk/wiki/UserData-and-PublicData-Indexed-Fields) to enhance search query performance.**_
+
 ***
 
 
@@ -336,6 +339,8 @@ buildfire.publicData.search( searchOptions , 'contactInfo',function(err,data){
     }
 });
 ```
+
+
 
 ### `buildfire.publicData.onUpdate(callback,[allowMultipleHandlers])`
 this method allows you to pass a callback function that is called whenever the control updates data in the publicData. Use this method in the *widget* to be notified that the *control* made a change so you can reflect that change directly in the *widget*
