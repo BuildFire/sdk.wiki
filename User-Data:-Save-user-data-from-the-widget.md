@@ -9,6 +9,8 @@ The use of the **userData is completely optional**. The developer may choose to 
 
 > If you want to work with **Geospatial** data check [GeoData Wiki](https://github.com/BuildFire/sdk/wiki/How-to-use-GeoData-in-UserData-and-PublicData)
 
+> To support high performance search and sort query check [Data Indexed Fields Wiki](https://github.com/BuildFire/sdk/wiki/User-Data-and-Public-Data-Indexed-Fields)
+
 ## How to use userData
 Every plugin page must import the `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `userData` accesses via **`buildfire.userData`**
 
