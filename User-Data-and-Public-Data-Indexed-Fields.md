@@ -33,90 +33,6 @@ _buildfire :{
 
 ## Example
 
-Let's say that I have a use case to filter the data depends on user badges (array of objects), First you need to store a data in a way which you have to make sure that the desired fields for the filters are provided in the indexed fields like the following:
-
-```
-function addNewData(data){
-  buildfire.publicData.insert(data, 'primary', false, function(err,data){
-    if(err)
-      console.log('there was a problem saving your data');
-    else
-      console.log('saved successfully');
-  });
-};
-
- var data= {
-     "username" : "userId" , 
-     "createdOn" : new Date(),
-     "data" : "Some data",
-    _buildfire :{ 
-      index : {
-        date1: new Date(),
-        string1 : "userId" , 
-        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
-       }
-      }
-  };
-  
- addNewData(data);
-
-
-var data= {
-     "username" : "userId2" , 
-     "createdOn" : new Date(),
-     "data" : "Some data",
-    _buildfire :{ 
-      index : {
-        date1: new Date(),
-        string1 : "userId2" , 
-        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
-       }
-      }
-  };
-  
- addNewData(data);
-
-
-var searchThroughArrayOfObjects= {
-  "filter":{
-    "_buildfire":{
-      index : {
-        'array1.badge' : "VIP"
-       }
-    }
-};
-
-
-
-buildfire.publicData.search( searchUsingArrayOfObjects  , 'primary',function(err,records){
-    if(err)
-        alert('there was a problem retrieving your data');
-    else {
-      alert('found ' + records.length + ' record(s)');
-      alert(JSON.stringify(records.length) );  
-    }
-});
-
-
-/*
-This will return
-*/
-
-{
-     "username" : "userId" , 
-     "createdOn" : //dateObject,
-     "data" : "Some data",
-    _buildfire :{ 
-      index : {
-        date1: "2019-03-25T00:00:00.000",
-        string1 : "userId"
-       }
-      }
-  }
-
-```
-
-
 
 Let's say that I have a use case to filter the data depends on username (string value) and createdOn (date value), First you need to store a data in a way which you have to make sure that the desired fields for the filters are provided in the indexed fields like the following:
 
@@ -185,6 +101,90 @@ This will return
 
 ```
 
+
+Let's say that I have a use case to filter the data depends on user badges (array of objects), First you need to store a data in a way which you have to make sure that the desired fields for the filters are provided in the indexed fields like the following:
+
+```
+function addNewData(data){
+  buildfire.publicData.insert(data, 'primary', false, function(err,data){
+    if(err)
+      console.log('there was a problem saving your data');
+    else
+      console.log('saved successfully');
+  });
+};
+
+ var data= {
+     "username" : "userId" , 
+     "createdOn" : new Date(),
+     "data" : "Some data",
+    _buildfire :{ 
+      index : {
+        date1: new Date(),
+        string1 : "userId" , 
+        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
+       }
+      }
+  };
+  
+ addNewData(data);
+
+
+var data= {
+     "username" : "userId2" , 
+     "createdOn" : new Date(),
+     "data" : "Some data",
+    _buildfire :{ 
+      index : {
+        date1: new Date(),
+        string1 : "userId2" , 
+        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
+       }
+      }
+  };
+  
+ addNewData(data);
+
+
+var searchThroughArrayOfObjects= {
+  "filter":{
+    "_buildfire":{
+      index : {
+        'array1.badge' : "Important"
+       }
+    }
+};
+
+
+
+buildfire.publicData.search( searchThroughArrayOfObjects  , 'primary',function(err,records){
+    if(err)
+        alert('there was a problem retrieving your data');
+    else {
+      alert('found ' + records.length + ' record(s)');
+      alert(JSON.stringify(records.length) );  
+    }
+});
+
+
+/*
+This will return
+*/
+
+{
+     "username" : "userId2" , 
+     "createdOn" : new Date(),
+     "data" : "Some data",
+    _buildfire :{ 
+      index : {
+        date1: new Date(),
+        string1 : "userId2" , 
+        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
+       }
+      }
+  }
+
+```
 
 
 
