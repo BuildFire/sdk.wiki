@@ -5,7 +5,7 @@ Both the **control and widget** sections of a plugin **need to import `buildfire
 
 `buildfire.js` can be found in the root folder of your **sdk** in the scripts folder: 
 
-### `[root]/scripts/buildfire.js`
+`[root]/scripts/buildfire.js`
 
 ***
 
@@ -15,11 +15,11 @@ When referencing `buildfire.js`, make sure you do so with a **relative path** be
 
 * from your widget 
 
-###`<script type="text/javascript" src="../../../scripts/buildfire.js"></script>`
+`<script type="text/javascript" src="../../../scripts/buildfire.js"></script>`
 
 * from your control
 
-###`<script type="text/javascript" src="../../../scripts/buildfire.js"></script>`
+`<script type="text/javascript" src="../../../scripts/buildfire.js"></script>`
 
 ***
 
