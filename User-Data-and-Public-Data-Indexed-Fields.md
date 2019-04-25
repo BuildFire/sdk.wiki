@@ -367,6 +367,8 @@ The $text operator adds all negations to the query with the logical AND operator
 The language that determines the list of stop words for the search and the rules for the stemmer and tokenizer. If not specified, the search uses the default language of the index. If you specify a language value of "none", then the text search uses simple tokenization with no list of stop words and 
 no stemming.
 
+Stop word example : ( to , is , are )
+
 | Language Name | ISO 639-1 (Two letter codes) |
 | --- | --- |
 |dutch     |nl |
@@ -385,20 +387,12 @@ no stemming.
 |turkish   |tr |
 
 
-* Stemmed Words
-
-  For case insensitive and diacritic insensitive text searches, the $text operator matches on the complete stemmed word. 
-  So if a document field contains the word blueberry, a search on the term blue will not match. However, blueberry or 
-  blueberries will match.
-
 ### $caseSensitive (boolean) Optional. 
 
 A boolean flag to enable or disable case sensitive search. Defaults to false; i.e. the search defers to the case insensitivity of the text index.
 
 
-### $diacriticSensitive (boolean) Optional. 
 
-A boolean flag to enable or disable diacritic sensitive search. Defaults to false; i.e. the search defers to the diacritic insensitivity of the text index.
 
 ### Examples
 ```
