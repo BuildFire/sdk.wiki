@@ -63,14 +63,11 @@ function addNewData(data){
 
 var searchUsingIndexedFields= {
   "filter":{
-    "_buildfire":{
-      index : {
-        date1: {$gt : new Date("2019-03-25T00:00:00.000") } ,
-        string1 : "userId"
-       }
-    }
-  }
+    "_buildfire.index.date1": {$gt : new Date("2019-03-25T00:00:00.000")} ,
+    "_buildfire.index.string1" : "userId"
+   }
 };
+
 
 
 
@@ -123,7 +120,7 @@ function addNewData(data){
       index : {
         date1: new Date(),
         string1 : "userId" , 
-        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
+        array1 : [ {'string1' : 'VIP' , 'badge' : 'VIP' } , {'string1' : 'Elite' ,'badge' :'Elite'}]
        }
       }
   };
@@ -139,7 +136,7 @@ var data= {
       index : {
         date1: new Date(),
         string1 : "userId2" , 
-        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
+        array1 : [ {'string1' : 'VIP' , 'badge' : 'VIP' } , {'string1' : 'Important' ,'badge' : 'Important' } , {'string1' : 'Elite' ,'badge' :'Elite'}]
        }
       }
   };
@@ -149,11 +146,8 @@ var data= {
 
 var searchThroughArrayOfObjects= {
   "filter":{
-    "_buildfire":{
-      index : {
-        'array1.badge' : "Important"
-       }
-    }
+    "_buildfire.index.array1.string1": "Important"
+  }
 };
 
 
