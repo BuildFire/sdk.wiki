@@ -4,7 +4,7 @@ Basically you will use all methods in [Public Data](https://github.com/BuildFire
 
 
 
-## Primitive Data Index
+## Primitive & Array Data Index
 
 Developers can store the needed values in the following fields inside of _buildfire.index object : 
 
@@ -248,9 +248,7 @@ function addNewData(data){
      "data" : "Some data",
     _buildfire :{ 
       index : {
-        text: "The BuildFire platform is designed to be dynamic and open source, which means any existing features can be 
-               customized to the exact way you need them to be. Our in-house custom app development team can build any 
-               features specifically for your app from scratch."
+        text: "The BuildFire platform is designed to be dynamic and open source, which means any existing features can be customized to the exact way you need them to be. Our in-house custom app development team can build any features specifically for your app from scratch."
        }
       }
   };
