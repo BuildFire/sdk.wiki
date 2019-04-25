@@ -69,6 +69,7 @@ var searchUsingIndexedFields= {
         string1 : "userId"
        }
     }
+  }
 };
 
 
