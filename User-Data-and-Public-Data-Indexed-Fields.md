@@ -364,8 +364,7 @@ The $text operator adds all negations to the query with the logical AND operator
 
 ### $language (string) Optional. 
 
-The language that determines the list of stop words for the search and the rules for the stemmer and tokenizer. If not specified, the search uses the default language of the index. If you specify a language value of "none", then the text search uses simple tokenization with no list of stop words and 
-no stemming.
+The language that determines the list of stop words for the search and the rules for the tokenizer. If not specified, the search uses the default language of the index. If you specify a language value of "none", then the text search uses simple tokenization with no list of stop words.
 
 Stop word example : ( to , is , are )
 
