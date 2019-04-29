@@ -310,8 +310,7 @@ The $text operator accepts a text query document with the following fields:
     {
       $search: <string>,
       $language: <string>,
-      $caseSensitive: <boolean>,
-      $diacriticSensitive: <boolean>
+      $caseSensitive: <boolean>
     }
 }
 ```
