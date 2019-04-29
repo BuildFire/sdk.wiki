@@ -1,6 +1,6 @@
 We provide customized fields inside of _buildfire object to be used as indexed fields and to support high performance search and sort query for plugin developers.
 
-Basically you will use all methods in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass  the values in a specific way so we can make sure that these values will be indexed to provide high performance search query.
+Basically you will use all methods in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass  the values in a specific structure so we can make sure that these values will be indexed and to provide high performance search query.
 
 
 
@@ -185,7 +185,7 @@ This will return
 
 ## Text Data Index (Text Search)
 
-Developers can store the string content in the text field inside of _buildfire.index object to support text search queries on string content.
+Developers can store the string content in the text field inside of _buildfire.index object to support text search queries on text content.
 
 *  text
 
