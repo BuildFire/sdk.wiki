@@ -45,7 +45,7 @@ this function allows you get the devices current location
                     if (err)
                         console.error(err);
                     else
-                        buildfire.notifications('Latitude: '          + position.coords.latitude          + '\n' +
+                        buildfire.notifications.alert('Latitude: '          + position.coords.latitude          + '\n' +
                                   'Longitude: '         + position.coords.longitude         + '\n' +
                                   'Altitude: '          + position.coords.altitude          + '\n' +
                                   'Accuracy: '          + position.coords.accuracy          + '\n' +
