@@ -1,43 +1,50 @@
 # Features
  
-There are some features should be added to your plugin.json features list to allow your plugin to do certain things and communicate with the device .
+There are some features should be added to your plugin.json features list to allow your plugin to do certain things and communicate with the device.
 
 ***
 
 
-* `Bluetooth` : this feature will allow your plugin to communicate with the device Bluetooth functionality 
+* `Bluetooth`: this feature will allow your plugin to communicate with the device Bluetooth functionality 
 
     _example_ : 
 
    ` "features" : [{"name" : "Bluetooth"}] ` 
 
-* `BackgroundAudio` : this feature will allow the Background Audio to be working .
+* `BackgroundAudio`: this feature will allow the Background Audio to be working.
 
     _example_ : 
 
    ` "features" : [{"name" : "BackgroundAudio"}] `
 
 
-* `Geo` : this feature will allow the Geo functionality to be working .
+* `Geo`: this feature will allow the Geo functionality to be working.
+
+    _example_ : 
+
+   ` "features" : [{"name" : "Geo"}]  `
+
+* `BackgroundMode`: this feature will allow the app to function while the background or if the phone is locked.
 
     _example_ : 
 
    ` "features" : [{"name" : "Geo"}]  `
 
 
-* `Calendar` : this feature will allow the Calendar functionality to be working .
+
+* `Calendar` : this feature will allow the Calendar functionality to be working.
 
     _example_ : 
 
    ` "features" : [{"name" : "Calendar"}] `
 
-* `Local Notification` : this feature will allow the app to send local notifications.
+* `Local Notification`: this feature will allow the app to send local notifications.
 
     _example_ : 
 
    ` "features" : [{"name": "localNotification"}] `
 
-* `Sharing` : this feature will allow your plugin to use sharing functionality .
+* `Sharing`: this feature will allow your plugin to use sharing functionality.
 
     _example_ : 
 
