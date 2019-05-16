@@ -12,8 +12,12 @@ buildfire.input.showTextDialog(options, callback)
 
 **Options** _Object | [Object]_
 
-* `placeholder` -  Will be used as the input's placeholder
-* `saveText` - Will be used to complete the input and go to next step
+* `placeholder` -  Will be used as the input's placeholder.
+* `saveText` - Will be used to complete the input and go to next step.
+* `cancelText` - Will be used to cancel the input and return.
+* `doneText` - Will be used when there are multiple steps and you have reached the end. Defaults to `saveText`.
+* `maxLength` - set max length of input allowed.
+* `defaultValue` - set pre-existing value of the input. Usually used during edits.
 * `attachments` - Object specifying which attachments to enable
 	* `images` _Object_
 		* `{ enable: Boolean, multiple: Boolean }`
