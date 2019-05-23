@@ -7,7 +7,7 @@ The datastore service also handles complex synchronizations between the control 
 
 The use of the **datastore is completely optional**. The developer may choose to communicate with his own custom api. The only **caveat** to keep in mind is when a plugin is in draft mode of live mode (see publish). You can work around this with publish web hooks (see publish web hooks)
 
-##How to use Datastore
+## How to use Datastore
 Every plugin page must import the `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `datastore` accesses via **`buildfire.datastore`**
 
 ***
