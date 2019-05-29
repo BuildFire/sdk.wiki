@@ -9,7 +9,7 @@ In these examples you can use the BuildFire datastore to persist the content and
 
 ## Using Angular: 
 
-###`content\index.html`
+### `content\index.html`
 
 1- Add the following script tags to the head tag assuming the path for your control is `plugins\[your plugin]\control\content\index.html`.
 
@@ -28,7 +28,7 @@ In these examples you can use the BuildFire datastore to persist the content and
 4- Save your model to the BuildFire datastore or your own remote location when editing is complete.
 
 
-###`widget\index.html`
+### `widget\index.html`
 
 1- Add the angular strict contextual escaping service (`$sce`) in your controller
 
@@ -48,9 +48,9 @@ For more advanced usage please refer to the angular directive [ui-tinymce](https
 
 ***
 
-##Using Javascript: 
+## Using Javascript: 
 
-###`content\index.html`
+### `content\index.html`
 
 1- Add the following script tags to the head assuming the path for your control is `plugins\[your plugin]\control\content\index.html`.
 
@@ -66,7 +66,7 @@ For more advanced usage please refer to the angular directive [ui-tinymce](https
 	
 4- Use `tinymce.activeEditor.getContent()` to get the content to save at the BuildFire datastore or your own remote location when editing is complete.
 	
-###`widget\index.html`
+### `widget\index.html`
 
 1- Add a container div.
 
