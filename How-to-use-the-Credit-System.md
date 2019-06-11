@@ -24,8 +24,8 @@ This method will show up the browse dialog in order to be used by the app user t
       * This string indicates the provider that was used to process the transaction.
    * `stripe`: object, required
       * This property is the amount of credit you would like to add to a users account.
-	   * `source_token`: string, required
-      	     * This property is the token that the user authenticated to stripe with.
+	     * `source_token`: string, required
+      	       * This property is the token that the user authenticated to stripe with.
 
 * `filter`: array of string
       * This property will give the plugin developers the functionality to filter the file types which allowed to be uploaded.
