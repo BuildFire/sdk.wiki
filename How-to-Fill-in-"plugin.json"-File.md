@@ -32,6 +32,12 @@ This file is meant to configure the related preferences for your plugin.
 
    ` "supportEmail":"support@buildfire.com" `
 
+* `supportSite` : a url that will be used in the Control Panels > Plugin Help button. This will open up a new browser window with the url given.
+
+   _example_ : 
+
+   ` "supportEmail":"support@buildfire.com" `
+
 * `disableDelete ` : if set to true, once the plugin has been added to an app, it can't be deleted.
 
    _example_ : 
