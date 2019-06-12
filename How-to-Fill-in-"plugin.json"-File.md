@@ -36,7 +36,7 @@ This file is meant to configure the related preferences for your plugin.
 
    _example_ : 
 
-   ` "supportEmail":"support@buildfire.com" `
+   ` "supportSite":"http://learn.appdocumentation.com/plugin-tutorials/using-the-text-wysiwyg-feature" `
 
 * `disableDelete ` : if set to true, once the plugin has been added to an app, it can't be deleted.
 
