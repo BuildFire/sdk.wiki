@@ -140,6 +140,7 @@ _example_ 2:
 	  ,"pluginName":"Event Calendar "
 	  ,"pluginDescription":"This is a simple Event Calendar"
 	  ,"supportEmail":"support@buildfire.com"
+          ,"supportSite":"http://learn.appdocumentation.com/plugin-tutorials/using-the-text-wysiwyg-feature"
 	  ,"control":{
 		"content":{
 		  "enabled":true
