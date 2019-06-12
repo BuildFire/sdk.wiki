@@ -7,7 +7,6 @@ The credit-system is scoped to each individual instance of a Buildfire app in wh
 
 ### Important Notes:
 * The **user must be logged in** and authenticated for credit-system API calls to succeed.
-* **One merchant is permitted** per each application.
 * Bundles are configured through the Control Panel side of a Buildfire app and are not accessible through the SDK API.
 * The following link is an example of how to create a plugin with the Buildfire credit-system API.
   
