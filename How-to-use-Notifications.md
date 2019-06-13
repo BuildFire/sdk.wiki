@@ -104,3 +104,6 @@ buildfire.notifications.showDialog({
   * `milliseconds`: Milliseconds to vibrate the device. (Number).
   * `callback(err, data)`
 
+## Advanced
+* [Push Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Push-Notifications-API)
+* [Local Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Local-Notifications-API)
