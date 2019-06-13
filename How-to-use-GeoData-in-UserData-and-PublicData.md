@@ -1,6 +1,6 @@
 # GeoData
 
-GeoData is a service to help developers to manipulate and handle geospatial data properly. Whenever you want to save geospatial data and do query operations (nearest location) on it, GeoData is the right way to do it.  Basically you will use all methods in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass the **Geospatial Data** in the right structure.
+GeoData is a service to help developers to manipulate and handle geospatial data properly. Whenever you want to save geospatial data and query operations (nearest location) on it, GeoData is the right way to do it.  All methods are accessible in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass the **Geospatial Data** in the right structure.
 
 ## Inserting Geolocation Data
 This is the most important part, because the rest will follow like any other type of data. So when you insert the geospatial data you need to put it like the below JSON structure:
