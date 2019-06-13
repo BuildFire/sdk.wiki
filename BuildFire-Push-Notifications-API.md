@@ -1,6 +1,6 @@
 ### `buildfire.notifications.pushNotification`
 
-This is a built in API that allows your control or widget to schedule push notifications.
+This is a built-in API that allows your control or widget to schedule push notifications to be sent out to devices. If you wish to schedule a Notification to be sent to the device you are currently on use [Local Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Local-Notifications-API). 
 
 This service requires you to include
 `buildfire/services/notifications/pushNotifications.js`
