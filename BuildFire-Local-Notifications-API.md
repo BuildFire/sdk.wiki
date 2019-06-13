@@ -1,6 +1,6 @@
 ### `buildfire.notifications.localNotification`
 
-This is a built in API that allows your widget to schedule local notifications. 
+This is a built-in API that allows your widget to schedule local notifications. Local Notifications differ from [Push Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Push-Notifications-API) in that they are scheduled to be viewed on the current device. While Push Notifications are also capable of achieving this, it requires an internet connection unlike Local Notifications and are generally used to send notifications to other devices.
 Note: For existing apps, a hard build is required to add this functionality.
 
 This service requires you to include
