@@ -24,7 +24,7 @@ On the widget page or control page you need to include scripts/buildfire/service
 
 ### **`buildfire.services.credits.purchase({},function (err, data) { });`**
 
-This method will facilitate the purchasing of a bundle. When you call it your chosen payment provider will be called and credits will be deducted from the users balance within the credit system.
+This method will facilitate the purchase of a bundle. When you call it your chosen payment provider will be called and credits will be deducted from the users balance within the credit system.
 
 ### arguments
 * `options` : object
