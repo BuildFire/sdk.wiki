@@ -1,8 +1,8 @@
 ### `buildfire.notifications`
 
-**Notifications** is used to serve the notifications in the app and Control Panel. Notifications are short form of messages you can send to people using your app or your content section in control panel to reengage them. They are one of the most effective ways to communicate important events, invites or also actions people need to take. This article goes through the steps for using notifications in your plugin.
+**Notifications** is used to serve the notifications in the app and Control Panel. Notifications are short form of messages you can send to people using your app or your control section of your plugin in the control panel to reengage them. They are one of the most effective ways to communicate important events, invites or also actions people need to take. This article goes through the steps for using notifications in your plugin.
 
-This is a built in API that allows your control or widget to use built in notifications
+This is a built-in API that allows your control or widget to use built-in notifications
 
 
 ### Methods
@@ -60,7 +60,7 @@ buildfire.notifications.confirm({
 ````
 
 #### `showDialog(options, callback)`
-*This function only available on Content section*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
+*This function only available on Control section of your plugin*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
   * `options`: object
     * `title`: string
     * `message`: string (optional)
