@@ -89,7 +89,7 @@ buildfire.notifications.showDialog({
     * `title`: string
     * `message`: string (optional)
     * `buttonLabels`: Array of strings specifying button labels (Array) (Optional, defaults to ["OK","Cancel"])
-    * `defaultTex`t: Default textbox input value (String) (Optional, Default: empty string)
+    * `defaultText`: Default textbox input value (String) (Optional, Default: empty string)
   * `callback(err, data)`
 
 
