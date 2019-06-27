@@ -3,14 +3,14 @@
 This is a built-in API that allows your control or widget to schedule push notifications to be sent out to devices. If you wish to schedule a Notification to be sent to the device you are currently on use [Local Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Local-Notifications-API). 
 
 This service requires you to include
-`buildfire/services/notifications/pushNotifications.js`
+`services/notifications/pushNotifications.js` with your plugin
 
 Control:
 `<script src="../../../../services/notifications/pushNotifications.js"></script>`
 
 Widget:
 `<script src="../../../services/notifications/pushNotifications.js"></script>`
-with your plugin
+
 
 Running Example:
 https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNotifications/widget/index.html
