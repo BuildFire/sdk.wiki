@@ -4,6 +4,11 @@ This is a built-in API that allows your control or widget to schedule push notif
 
 This service requires you to include
 `buildfire/services/notifications/pushNotifications.js`
+
+Control:
+`<script src="../../../../services/notifications/pushNotifications.js"></script>`
+Widget:
+`<script src="../../../services/notifications/pushNotifications.js"></script>`
 with your plugin
 
 Running Example:
