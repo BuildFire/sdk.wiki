@@ -7,6 +7,7 @@ This service requires you to include
 
 Control:
 `<script src="../../../../services/notifications/pushNotifications.js"></script>`
+
 Widget:
 `<script src="../../../services/notifications/pushNotifications.js"></script>`
 with your plugin
