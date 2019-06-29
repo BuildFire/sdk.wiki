@@ -11,7 +11,7 @@ On the widget page or control page you need to include scripts/buildfire/service
 
 # Methods 
 
-### **`buildfire.services.publicFiles.showDialog({allowMultipleFileUpload:true},(percentage =>{ },(error, files)=>{ });`**
+### **`buildfire.services.publicFiles.showDialog(options,onProgress ,onComplete, callback);`**
 
 This method will show up the browse dialog in order to be used by the app user to select the needed files.
 
