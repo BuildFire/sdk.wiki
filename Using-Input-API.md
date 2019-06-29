@@ -45,6 +45,19 @@ data = {
 }
 ```
 
+#### Example
+```
+buildfire.input.showTextDialog({
+	placeholder:"Enter your title here"
+	,saveText:"Set"
+	,maxLength:50
+	,defaultValue:subscriberTitle.innerHTML
+}, (e,response)=>{
+	if(e || response.cancelled) return;
+	subscriberTitle.innerHTML = response.results[0].textValue;
+});
+```
+
 
 ### Multiple Inputs
 
