@@ -1,7 +1,7 @@
 # Public Data
 publicData is a **framework provided in buildfire.js** that allows the app user and app owner to save and retrieve simple and complex data. The framework **facilitates CRUD operations** common to all data operations as well as searching, sorting and paging complex data.
 
-This service also takes care of _all server side infrastructure to unburden the developer and app owner for developing the server side components and the costs of running a server_. This service is provided **out of the box at no additional charge**.
+This service also takes care of _all server-side infrastructure to unburden the developer and app owner for developing the server side components and the costs of running a server_. This service is provided **out of the box at no additional charge**.
 
 The publicData service also handles **caching** of data and other performance enhancements.
 
@@ -9,7 +9,7 @@ The use of the **publicData is completely optional**. The developer may choose t
 
 > To work with **Geospatial** data check [GeoData Wiki](https://github.com/BuildFire/sdk/wiki/How-to-use-GeoData-in-UserData-and-PublicData)
 
-> To support high performance search and sort query check [Data Indexed Fields Wiki](https://github.com/BuildFire/sdk/wiki/User-Data-and-Public-Data-Indexed-Fields)
+> To support high-performance search and sort query check [Data Indexed Fields Wiki](https://github.com/BuildFire/sdk/wiki/User-Data-and-Public-Data-Indexed-Fields)
 
 ## How to use publicData
 Every plugin page must import the `buildfire.js` framework. This exposes the `buildfire` object. Within the `buildfire` object there is a property called `publicData` accesses via **`buildfire.publicData`**
@@ -17,7 +17,7 @@ Every plugin page must import the `buildfire.js` framework. This exposes the `bu
 ***
 
 ### `buildfire.publicData.get ( tag <optional>, callback)`
-this method calls the publicData to retrieve plugin data objects in JSON format , *and if there are many objects with the same id, only one record randomly will be returned*
+this method calls the publicData to retrieve plugin data objects in JSON format, *and if there are many objects with the same id, only one record randomly will be returned*
 
 *arguments*
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
@@ -78,7 +78,7 @@ this method calls the publicData to **insert** a data object. *if an object alre
 *arguments*
 * `obj`: is the JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit)
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
-* `checkDuplicate`: is a Boolean flag ,if true it will prevent insert duplicate records if false it will allow duplicate 
+* `checkDuplicate`: is a Boolean flag, if true it will prevent insert duplicate records if false it will allow duplicate 
 * `callback`: is a function that is called with the status of your save. 
 `function(err,status){}`
 
@@ -99,7 +99,7 @@ function addContactRecord(contact){
 
 ***
 ### `buildfire.publicData.bulkInsert (obj, tag <optional>, callback)`
-this method calls the publicData to **bulkInsert** a data object. *if an objects already exists with this tag it will create another records*. Use this method to save multiple records with single API call.
+this method calls the publicData to **bulkInsert** a data object. *if objects already exist with this tag it will create another record*. Use this method to save multiple records with a single API call.
 
 *arguments*
 * `obj`: is the JSON array you'd like saved. 
@@ -124,10 +124,10 @@ function addContactRecord(contacts){
 
 ***
 ### `buildfire.publicData.update(id,obj, tag <optional>, callback)`
-this method calls the publicData to **update** the data object that matches that tag and object Id. *if an object doesn't exists this operation will fail*. Use this method to update a single record.
+this method calls the publicData to **update** the data object that matches that tag and object Id. *if an object doesn't exist this operation will fail*. Use this method to update a single record.
 
 *arguments*
-* `id` : is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
+* `id`: is the id number issued to your object that you are attempting to update. Should be retrieved initially from the `get` call  
 * `obj`: can be one of two options 
     1. The JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit). Obj must contain the original `Id` of the object.
     2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the publicData to influence certain properties only
@@ -158,10 +158,10 @@ buildfire.publicData.search({name:'Jane Doe'}, 'contactInfo', function(err,recor
 
 ***
 ### `buildfire.publicData.searchAndUpdate(search, obj, tag <optional>, callback)`
-this method calls the publicData to **search and update** the data object that matches that tag and search query. Use this method to update a multiple records or to update spacific element on each record.
+this method calls the publicData to **search and update** the data object that matches that tag and search query. Use this method to update multiple records or to update the spacific element on each record.
 
 *arguments*
-* `search` : is a JSON object that contains the filter.
+* `search`: is a JSON object that contains the filter.
 * `obj`: can be one of two options 
     1. The JSON object you'd like saved. Can be a complex JSON object as long as its not recursive. Must be under the maximum size limitation of a single object (see Maximum Object Size limit).
     2. A command object meant to pass [update operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators) to the publicData to influence certain properties only
@@ -170,7 +170,7 @@ this method calls the publicData to **search and update** the data object that m
 `function(err,status){}`
 
 *example*
-The below exmaple show you how to update multiple that macthed the tag and search query
+The below example shows you how to update multiple that matched the tag and search query
 ```
 function addContactRecord(contacts){
 	buildfire.publicData.bulkInsert(contacts, 'contactInfo', function(err,data){
@@ -192,7 +192,7 @@ buildfire.publicData.searchAndUpdate({"active":false},{$set:{"active":true}},'co
 ```
 
 *example*
-The below example explain how to update and set values in side array of the data object
+The below example explains how to update and set values in side array of the data object
 ```
 function addContactRecord(contacts){
 	buildfire.publicData.bulkInsert(contacts, 'contactInfo', function(err,data){
@@ -244,10 +244,10 @@ buildfire.publicData.search({name:'Jane Doe'}, 'contactInfo', function(err,recor
 
 ***
 ### `buildfire.publicData.search(options, tag <optional>, callback)`
-this method calls the publicData to **search** through objects that matches that *tag and options criteria*. Use this method to search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
+this method calls the publicData to **search** through objects that match the *tag and options criteria*. Use this method to search through many records to pull a matching subset. This method allows complex filtering as well as sorting and pagination
 
 *arguments*
-* `options`: is a JSON object that contains the filter ,sort column , pagination parameters and get total records count.
+* `options`: is a JSON object that contains the filter, sort column, pagination parameters and gets total records count.
 * `tag`: is an optional string that you use to differentiate _content_ JSON objects from _design_ objects or _master_ vs _detail_ objects... etc
 * `callback`: is a function that is called when the status of your save. 
 `function(err,records){}`
@@ -258,23 +258,23 @@ this method calls the publicData to **search** through objects that matches that
 
 
 * `filter`: Optionally takes a JSON object. The format is inspired by MongoDB. While many features overlap they are not a direct match. You must add ***$json.*** as a prefix for any property you want to filter. [read more about search operators here](https://github.com/BuildFire/sdk/wiki/Search-Operators) 
-* `sort` : is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
-* `fields` : is a JSON Array and its optional and should contain the fields name that you'd like to return it back , if this option not provided the saved data with all its fields will return.
+* `sort`: is a JSON object and its optional and should contain an object with properties you'd like to sort on with `1` for ascending and `-1` for descending
+* `fields`: is a JSON Array and its optional and should contain the fields name that you'd like to return it back , if this option not provided the saved data with all its fields will return.
 
-* `recordCount` : is boolean indicator , if true the result will return the total number of records according the same filter and the return object will contains a property `totalRecord` and an array of the filtered result. 
+* `recordCount`: is a boolean indicator, if true the result will return the total number of records according to the same filter and the return object will contain a property `totalRecord` and an array of the filtered result. 
 
 
- ***and for pagination you can either use:***
+ ***and for pagination, you can either use:***
 
-* `page` : is number that determine the page that need to retrieve.
+* `page`: is a number that determines the page to retrieve.
 * `pageSize`: is a number of record per page , the max value is ***50***.
 
  ***Or use:***
-* `skip` : is number of record that you need to skip, should be set as integer in JSON.
-* `limit`: is a number of record for this call, the max value is ***50*** , should be set as integer in JSON.
+* `skip` : is a number of records that you need to skip, should be set as an integer in JSON.
+* `limit`: is a number of record for this call, the max value is ***50*** , should be set as an integer in JSON.
 
 > **Important**:
->  _**You can use [Public data indexed fields](https://github.com/BuildFire/sdk/wiki/UserData-and-PublicData-Indexed-Fields) to enhance search query performance.**_
+>  _**You can use [Public data indexed fields](https://github.com/BuildFire/sdk/wiki/User-Data-and-Public-Data-Indexed-Fields) to enhance search query performance.**_
 
 ***
 
@@ -369,7 +369,7 @@ e.clear();
 ```
  
 ### `buildfire.publicData.onRefresh(callback,[allowMultipleHandlers])`
-this method allows you to pass a callback function that is called whenever the app user "pulls down" to refresh the widget. Use this method in the *widget* to be refresh current data and state of the widget
+this method allows you to pass a callback function that is called whenever the app user "pulls down" to refresh the widget. Use this method in the *widget* to refresh current data and state of the widget
 
 *arguments*
 * `callback`: is a function that is called with the status of your save. 
