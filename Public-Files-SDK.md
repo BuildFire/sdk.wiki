@@ -20,7 +20,7 @@ This method will show up the browse dialog in order to be used by the app user t
    * `allowMultipleFileUpload`: boolean
       * This property will give the plugin developers the functionality for allowing the users to select multiple files or single file.
 
-* `filter`: array of string
+* `filter`: array of file content types
       * This property will give the plugin developers the functionality to filter the file types which allowed to be uploaded.
 
 * `onProgress(error , file)` required : function will be invoked when uploading each file and it will return the percentage of completion for each file
@@ -49,6 +49,6 @@ var callback = function(err,result){
 console.log("callback" + JSON.stringify(result));
 }
 
-buildfire.services.publicFiles.showDialog({filter : ['text/plain'] , allowMultipleFilesUpload : true}, onProgress , onComplete ,callback);
+buildfire.services.publicFiles.showDialog({filter : ["image/jpeg","image/png"] , allowMultipleFilesUpload : true}, onProgress , onComplete ,callback);
 
 ```
