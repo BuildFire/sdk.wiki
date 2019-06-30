@@ -1,6 +1,6 @@
-We provide customized fields inside of _buildfire object to be used as indexed fields and to support high performance search and sort query for plugin developers.
+We provide customized fields inside of _buildfire object to be used as indexed fields and to support high-performance search and sort query for plugin developers.
 
-Basically you will use all methods in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass  the values in a specific structure so we can make sure that these values will be indexed and to provide high performance search query.
+Basically, you will use all methods in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass the values in a specific structure so we can make sure that these values will be indexed and to provide high-performance search query.
 
 
 
@@ -12,6 +12,8 @@ Developers can store the needed values in the following fields inside of _buildf
 *  number1 (number) 
 *  date1 (date)
 * array1 (array)
+* text (string)
+
 
 This is the most important part, because the rest will follow like any other type of data. So when you insert the indexed values you need to put it like the below JSON structure:
 
@@ -21,7 +23,8 @@ _buildfire :{
       string1 : <string> ,
       number1: <number> ,
       date1 : <date> ,
-      array1 : <array>
+      array1 : <array>,
+      text: <string>
     }
 }
 
