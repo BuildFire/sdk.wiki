@@ -7,6 +7,37 @@ In these examples you can use the BuildFire datastore to persist the content and
 
 ***
 
+
+## Using Javascript: 
+
+### `content\index.html`
+
+1- Add the following script tags to the head assuming the path for your control is `plugins\[your plugin]\control\content\index.html`.
+
+	<script src="../../../../scripts/tinymce/tinymce.min.js"></script>
+
+2- Add a textarea.
+
+	<textarea name="content"></textarea>
+
+3- Add the following javascript after having the textarea declared or updated with initial content:
+
+	tinymce.init({ selector: "textarea" });
+	
+4- Use `tinymce.activeEditor.getContent()` to get the content to save at the BuildFire datastore or your own remote location when editing is complete.
+	
+### `widget\index.html`
+
+1- Add a container div.
+
+	<div id="my_container_div"></div>
+
+2- Retrieve the content and assign it to the inner html of the div.
+
+	document.getElementById("my_container_div").innerHTML = data.content.your_model_property;
+
+For more advanced usage please refer to [TinyMCE](http://www.tinymce.com/).
+
 ## Using Angular: 
 
 ### `content\index.html`
@@ -47,37 +78,6 @@ In these examples you can use the BuildFire datastore to persist the content and
 For more advanced usage please refer to the angular directive [ui-tinymce](https://github.com/angular-ui/ui-tinymce) and [TinyMCE](http://www.tinymce.com/).
 
 ***
-
-## Using Javascript: 
-
-### `content\index.html`
-
-1- Add the following script tags to the head assuming the path for your control is `plugins\[your plugin]\control\content\index.html`.
-
-	<script src="../../../../scripts/tinymce/tinymce.min.js"></script>
-
-2- Add a textarea.
-
-	<textarea name="content"></textarea>
-
-3- Add the following javascript after having the textarea declared or updated with initial content:
-
-	tinymce.init({ selector: "textarea" });
-	
-4- Use `tinymce.activeEditor.getContent()` to get the content to save at the BuildFire datastore or your own remote location when editing is complete.
-	
-### `widget\index.html`
-
-1- Add a container div.
-
-	<div id="my_container_div"></div>
-
-2- Retrieve the content and assign it to the inner html of the div.
-
-	document.getElementById("my_container_div").innerHTML = data.content.your_model_property;
-
-For more advanced usage please refer to [TinyMCE](http://www.tinymce.com/).
-
 ## Gotcha  
 
 In widgets `widget\index.html` make sure you call `buildfire.navigation.makeSafeLinks` after assigning the data to your inner html for forcing the external links in your data to open up using the `InAppBrowser` , **otherwise it will open a link in the app itself and the user can't find a way to go back to the app** : 
