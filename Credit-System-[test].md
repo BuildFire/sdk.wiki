@@ -129,3 +129,32 @@ var options = {
 buildfire.services.credits.getUserTransactions(options, callback);
 
 ```
+
+### **`buildfire.services.credits.transferCredits(options, function (err, data) { });`**
+
+This method transfer credits from current loggedIn user to another user.
+
+### arguments
+* `options`: object
+   * `receiverUserToken`: string, required
+     * The user token that represent the receiver user.
+   * `creditAmount`: int, required
+     * The amount that the current loggedIn user wants to transfer.
+* `callback(err, data)`: required
+   * function will be invoked after transfer credits has been updated.
+ 
+Example:
+
+```
+var callback = function(err, result){
+console.log("callback" + JSON.stringify(result));
+}
+
+var options = {
+  'receiverUserToken': 'userToken',
+  'creditAmount': 32
+}
+
+buildfire.services.credits.transferCredits(options, callback);
+
+```
