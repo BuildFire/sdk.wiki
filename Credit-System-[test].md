@@ -41,29 +41,29 @@ Example:
 
 ```
 var options = {
-  'bundle_id': '',
-  ‘provider’: ‘stripe’,
-  ‘stripe’: {
-    ‘source_token’: ‘’
-  }
+  'bundle_id': ''
 };
 
 var callback = function(err, result){
 console.log("callback" + JSON.stringify(result));
 }
 
-buildfire.services.credits.purchase(options, callback);
+buildfire.services.credits.purchaseBundle(options, callback);
 
 ```
 
-### **`buildfire.services.credits.consumeCredit({},function (err, data) { });`**
+### **`buildfire.services.credits.consumeCredits({},function (err, data) { });`**
 
 Calling this method will subtract credits from the balance of a user.
 
 ### arguments
 * `options` : object
-   * `amount`: decimal, required
+   * `creditAmount`: decimal, required
       * This property is the amount of credit you would like to add to a users account.
+   * `memo`
+   * `x_ref_1`
+   * `x_ref_2`
+   * `x_ref_3`
 * `callback(err, data)`: required
    * function will be invoked after all files have been uploaded.
  
@@ -78,11 +78,11 @@ var callback = function(err, result){
 console.log("callback" + JSON.stringify(result));
 }
 
-buildfire.services.credits.consumeCredit(options, callback);
+buildfire.services.credits.consumeCredits(options, callback);
 
 ```
 
-### **`buildfire.services.credits.getUserDetails(function (err, data) { });`**
+### **`buildfire.services.credits.getUser(function (err, data) { });`**
 
 This method will retrieve the details of a users account.
 
@@ -97,37 +97,16 @@ var callback = function(err, result){
 console.log("callback" + JSON.stringify(result));
 }
 
-buildfire.services.credits.getUserDetails(callback);
+buildfire.services.credits.getUser(callback);
 
 ```
 
-### **`buildfire.services.credits.adjust(function (err, data) { });`**
-
-This method can add or subtract credits from a users account.
-
-### arguments
-* `callback(err, data)`: required
-   * function will be invoked after credit balance has been updated.
- 
-Example:
-
-```
-var callback = function(err, result){
-console.log("callback" + JSON.stringify(result));
-}
-
-buildfire.services.credits.adjust(callback);
-
-```
-
-### **`buildfire.services.credits.getTransactionHistory(function (err, data) { });`**
+### **`buildfire.services.credits.getUserTransactions({},function (err, data) { });`**
 
 This method returns the history of transactions for the currently logged in user.
 
 ### arguments
 * `options`: object
-   * `type`: string, required
-     * Must be equal to either 'credit' or 'debit', default is blank and will show all transaction types.
    * `page_size`: int, required
      * Indicates the amount of results to return per call.
    * `page_index`: int, required
@@ -143,11 +122,10 @@ console.log("callback" + JSON.stringify(result));
 }
 
 var options = {
-  'type': 'credit',
   'page_size': 2,
   'page_index': 3
 }
 
-buildfire.services.credits.getTransactionHistory(options, callback);
+buildfire.services.credits.getUserTransactions(options, callback);
 
 ```
