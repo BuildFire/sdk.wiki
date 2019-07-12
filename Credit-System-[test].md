@@ -30,12 +30,10 @@ This method will facilitate the purchase of a bundle. When you call it your chos
 * `options` : object
    * `bundle_id`: decimal, required
       * This property is the id of the bundle the user is purchasing.
-   * `payment_provider`: string, required
-      * This string indicates the provider that was used to process the transaction.
-   * `stripe`: object, required
-      * This property is the amount of credit you would like to add to a users account.
-	 * `source_token`: string, required
-      	 * This property is the token that the user authenticated to stripe with.
+   * `memo`
+   * `x_ref_1`
+   * `x_ref_2`
+   * `x_ref_3`
 * `callback(err, data)`: required
    * function will be invoked after all files have been uploaded.
  
