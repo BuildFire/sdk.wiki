@@ -18,6 +18,9 @@ To begin using Checkout, log into the Stripe Dashboard and navigate to the Check
 
 > Make sure to add *`buildfire.com`* and *`pluginserver.buildfire.com`* to the **Domains** section in [Checkout settings page](https://dashboard.stripe.com/account/checkout/settings) before you go *LIVE*.
 
+#### API Keys
+This service requires **`Buildfire API Public Key`** and **`Stripe Publishable key`** [Buildfire API Keys](https://github.com/BuildFire/sdk/wiki/API-Keys).
+
 ## Methods
 
 ### `charge(options,callback)`
