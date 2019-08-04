@@ -6,7 +6,7 @@ Basically, you will use all methods in [Public Data](https://github.com/BuildFir
 
 ## Primitive & Array Data Index
 
-Developers can store the needed values in the following fields inside of _buildfire.index object : 
+Developers can store the needed values in the following fields inside of `_buildfire.index` object : 
 
 *  string1 (string)
 *  number1 (number) 
