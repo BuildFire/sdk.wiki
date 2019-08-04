@@ -14,6 +14,7 @@ Developers can store the needed values in the following fields inside of _buildf
 * array1 (array)
 * text (string)
 
+*Note*: these are keywords and not meant to be replaced. Meaning `string1` isnt meant to be replcaced with `firstName`
 
 This is the most important part, because the rest will follow like any other type of data. So when you insert the indexed values you need to put it like the below JSON structure:
 
