@@ -14,6 +14,18 @@ Use this method to **navigate away to a different plugin**. This is used commonl
 At minimum either the plugin id or the instance id must be provided. If a plugin id is passed without an instance id then the first instance of the specified plugin type will be navigated to.
 
 ***
+### `buildfire.navigation.navigateToSocialWall (pluginData)`
+This method is quick shortcut to **navigate to premium social wall plugins** without having to specify the premium social wall plugin type id. A common use for it is to navigate to any social wall instance without having to specify an instance id or a plugin type id.
+
+* `pluginData` (object)
+    * `instanceId` (string) Optional. The the instance of the plugin you'd like to navigate to.
+    * `folderName` (string) Optional. The folder name of the plugin that you'd like to navigate to.
+    * `title` (string) Optional. The title that should show up in the title bar once the plugin is loaded.
+    * `queryString` (string) Optional. This is a query string that will be passed to the next plugin's `window.location.search`. example: `"name=Larry&age=36&showDetails=true"`
+
+If an instance id is not passed then the first instance of the specified plugin type will be navigated to.
+
+***
 ### `buildfire.navigation.navigateHome ()`
 Closes out the current plugin and **navigates to the Home Plugin.**
 
