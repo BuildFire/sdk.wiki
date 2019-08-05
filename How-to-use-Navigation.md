@@ -7,10 +7,11 @@ Use this method to **navigate away to a different plugin**. This is used commonl
 * `pluginData` (object)
     * `pluginId` (string) The id of the plugin type you'd like to navigate to.
     * `instanceId` (string) The the instance of the plugin you'd like to navigate to.
-    * `folderName` (string) The folder name of the plugin that you'd like to navigate to.
-    * `title` (string) The title that should show up in the title bar once the plugin is loaded.
+    * `folderName` (string) Optional. The folder name of the plugin that you'd like to navigate to.
+    * `title` (string) Optional. The title that should show up in the title bar once the plugin is loaded.
     * `queryString` (string) Optional. This is a query string that will be passed to the next plugin's `window.location.search`. example: `"name=Larry&age=36&showDetails=true"`
 
+At minimum either the plugin id or the instance id must be provided. If a plugin id is passed without an instance id then the first instance of the specified plugin type will be navigated to.
 
 ***
 ### `buildfire.navigation.navigateHome ()`
