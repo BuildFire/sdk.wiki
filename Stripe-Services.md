@@ -9,6 +9,9 @@ This service requires you to include `buildfire/services/stripe/stripe.js` with 
 **From the Widget**
 `<script src="../../../scripts/buildfire/services/stripe/stripe.js"></script>`
 
+#### Running Example 
+https://github.com/BuildFire/simpleBuildFireJSExamples/tree/master/exampleStripeCheckout
+
 ## Stripe Checkout
 With stripe checkout you can start accepting payments for your products and create subscription for your services, with buildfire stripe service we made it super easy and simple for you to integrate with it.
 The new version of stripe checkout is a smart payment page hosted by **Stripe** that creates payments or subscriptions.
