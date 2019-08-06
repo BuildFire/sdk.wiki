@@ -44,6 +44,9 @@ https://developers.google.com/web/fundamentals/performance/rendering/optimize-ja
 * Here are some good references:
 https://developers.google.com/web/fundamentals/performance/poor-connectivity/
 
+## Make sure your plugin respects device safe spaces
+https://github.com/BuildFire/sdk/wiki/Device-Safe-Areas
+ 
 
 # Ref
 https://developers.google.com/web/fundamentals/performance/rendering/
