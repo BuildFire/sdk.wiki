@@ -38,6 +38,21 @@ Add dynamic product catalog and pricing and charge the customer.
   * **`err`**: Object
   * **`result`**: Object, The result of the completed stripe checkout session
 
+### Example
+```
+buildfire.services.stripe.charge({
+    items: [{
+        name: "Test Stripe Product",
+        description: "This product has been generated from Buildfire SDK",
+        amount: "1000" //equals 10 USD
+    }]
+}, function (err, result) {
+    if (result) {
+        console.log("Success Payment");
+    }
+});
+```
+
 ### `subscribe`
 Subscribe to specific stripe plan defined in your stripe dashboard.
 * **`options`**: Object:
@@ -50,6 +65,20 @@ Subscribe to specific stripe plan defined in your stripe dashboard.
   * **`err`**: Object
   * **`result`**: Object, The result of the completed stripe checkout session
 
+### Example
+```
+buildfire.services.stripe.subscribe({
+    items: [{
+        planId: "YOUR_PLAN_ID"
+    }],
+    trialPeriodDays: 2 // 2 days trial
+}, function (err, result) {
+    if (result) {
+        console.log("Success Subscription");
+    }
+});
+```
+
 ### `purchase`
 Purchase stripe products defined in your stripe dashboard.
 * **`options`**: Object:
@@ -61,3 +90,17 @@ Purchase stripe products defined in your stripe dashboard.
 * **`callback(err, result)`**: Function
   * **`err`**: Object
   * **`result`**: Object, The result of the completed stripe checkout session
+
+### Example
+```
+buildfire.services.stripe.purchase({
+    items: [{
+        sku: "PRODUCT_SKU_ID",
+        quantity: 2
+    }]
+}, function (err, result) {
+   if (result) {
+        console.log("Success Purchase");
+    }
+});
+```
