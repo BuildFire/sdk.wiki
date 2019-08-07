@@ -118,7 +118,7 @@ buildfire.services.stripe.subscribe({
 });
 ```
 
-## Response Object
+### Response Object
 
 ```
 Response for success subscription
@@ -231,4 +231,186 @@ Response for success purchase
     "submit_type": null,
     "subscription": null,
 }
+```
+
+### `getSubscription`
+Get stripe subscription details.
+* **`options`**: Object:
+  * **`subscriptionId*`**: string - stripe subscription id
+
+* **`callback(err, result)`**: Function
+  * **`err`**: Object
+  * **`result`**: Object - stripe subscription object
+
+### Example
+```
+buildfire.services.stripe.getSubscription({
+    subscriptionId: "SUBSCRIPTION_ID"
+}, function (err, result) {
+   if (result) {
+        console.log("subscription object",result);
+    }
+});
+```
+
+### Response Object
+```
+{
+        "id": "SUBSCRIPTION_ID",
+        "object": "subscription",
+        "application_fee_percent": null,
+        "billing": "charge_automatically",
+        "billing_cycle_anchor": 1565625862,
+        "billing_thresholds": null,
+        "cancel_at": null,
+        "cancel_at_period_end": false,
+        "canceled_at": null,
+        "collection_method": "charge_automatically",
+        "created": 1565193862,
+        "current_period_end": 1565625862,
+        "current_period_start": 1565193862,
+        "customer": "CUSTOMER_ID",
+        "days_until_due": null,
+        "default_source": null,
+        "default_tax_rates": [],
+        "discount": null,
+        "ended_at": null,
+        "items": {
+            "object": "list",
+            "data": [
+                {
+                    "id": "ID",
+                    "object": "subscription_item",
+                    "billing_thresholds": null,
+                    "created": 1565193863,
+                    "metadata": {},
+                    "plan": {
+                        "id": "PLAN_ID",
+                        "object": "plan",
+                        "active": true,
+                        "nickname": "Monthly",
+                        "product": "PRODUCT_ID",
+                        "transform_usage": null,
+                        "trial_period_days": null
+                    },
+                    "quantity": 1,
+                    "subscription": "SUBSCRIPTION_ID",
+                    "tax_rates": []
+                }
+            ],
+            "has_more": false,
+            "total_count": 1,
+            "url": "/v1/subscription_items?subscription=SUBSCRIPTION_ID"
+        },
+        "livemode": false,
+        "metadata": {},
+        "pending_setup_intent": null,
+        "plan": {
+            "id": "PLAN_ID",
+            "object": "plan",
+            "active": true,
+            "nickname": "Monthly",
+            "product": "PRODUCT_ID"
+        },
+        "quantity": 1,
+        "schedule": null,
+        "start": 1565193862,
+        "start_date": 1565193862,
+        "status": "trialing",
+        "tax_percent": null,
+        "trial_end": 1565625862,
+        "trial_start": 1565193862
+    }
+```
+
+### `cancelSubscription`
+Cancel stripe subscription details.
+* **`options`**: Object:
+  * **`subscriptionId*`**: string - stripe subscription id
+  * **`customerId*`**: string - stripe customer id
+
+* **`callback(err, result)`**: Function
+  * **`err`**: Object
+  * **`result`**: Object - stripe subscription object
+
+### Example
+```
+buildfire.services.stripe.getSubscription({
+    subscriptionId: "SUBSCRIPTION_ID",
+    customerId: "CUSTOMER_ID"
+}, function (err, result) {
+   if (result) {
+        console.log("subscription object",result);
+    }
+});
+```
+
+### Response Object
+```
+{
+        "id": "SUBSCRIPTION_ID",
+        "object": "subscription",
+        "application_fee_percent": null,
+        "billing": "charge_automatically",
+        "billing_cycle_anchor": 1565625862,
+        "billing_thresholds": null,
+        "cancel_at": null,
+        "cancel_at_period_end": false,
+        "canceled_at": 1565216551,
+        "collection_method": "charge_automatically",
+        "created": 1565193862,
+        "current_period_end": 1565625862,
+        "current_period_start": 1565193862,
+        "customer": "CUSTOMER_ID",
+        "days_until_due": null,
+        "default_source": null,
+        "default_tax_rates": [],
+        "discount": null,
+        "ended_at": null,
+        "items": {
+            "object": "list",
+            "data": [
+                {
+                    "id": "ID",
+                    "object": "subscription_item",
+                    "billing_thresholds": null,
+                    "created": 1565193863,
+                    "metadata": {},
+                    "plan": {
+                        "id": "PLAN_ID",
+                        "object": "plan",
+                        "active": true,
+                        "nickname": "Monthly",
+                        "product": "PRODUCT_ID",
+                        "transform_usage": null,
+                        "trial_period_days": null
+                    },
+                    "quantity": 1,
+                    "subscription": "SUBSCRIPTION_ID",
+                    "tax_rates": []
+                }
+            ],
+            "has_more": false,
+            "total_count": 1,
+            "url": "/v1/subscription_items?subscription=SUBSCRIPTION_ID"
+        },
+        "livemode": false,
+        "metadata": {},
+        "pending_setup_intent": null,
+        "plan": {
+            "id": "PLAN_ID",
+            "object": "plan",
+            "active": true,
+            "nickname": "Monthly",
+            "product": "PRODUCT_ID"
+        },
+        "quantity": 1,
+        "schedule": null,
+        "start": 1565193862,
+        "start_date": 1565193862,
+        "status": "canceled",
+        "tax_percent": null,
+        "trial_end": 1565625862,
+        "trial_start": 1565193862
+    }
 ```
