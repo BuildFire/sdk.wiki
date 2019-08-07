@@ -56,6 +56,42 @@ buildfire.services.stripe.charge({
 });
 ```
 
+### Response Object
+```
+Response for success charge
+{
+    "id": "checkout_session_id",
+    "object": "checkout.session",
+    "billing_address_collection": null,
+    "cancel_url": "http://app.buildfire/payments/cancel",
+    "success_url": "http://app.buildfire/payments/success"
+    "client_reference_id": "unqiue_key_provided_by_buildfire",
+    "customer": "customer_id",
+    "customer_email": "customer_email_if_provided",
+    "display_items": [
+        {
+            "amount": 1000,
+            "currency": "usd",
+            "custom": {
+                "description": null,
+                "images": null,
+                "name": "Test Product"
+            },
+            "quantity": 1,
+            "type": "custom"
+        }
+    ],
+    "livemode": false,
+    "locale": null,
+    "payment_intent": "payment_intent_id",
+    "payment_method_types": [
+        "card"
+    ],
+    "submit_type": null,
+    "subscription": null,
+}
+```
+
 ### `subscribe`
 Subscribe to specific stripe plan defined in your stripe dashboard.
 * **`options`**: Object:
@@ -82,6 +118,59 @@ buildfire.services.stripe.subscribe({
 });
 ```
 
+## Response Object
+
+```
+Response for success subscription
+{
+        "id": "checkout_session_id",
+        "object": "checkout.session",
+        "billing_address_collection": null,
+        "cancel_url": "http://app.buildfire/payments/cancel",
+    	"success_url": "http://app.buildfire/payments/success"
+        "client_reference_id": "app_id_123_123",
+        "customer": "customer_id",
+        "customer_email": "customer_email_if_provided",
+        "display_items": [
+            {
+                "amount": 1300,
+                "currency": "gbp",
+                "plan": {
+                    "id": "plan_id",
+                    "object": "plan",
+                    "active": true,
+                    "aggregate_usage": null,
+                    "amount": 1300,
+                    "billing_scheme": "per_unit",
+                    "created": 1564005954,
+                    "currency": "gbp",
+                    "interval": "month",
+                    "interval_count": 1,
+                    "livemode": false,
+                    "metadata": {},
+                    "nickname": "Monthly",
+                    "product": "product_id",
+                    "tiers": null,
+                    "tiers_mode": null,
+                    "transform_usage": null,
+                    "trial_period_days": null,
+                    "usage_type": "licensed"
+                },
+                "quantity": 1,
+                "type": "plan"
+            }
+        ],
+        "livemode": false,
+        "locale": null,
+        "payment_intent": null,
+        "payment_method_types": [
+            "card"
+        ],
+        "submit_type": null,
+        "subscription": "subscription_id"
+}
+```
+
 ### `purchase`
 Purchase stripe products defined in your stripe dashboard.
 * **`options`**: Object:
@@ -106,4 +195,40 @@ buildfire.services.stripe.purchase({
         console.log("Success Purchase");
     }
 });
+```
+
+### Response Object
+```
+Response for success purchase
+{
+    "id": "checkout_session_id",
+    "object": "checkout.session",
+    "billing_address_collection": null,
+    "cancel_url": "http://app.buildfire/payments/cancel",
+    "success_url": "http://app.buildfire/payments/success"
+    "client_reference_id": "unqiue_key_provided_by_buildfire",
+    "customer": "customer_id",
+    "customer_email": "customer_email_if_provided",
+    "display_items": [
+        {
+            "amount": 1000,
+            "currency": "usd",
+            "custom": {
+                "description": null,
+                "images": null,
+                "name": "Test Product"
+            },
+            "quantity": 1,
+            "type": "custom"
+        }
+    ],
+    "livemode": false,
+    "locale": null,
+    "payment_intent": "payment_intent_id",
+    "payment_method_types": [
+        "card"
+    ],
+    "submit_type": null,
+    "subscription": null,
+}
 ```
