@@ -32,8 +32,8 @@ This method will show up the browse dialog in order to be used by the app user t
 * `callback(errors,files)` required: function will be invoked after all files have been uploaded.
 
     * `result`: object
-        * errors array [{fileName , error } , {fileName , error }]
-        * files array [{fileId , fileName , url , size , status } , {fileId , fileName , url , size , status  }]
+        * `errors` array `[{fileName , error } , {fileName , error }]`
+        * `files` array `[{fileId , fileName , url , size , status } , {fileId , fileName , url , size , status  }]`
 
  
 Example:
