@@ -2,7 +2,7 @@
 # Overview
 API accessible via the plugin SDK that allows plugin developers to upload files to our servers. 
 
-Note: Additional charges may be added to the app owner.
+Note: Additional charges may be added to the app owner. Current Maximum file size is 10mb. Contact your account manager if you'd like to increase capacity.
 
 # Prerequisites
 
