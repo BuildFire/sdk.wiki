@@ -1,6 +1,8 @@
 
 # Overview
-API accessible via the plugin SDK that allows plugin developers to upload file or many files to our servers without affecting the apps image lib (CP) or offline mode (when zipping up the images and downloading them).
+API accessible via the plugin SDK that allows plugin developers to upload files to our servers. 
+
+Note: Additional charges may be added to the app owner.
 
 # Prerequisites
 
@@ -23,11 +25,11 @@ This method will show up the browse dialog in order to be used by the app user t
 * `filter`: array of file content types
       * This property will give the plugin developers the functionality to filter the file types which allowed to be uploaded.
 
-* `onProgress(error , file)` required : function will be invoked when uploading each file and it will return the percentage of completion for each file
+* `onProgress(error , file)` required: function will be invoked when uploading each file and it will return the percentage of completion for each file
 
- * `onComplete(error , files )` required : function will be invoked after each file has been uploaded and it will be called on each file completion.
+ * `onComplete(error , files )` required: function will be invoked after each file has been uploaded and it will be called on each file completion.
 
-* `callback(errors,files)` required : function will be invoked after all files have been uploaded.
+* `callback(errors,files)` required: function will be invoked after all files have been uploaded.
 
     * `result`: object
         * errors array [{fileName , error } , {fileName , error }]
