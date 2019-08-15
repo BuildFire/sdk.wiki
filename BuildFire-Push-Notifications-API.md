@@ -6,10 +6,10 @@ This service requires you to include
 `buildfire/services/notifications/pushNotifications.js` with your plugin
 
 Control:
-`<script src="../../../scripts/buildfire/services/notifications/pushNotifications.js"></script>`
+`<script src="../../../../scripts/buildfire/services/notifications/pushNotifications.js"></script>`
 
 Widget:
-`<script src="../../scripts/buildfire/services/notifications/pushNotifications.js"></script>`
+`<script src="../../../scripts/buildfire/services/notifications/pushNotifications.js"></script>`
 
 
 Running Example:
