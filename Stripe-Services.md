@@ -98,7 +98,7 @@ Subscribe to specific stripe plan defined in your stripe dashboard.
   * **`items`**: Array<Object> - a list of items
     * **`planId*`**: string - Plan ID for this item
     * **`quantity = 1`**: integer - Quantity for this item
-  * **`trialPeriodDays`**: integer - The number of trial period days before the customer is charged for the first time. Has to be at least 1
+  * **`trialPeriodDays`**: integer - The number of trial period days before the customer is charged for the first time.
 
 * **`callback(err, result)`**: Function
   * **`err`**: Object
