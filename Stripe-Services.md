@@ -36,6 +36,8 @@ Add dynamic product catalog and pricing and charge the customer.
     * **`currency = 'usd'`**: string - Three-letter ISO currency code, in lowercase. Must be a supported, for more details [check stripe doc](https://stripe.com/docs/currencies)
     * **`quantity = 1`**: integer - The quantity of the line item being purchased
   * **`submitType`**: string - Describes the type of transaction being performed by Checkout in order to customize relevant text on the page, such as the submit button. Supported values are "auto, book, donate, or pay"
+  * **`customerId`**: string - ID of an existing customer, if one exists. If blank, Checkout will create a new customer object based on information provided during the session. The email stored on the customer will be used to prefill the email field on the Checkout page. If the customer changes their email on the Checkout page, the Customer object will be updated with the new email.
+  * **`customerEmail`**: string - If provided, this value will be used when the Customer object is created. If not provided, customers will be asked to enter their email address. Use this parameter to prefill customer data if you already have an email on file. To access information about the customer once a session is complete, use the customer field.
 
 * **`callback(err, result)`**: Function
   * **`err`**: Object
@@ -99,6 +101,8 @@ Subscribe to specific stripe plan defined in your stripe dashboard.
     * **`planId*`**: string - Plan ID for this item
     * **`quantity = 1`**: integer - Quantity for this item
   * **`trialPeriodDays`**: integer - The number of trial period days before the customer is charged for the first time.
+  * **`customerId`**: string - ID of an existing customer, if one exists. If blank, Checkout will create a new customer object based on information provided during the session. The email stored on the customer will be used to prefill the email field on the Checkout page. If the customer changes their email on the Checkout page, the Customer object will be updated with the new email.
+  * **`customerEmail`**: string - If provided, this value will be used when the Customer object is created. If not provided, customers will be asked to enter their email address. Use this parameter to prefill customer data if you already have an email on file. To access information about the customer once a session is complete, use the customer field.
 
 * **`callback(err, result)`**: Function
   * **`err`**: Object
@@ -178,6 +182,8 @@ Purchase stripe products defined in your stripe dashboard.
     * **`sku*`**: string - The ID of the SKU that the customer would like to purchase
     * **`quantity = 1`**: integer - The quantity of the line item being purchased
   * **`submitType`**: string - Describes the type of transaction being performed by Checkout in order to customize relevant text on the page, such as the submit button. Supported values are "auto, book, donate, or pay"
+  * **`customerId`**: string - ID of an existing customer, if one exists. If blank, Checkout will create a new customer object based on information provided during the session. The email stored on the customer will be used to prefill the email field on the Checkout page. If the customer changes their email on the Checkout page, the Customer object will be updated with the new email.
+  * **`customerEmail`**: string - If provided, this value will be used when the Customer object is created. If not provided, customers will be asked to enter their email address. Use this parameter to prefill customer data if you already have an email on file. To access information about the customer once a session is complete, use the customer field.
 
 * **`callback(err, result)`**: Function
   * **`err`**: Object
@@ -413,4 +419,73 @@ buildfire.services.stripe.getSubscription({
         "trial_end": 1565625862,
         "trial_start": 1565193862
     }
+```
+
+### `addCustomerCard`
+Add customer card.
+* **`options`**: Object:
+  * **`customerId*`**: string - stripe customer id
+  * **`customerEmail`**: string - If provided, this value will be used when the Customer object is created. If not provided, customers will be asked to enter their email address. Use this parameter to prefill customer data if you already have an email on file. To access information about the customer once a session is complete, use the customer field.
+
+* **`callback(err, result)`**: Function
+  * **`err`**: Object
+  * **`result`**: Object - stripe paymentMethod object
+
+### Example
+```
+buildfire.services.stripe.addCustomerCard({
+    customerId: "CUSTOMER_ID",
+    customerEmail: "CUSTOMER_EMAIL"
+}, function (err, result) {
+   if (result) {
+        console.log("paymentMethod object",result);
+    }
+});
+```
+
+### Response Object
+```
+{  
+   "id":"pm_intent_id",
+   "object":"payment_method",
+   "billing_details":{  
+      "address":{  
+         "city":null,
+         "country":"US",
+         "line1":null,
+         "line2":null,
+         "postal_code":null,
+         "state":null
+      },
+      "email":"your_billing_email",
+      "name":"Test Stripe Card",
+      "phone":null
+   },
+   "card":{  
+      "brand":"visa",
+      "checks":{  
+         "address_line1_check":null,
+         "address_postal_code_check":null,
+         "cvc_check":"pass"
+      },
+      "country":"US",
+      "exp_month":9,
+      "exp_year":2032,
+      "fingerprint":"finger_print_code",
+      "funding":"credit",
+      "generated_from":null,
+      "last4":"4242",
+      "three_d_secure_usage":{  
+         "supported":true
+      },
+      "wallet":null
+   },
+   "created":1567626561,
+   "customer":"customer_id",
+   "livemode":false,
+   "metadata":{  
+
+   },
+   "type":"card"
+}
 ```
