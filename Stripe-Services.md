@@ -341,7 +341,7 @@ Cancel stripe subscription details.
 
 ### Example
 ```
-buildfire.services.stripe.getSubscription({
+buildfire.services.stripe.cancelSubscription({
     subscriptionId: "SUBSCRIPTION_ID",
     customerId: "CUSTOMER_ID"
 }, function (err, result) {
