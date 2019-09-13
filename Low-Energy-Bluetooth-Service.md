@@ -12,7 +12,7 @@ Used on the Widget side communicate with paired bluetooth devices
 ```
 
 * in `plugin.json`
-add `bluetooth` in your `feature` array ` "features" : ["bluetooth"] `
+add `bluetooth` in your `feature` array `"features" : [{"name" : "Bluetooth"}]`
 
 ### Example
 https://github.com/BuildFire/bluetoothExamplePlugin
