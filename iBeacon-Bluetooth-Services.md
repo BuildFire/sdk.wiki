@@ -16,6 +16,7 @@ add `iBeacon` in your `feature` array ` "features" : ["iBeacon"] `
 
 ### Constructor
 none. `iBeacon` is a singleton
+namespace: `buildfire.services.bluetooth.iBeacon`
 
 ### Methods
 * `createBeaconRegion (uuid,identifier,minor,major)` : use this factory method to create a beacon region. Note: if you specify only a `uuid` and not the `major` or `minor` then it will scan all majors and minors
