@@ -12,7 +12,7 @@ Use this service on the widget side of your plugins to monitor and range beacons
 ```
 
 * in `plugin.json`
-add `iBeacon` in your `feature` array ` "features" : ["iBeacon"] `
+add `iBeacon` in your `feature` array  ` "features" : [{"name" : "iBeacon"}] ` 
 
 ### Constructor
 none. `iBeacon` is a singleton
