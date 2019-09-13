@@ -11,6 +11,12 @@ There are some features should be added to your plugin.json features list to all
 
    ` "features" : [{"name" : "Bluetooth"}] ` 
 
+* `iBeacon `: this feature will allow your app to listen in to iBeacon ranges and wake up 
+
+    _example_ : 
+
+   ` "features" : [{"name" : "iBeacon"}] ` 
+
 * `BackgroundAudio`: this feature will allow the Background Audio to be working.
 
     _example_ : 
