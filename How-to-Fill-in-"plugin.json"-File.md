@@ -133,15 +133,18 @@ _example_ 2:
   * _Note_ : Datastore operations are supported in both online and offline mode.
 
 
-* `media`: allow you to provide screenshots and video that showcase your plugin feature and 
-functionality on the control panel market place, you can help your plugin attract new users.
+* `media` (**not required**): allow you to provide screenshots and video that showcase your plugin feature and 
+functionality on the control panel market place, you can help your plugin attract new users, in case `media` is not provided in the config file **the `image.png` in the `resources` folder will be used to showcase your plugin** in the marketplace.
 
-    * Media will be array of objects and each object should have two properties : 
+
+
+
+    * Media will be array of objects and **can't be empty** and each object should have two properties : 
         * `type` :
             * `image-resource` : indicates that media is an image and it's located inside the resources 
                folder for the plugin, supported images ('PNG' , 'JPEG' , 'GIF' ).
-            * `image` : indicates that media is an image and it should be fetched from the an external URL.
-            * `youtube-video` : indicates that media is youtube video and it should be fetched from the an 
+            * `image` : indicates that media is an image and it should be fetched from external URL.
+            * `youtube-video` : indicates that media is youtube video and it should be fetched from 
                external URL.
         * `path`: the path for the resource inside the resources folder or the URL for the external resource.  
 
