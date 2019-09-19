@@ -183,6 +183,9 @@ functionality on the control panel market place, you can help your plugin attrac
 	  },
 	  "features" : [{"name" : "GPS"} ,{"name" : "Bluetooth"}],
 	  "languages" : ["en" , "fr"],
-	  "enableOfflineSupport": true
+	  "enableOfflineSupport": true,
+      "media": [{"type" : "image-resource" , "path" : "promo.gif"},
+                {"type" : "image" , "path" : "https://buildfire.com/wp-content/uploads/2018/11/app-builder@2x.jpg"},
+                {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/Y_MjvCy8Ugo" }]
 	}
        
