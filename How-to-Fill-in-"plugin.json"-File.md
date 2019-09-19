@@ -133,6 +133,29 @@ _example_ 2:
   * _Note_ : Datastore operations are supported in both online and offline mode.
 
 
+* `media`: allow you to provide screenshots and video that showcase your plugin feature and 
+functionality on the control panel market place, you can help your plugin attract new users.
+
+    * Media will be array of objects and each object should have two properties : 
+        * `type` :
+            * `image-resource` : indicates that media is an image and it's located inside the resources 
+               folder for the plugin, supported images ('PNG' , 'JPEG' , 'GIF' ).
+            * `image` : indicates that media is an image and it should be fetched from the an external URL.
+            * `youtube-video` : indicates that media is youtube video and it should be fetched from the an 
+               external URL.
+        * `path`: the path for the resource inside the resources folder or the URL for the external resource.  
+
+
+   _example_ : 
+
+``` 
+"media" : [
+  {"type" : "image-resource" , "path" : "banner.gif"},
+  {"type" : "image" , "path" : "https://buildfire.com/wp-content/uploads/2018/11/app-builder@2x.jpg"},
+  {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/tgbNymZ7vqY" }] 
+
+```
+
 ## Here is a full example for plugin.json file : 
 
 	{
@@ -156,4 +179,4 @@ _example_ 2:
 	  "languages" : ["en" , "fr"],
 	  "enableOfflineSupport": true
 	}
-       ```
+       
