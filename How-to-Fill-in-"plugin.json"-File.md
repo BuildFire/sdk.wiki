@@ -142,7 +142,7 @@ functionality on the control panel market place, you can help your plugin attrac
     * Media will be array of objects and **can't be empty** and each object should have two properties : 
         * `type` :
             * `image-resource` : indicates that media is an image and it's located inside the resources 
-               folder for the plugin, supported images ('PNG' , 'JPEG' , 'GIF' ).
+               folder for the plugin, supported images.
             * `image` : indicates that media is an image and it should be fetched from external URL.
             * `youtube-video` : indicates that media is youtube video and it should be fetched from 
                external URL.
