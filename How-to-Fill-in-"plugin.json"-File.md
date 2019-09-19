@@ -146,7 +146,7 @@ functionality on the control panel market place, you can help your plugin attrac
         * `path`: the path for the resource inside the resources folder or the URL for the external resource.  
 
 
-> **IMPORTANT:** Please note that `youtube-video` && `image` types will be fetched from external URL and no need to be stored in the resource folder but for `image-resource` the image should be exists in the resource folder, otherwise you get an error while trying to upload the plugin through the developer portal.
+> **IMPORTANT:** `youtube-video` && `image` types will be fetched from external URL and no need to be stored in the resource folder but for `image-resource` the image should be exists in the resource folder, otherwise you get an error while trying to upload the plugin through the developer portal.
 
 ***
    _example_ : 
