@@ -182,5 +182,5 @@ This function used to show the analytic reports for specific event.
 
 ```
 //show reports for specific event
-buildfire.analytics.showReports({key:'contact_us'});
+buildfire.analytics.showReports({eventKey:'contact_us'});
 ```
