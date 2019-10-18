@@ -178,3 +178,16 @@ var options = {
 buildfire.services.credits.transferCredits(options, callback);
 
 ```
+
+### **`buildfire.services.credits.showTransactions(options, function (err, data) { });`**
+
+This method works only on Control Panel, this method will show the transactions popup for all users
+
+ 
+Example:
+
+```
+
+buildfire.services.credits.showTransactions();
+
+```
