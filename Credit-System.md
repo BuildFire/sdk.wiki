@@ -38,7 +38,7 @@ var callback = function(err, result){
 console.log("callback" + JSON.stringify(result));
 }
 
-buildfire.services.credits.getBundles(callback);
+buildfire.services.credits.getBundles(null, callback);
 
 ```
 
