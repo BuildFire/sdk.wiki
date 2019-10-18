@@ -22,6 +22,26 @@ On the widget page or control page you need to include scripts/buildfire/service
 
 # Methods
 
+### **`buildfire.services.credits.getBundles(callback);`**
+
+This method will return all bundles available.
+
+### arguments
+* `callback(err, data)`: required
+   * function will be invoked after all bundles have been retrieved.
+ 
+Example:
+
+```
+
+var callback = function(err, result){
+console.log("callback" + JSON.stringify(result));
+}
+
+buildfire.services.credits.getBundles(callback);
+
+```
+
 ### **`buildfire.services.credits.purchaseBundle(options, callback);`**
 
 This method will facilitate the purchase of a bundle. When you call it your chosen payment provider will be called and credits will be deducted from the users balance within the credit system.
@@ -35,7 +55,7 @@ This method will facilitate the purchase of a bundle. When you call it your chos
    * `x_ref_2`
    * `x_ref_3`
 * `callback(err, data)`: required
-   * function will be invoked after all files have been uploaded.
+   * function will be invoked after purchasing for bundle has been completed.
  
 Example:
 
@@ -65,7 +85,7 @@ Calling this method will subtract credits from the balance of a user.
    * `x_ref_2`
    * `x_ref_3`
 * `callback(err, data)`: required
-   * function will be invoked after all files have been uploaded.
+   * function will be invoked after subtraction has been completed.
  
 Example:
 
@@ -88,7 +108,7 @@ This method will retrieve the details of a users account.
 
 ### arguments
 * `callback(err, data)`: required
-   * function will be invoked after all bundles have been retrieved.
+   * function will be invoked after user info is available.
  
 Example:
 
@@ -112,7 +132,7 @@ This method returns the history of transactions for the currently logged in user
    * `page_index`: int, required
      * Indicates the partition of the pagination to return.
 * `callback(err, data)`: required
-   * function will be invoked after credit balance has been updated.
+   * function will be returned all transactions for current user.
  
 Example:
 
