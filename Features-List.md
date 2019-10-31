@@ -17,14 +17,14 @@ There are some features should be added to your plugin.json features list to all
 
    ` "features" : [{"name" : "iBeacon"}] ` 
 
-* `BackgroundAudio`: this feature will allow the Background Audio to be working.
+* `BackgroundAudio`: this feature will allow Background Audio.
 
     _example_ : 
 
    ` "features" : [{"name" : "BackgroundAudio"}] `
 
 
-* `Geo`: this feature will allow the Geo functionality to be working.
+* `Geo`: this feature will allow Geo functionality.
 
     _example_ : 
 
@@ -38,7 +38,7 @@ There are some features should be added to your plugin.json features list to all
 
 
 
-* `Calendar` : this feature will allow the Calendar functionality to be working.
+* `Calendar`: this feature will allow Calendar functionality.
 
     _example_ : 
 
