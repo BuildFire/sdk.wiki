@@ -1,6 +1,8 @@
 # App Data
 appData is a **framework provided in buildfire.js** that allows the app user and app owner to save and retrieve simple and complex data. The framework **facilitates CRUD operations** common to all data operations as well as searching, sorting and paging complex data.
 
+App Data differs from Public Data, User Data, and Datastore in that it allows plugins within the same app to share data in a clean, consistent, and reliable way.
+
 This service also takes care of _all server-side infrastructure to unburden the developer and app owner for developing the server side components and the costs of running a server_. This service is provided **out of the box at no additional charge**.
 
 The appData service also handles **caching** of data and other performance enhancements.
