@@ -7,6 +7,8 @@ The appData service also handles **caching** of data and other performance enhan
 
 The use of **appData is completely optional**. The developer may choose to communicate with their own custom api.
 
+#### Important: App Data has the same interface as Public Data; however, **App Data always requires a tag**
+
 > To work with **Geospatial** data check [GeoData Wiki](https://github.com/BuildFire/sdk/wiki/How-to-use-GeoData-in-UserData-and-PublicData)
 
 > To support high-performance search and sort query check [Data Indexed Fields Wiki](https://github.com/BuildFire/sdk/wiki/User-Data-and-Public-Data-Indexed-Fields)
