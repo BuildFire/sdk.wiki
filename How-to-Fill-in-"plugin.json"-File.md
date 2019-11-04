@@ -162,6 +162,12 @@ functionality on the control panel market place, you can help your plugin attrac
 
 ```
 
+
+* `keywords` (**not required / max 255 characters**): hidden keywords which will be used to filter out your plugin in the marketplace when the app owner search for plugins, this will increase your plugin discoverability in the marketplace.
+
+   _example_ : 
+
+   ` "keywords" : "social,twitter,tweets " `
 ## Here is a full example for plugin.json file : 
 
 	{
@@ -186,6 +192,7 @@ functionality on the control panel market place, you can help your plugin attrac
 	  "enableOfflineSupport": true,
       "media": [{"type" : "image-resource" , "path" : "promo.gif"},
                 {"type" : "image" , "path" : "https://buildfire.com/wp-content/uploads/2018/11/app-builder@2x.jpg"},
-                {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/Y_MjvCy8Ugo" }]
+                {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/Y_MjvCy8Ugo" }],
+           "keywords" : "events,scheduling" `
 	}
        
