@@ -42,3 +42,34 @@ so you file may look something like this
 </html>
 ```
 Remember the HTML is just to setup structure and importing frameworks. No UI will be rendered on the app
+
+
+### Widget and Service Communication
+
+- To send a message form Widget to Service, in widget html use:
+
+```
+buildfire.messaging.sendMessageToService(data);
+```
+
+- To receive a message in service, in service html use:
+
+```
+buildfire.messaging.onReceivedMessage = function(data){
+//console.log(data);
+}
+```
+
+- To send a message form Service to Widget, in service.html use:
+
+```
+buildfire.messaging.sendMessageToWidget(data);
+```
+
+- To receive a message in Widget, in widget html use:
+
+```
+buildfire.messaging.onReceivedMessage = function(data){
+//console.log(data);
+}
+```
