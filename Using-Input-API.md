@@ -22,6 +22,9 @@ buildfire.input.showTextDialog(options, callback)
 	* `images` _Object_
 		* `{ enable: Boolean, multiple: Boolean }`
 
+        * `gifs` _Object_
+                * `{ enable: Boolean }`
+
 
 **Callback** _Function_
 
@@ -35,12 +38,13 @@ buildfire.input.showTextDialog(options, callback)
 
   * `textValue` - Text value the user entered
   * `images` - Array of image urls
+  * `gifs` - Array of gif objects
 
 ```
 data = {
 	cancelled: false,
 	results: [
-		{ textValue: "...", images: [] }
+		{ textValue: "...", images: [], gifs: [{...}, {...}] }
 	]
 }
 ```
