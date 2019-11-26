@@ -48,12 +48,12 @@ This method will facilitate the purchase of a bundle. When you call it your chos
 
 ### arguments
 * `options` : object
-   * `bundle_id`: decimal, required
+   * `bundleId`: string, required
       * This property is the id of the bundle the user is purchasing.
    * `memo`
-   * `x_ref_1`
-   * `x_ref_2`
-   * `x_ref_3`
+   * `xRef1`
+   * `xRef2`
+   * `xRef3`
 * `callback(err, data)`: required
    * function will be invoked after purchasing for bundle has been completed.
  
@@ -61,7 +61,7 @@ Example:
 
 ```
 var options = {
-  'bundle_id': ''
+  'bundleId': ''
 };
 
 var callback = function(err, result){
@@ -81,9 +81,9 @@ Calling this method will subtract credits from the balance of a user.
    * `creditAmount`: decimal, required
       * This property is the amount of credit you would like to add to a users account.
    * `memo`
-   * `x_ref_1`
-   * `x_ref_2`
-   * `x_ref_3`
+   * `xRef1`
+   * `xRef2`
+   * `xRef3`
 * `callback(err, data)`: required
    * function will be invoked after subtraction has been completed.
  
@@ -127,9 +127,9 @@ This method returns the history of transactions for the currently logged in user
 
 ### arguments
 * `options`: object
-   * `page_size`: int, required
+   * `pageSize`: int, required
      * Indicates the amount of results to return per call.
-   * `page_index`: int, required
+   * `pageIndex`: int, required
      * Indicates the partition of the pagination to return.
 * `callback(err, data)`: required
    * function will be returned all transactions for current user.
@@ -142,8 +142,8 @@ console.log("callback" + JSON.stringify(result));
 }
 
 var options = {
-  'page_size': 2,
-  'page_index': 3
+  'pageSize': 2,
+  'pageIndex': 3
 }
 
 buildfire.services.credits.getUserTransactions(options, callback);
