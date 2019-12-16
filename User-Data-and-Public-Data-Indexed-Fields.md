@@ -189,7 +189,9 @@ This will return
 
 ## Text Data Index (Text Search)
 
-Developers can store the string content in the text field inside of _buildfire.index object to support text search queries on text content.
+Developers can store the string content in the text field inside of _buildfire.index object to support text search queries on text content, this will help to speed up the retrieving process for the data. 
+
+> **IMPORTANT:** the text index is to speed up search through text but it's not useful for to apply fuzziness or using regex matching which means if you have "Buildfire" as a phrase stored in your text data and you are trying to search for "Bu" this will not return your document because Text index will do the exact match on phrases. 
 
 *  text
 
