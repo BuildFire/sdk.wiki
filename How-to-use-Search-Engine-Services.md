@@ -1,6 +1,8 @@
-### `buildfire.searchEngine`
+### `Buildfire Search Engine`
 
-This is a built in API that allows your control or widget to access search engine services.
+This is a built-in APIs that allows your control or widget to access highly scalable full-text search service. It allows you to store, search big volumes of data quickly and in near real-time.
+
+### **Prerequisites**
 This service requires you to include buildfire/services/searchEngine/searchEngine.js with your plugin.
 
 ### **Methods**
@@ -127,6 +129,23 @@ buildfire.services.searchEngine.delete(deleteData, function (err, response) {
 ```
 
 #### `buildfire.searchEngine.search(options, callback)`
+
+There are many factors affect the search result: 
+
+### Fuzzy query
+
+Returns documents that contain terms similar to the search term, as measured by a Levenshtein edit distance.
+
+An edit distance is the number of one-character changes needed to turn one term into another. These changes can include:
+
+Changing a character (box → fox)
+Removing a character (black → lack)
+Inserting a character (sic → sick)
+Transposing two adjacent characters (act → cat)
+To find similar terms, the fuzzy query creates a set of all possible variations, or expansions, of the search term within a specified edit distance. The query then returns exact matches for each expansion.
+
+The number of edits which allowed in our search APIs is (2).
+
   * options: object
     * `searchText`: string (required), Your search text.
     * `linkedUser`: string (optional), If true this will return all public data and the data added by the current logged user.
@@ -135,7 +154,7 @@ buildfire.services.searchEngine.delete(deleteData, function (err, response) {
     * `preHighlightTag`: string (optional), Use in conjunction with post_tags to define the HTML tags to use for the highlighted text.
     * `postHighlightTag`: string (optional), Use in conjunction with pre_tags to define the HTML tags to use for the highlighted text.
 
-  * `callback(err, data)`: callback function. Data contains the result for your search.
+   * `callback(err, data)`: callback function. Data contains the result for your search.
 
 #### Example:
 
@@ -259,8 +278,8 @@ buildfire.services.searchEngine.feeds.get(getfeeds, function (err, response) {
 #### `buildfire.searchEngine.feeds.delete(options,callback)`
   * options: object
     * `tag`: string (required), A unique key for your data, this is important for categorizing your data. 
-    * `feedId`: string (required), feed id that will be return from **feeds.list method**.
-    * `removeFeedData`: boolean (optional): if true, this will remove all feed data inside the app that's related to this feed.
+    * `feedId`: string (required), feed id that will be returned from **feeds.list method**.
+    * `removeFeedData`: boolean (optional), if true, this will remove all feed data inside the app that's related to this feed.
 
   * `callback(err, data)`: callback function. Data will return true if the feed has been detached.
 #### Delete Feed Example:
