@@ -1,5 +1,5 @@
 ## iBeacon
-iBeacon is a protocol developed by Apple and introduced at the Apple Worldwide Developers Conference in 2013.[1] Various vendors have since made iBeacon-compatible hardware transmitters - typically called beacons - a class of Bluetooth low energy (BLE) devices that broadcast their identifier to nearby portable electronic devices. The technology enables smartphones, tablets and other devices to perform actions when in close proximity to an iBeacon
+iBeacon is a protocol developed by Apple and introduced at the Apple Worldwide Developers Conference in 2013.[1] Various vendors have since made iBeacon-compatible hardware transmitters - typically called beacons - a class of Bluetooth low energy (BLE) devices that broadcast their identifier to nearby portable electronic devices. The technology enables smartphones, tablets, and other devices to perform actions when in close proximity to an iBeacon
 _ref: https://en.wikipedia.org/wiki/IBeacon_
 
 ### `buildfire.services.bluetooth.iBeacon`
@@ -20,30 +20,29 @@ namespace: `buildfire.services.bluetooth.iBeacon`
 
 ### Methods
 * `createBeaconRegion (uuid,identifier,minor,major)` : use this factory method to create a beacon region. Note: if you specify only a `uuid` and not the `major` or `minor` then it will scan all majors and minors
-    * `uuid`: the universally unique id. Beacons are pre set by the manufacturer with a `uuid` some provide an interface to change the `uuid` so beacons may be grouped together and vary based on `major` and `minor`
+    * `uuid`: the universally unique id. Beacons are pre-set by the manufacturer with a `uuid` some provide an interface to change the `uuid` so beacons may be grouped together and vary based on `major` and `minor`
 
-* `startMonitoring function (beaconRegion, callback)` : used to tell the OS to begin listening for this region of beacons. When you enter or exit a region events will trigger such as `onRegionEntered` and `onRegionExited`. The OS will wake up the app in the background if its killed and trigger these events. the app will be alive only for a few seconds.
+* `startMonitoring function (beaconRegion, callback)`: used to tell the OS to begin listening for this region of beacons. When you enter or exit a region events will trigger such as `onRegionEntered` and `onRegionExited`. The OS will wake up the app in the background if it's killed and trigger these events. the app will be alive only for a few seconds.
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback (err, data)`: callback function called when command is completed.
+    * `callback`: callback function called when command is completed.
 
-* `stopMonitoring function (beaconRegion, callback)` : use this method to tell the OS to stop listening for this region of beacons. 
+* `stopMonitoring function (beaconRegion, callback)`: use this method to tell the OS to stop listening for this region of beacons. 
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback (err, data)`: callback function called when command is completed.
+    * `callback`: callback function called when command is completed.
 
-* `startRanging function(beaconRegion, callback)`: begin aggressively ranging near by beacon. This will help you determine the distance of each beacon detected. Updates will trigger the `onRangingUpdate` event.  
+* `startRanging function(beaconRegion, callback)`: begin aggressively ranging nearby beacon. This will help you determine the distance of each beacon detected. Updates will trigger the `onRangingUpdate` event.  
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback (err, data)`: callback function called when command is completed.
+    * `callback`: callback function called when command is completed.
 
-* `stopRanging function(beaconRegion, callback)`: stop ranging beacons in the region provided. Make sure you sonly range when needed since it will drain the battery if you don't.  
+* `stopRanging function(beaconRegion, callback)`: stop ranging beacons in the region provided. Make sure you only range when needed since it will drain the battery if you don't.  
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback (err, data)`: callback function called when command is completed.
+    * `callback`: callback function called when command is completed.
 
 
 
 
 ### Events/Handlers
-* `onRegionEntered: function(err, beaconRegion)`: gets called when entering a new beacon region matching a region you are monitoring
-    * `err`: error object if any detected
+* `onRegionEntered: function(beaconRegion)`: gets called when entering a new beacon region matching a region you are monitoring
     * `beaconRegion` : object containing the region detected
 
 ##### Example
@@ -66,8 +65,7 @@ beaconRegion:
 
 
 
-* `onRegionExited: function(err, beaconRegion)`: gets called when exiting a new beacon region thats being monitored.
-    * `err`: error object if any detected
+* `onRegionExited: function(beaconRegion)`: gets called when exiting a new beacon region that's being monitored.
     * `beaconRegion` : object containing the region detected
 
 ##### Example
@@ -88,8 +86,7 @@ beaconRegion:
 ***
 
 
-* `onRangingUpdate: function(err, beaconRegion)`: gets called when an update on beacon region is detected.
-    * `err`: error object if any detected
+* `onRangingUpdate: function(beaconRegion)`: gets called when an update on beacon region is detected.
     * `beaconRegion` : object containing the region detected and an array of beacons detected in that region
 ##### Example
 ````
@@ -114,8 +111,8 @@ beaconRegion:
 ***
 
 ### Notes: 
-* because this only works on a mobile device. iBeacons only work on the widget side of your plugins
-* There is a limit from the OS on how many `uuid`'s you can monitor. However, you can have thousands of `major` and `minor` ranges
+* Since this only works on a mobile device, iBeacons will only function on the widget side of your plugins
+* There is a limit from the OS on how many `UUID`s you can monitor. However, you can have thousands of `major` and `minor` ranges
 * Monitoring a beacon region will trigger events even if your app is killed (unlike ranging). The app will wake up in the background and only live for a few seconds before its killed again
-* Since Monitoring is always scanning, it does this very passively. For example it will check only every few seconds (will vary) to see if you have entered a region. It will wait 30 seconds (or so) outside a region to be sure you have left before triggering the exited event 
+* Since Monitoring is always scanning, it does this very passively. For example, it will check only every few seconds (will vary) to see if you have entered a region. It will wait 30 seconds (or so) outside a region to be sure you have left before triggering the exited event 
 
