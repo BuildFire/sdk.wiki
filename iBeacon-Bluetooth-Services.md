@@ -24,19 +24,19 @@ namespace: `buildfire.services.bluetooth.iBeacon`
 
 * `startMonitoring function (beaconRegion, callback)`: used to tell the OS to begin listening for this region of beacons. When you enter or exit a region events will trigger such as `onRegionEntered` and `onRegionExited`. The OS will wake up the app in the background if it's killed and trigger these events. the app will be alive only for a few seconds.
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback`: callback function called when command is completed.
+    * `callback(error)`: callback function called when command is completed.
 
 * `stopMonitoring function (beaconRegion, callback)`: use this method to tell the OS to stop listening for this region of beacons. 
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback`: callback function called when command is completed.
+    * `callback(error)`: callback function called when command is completed.
 
 * `startRanging function(beaconRegion, callback)`: begin aggressively ranging nearby beacon. This will help you determine the distance of each beacon detected. Updates will trigger the `onRangingUpdate` event.  
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback`: callback function called when command is completed.
+    * `callback(error)`: callback function called when command is completed.
 
 * `stopRanging function(beaconRegion, callback)`: stop ranging beacons in the region provided. Make sure you only range when needed since it will drain the battery if you don't.  
     * `beaconRegion`: beacon region created by `createBeaconRegion`
-    * `callback`: callback function called when command is completed.
+    * `callback(error)`: callback function called when command is completed.
 
 
 
