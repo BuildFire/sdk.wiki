@@ -19,7 +19,7 @@ This method will show up the browse dialog in order to be used by the app user t
 
 ### arguments
 * `options` : object
-   * `allowMultipleFileUpload`: boolean
+   * `allowMultipleFilesUpload`: boolean
       * This property will give the plugin developers the functionality for allowing the users to select multiple files or single file.
 
 * `filter`: array of file content types
