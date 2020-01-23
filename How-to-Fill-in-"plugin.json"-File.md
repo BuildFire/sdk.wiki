@@ -136,9 +136,6 @@ _example_ 2:
 * `media` (**not required**): allow you to provide screenshots and video that showcase your plugin feature and 
 functionality on the control panel market place, you can help your plugin attract new users, in case `media` is not provided in the config file **the `image.png` in the `resources` folder will be used to showcase your plugin** in the marketplace.
 
-
-
-
     * Media will be array of objects and **can't be empty** and each object should have two properties : 
         * `type` :
             * `image-resource` : indicates that media is an image and it's located inside the resources 
@@ -148,26 +145,31 @@ functionality on the control panel market place, you can help your plugin attrac
                external URL.
         * `path`: the path for the resource inside the resources folder or the URL for the external resource.  
 
+  > _IMPORTANT:_ `youtube-video` && `image` types will be fetched from external URL and no need to be stored in the resources folder but for `image-resource` the image should be exists in the resources folder, otherwise you get an error while trying to upload the plugin through the developer portal.
 
-> **IMPORTANT:** `youtube-video` && `image` types will be fetched from external URL and no need to be stored in the resources folder but for `image-resource` the image should be exists in the resources folder, otherwise you get an error while trying to upload the plugin through the developer portal.
 
-***
    _example_ : 
 
-``` 
-"media" : [
-  {"type" : "image-resource" , "path" : "promo.gif"},
-  {"type" : "image" , "path" : "https://buildfire.com/wp-content/uploads/2018/11/app-builder@2x.jpg"},
-  {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/Y_MjvCy8Ugo" }] 
-
-```
-
+   ``` 
+   "media" : [
+     {"type" : "image-resource" , "path" : "promo.gif"},
+     {"type" : "image" , "path" : "https://buildfire.com/wp-content/uploads/2018/11/app-builder@2x.jpg"},
+     {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/Y_MjvCy8Ugo" }]
+   ```
 
 * `keywords` (**not required / max 255 characters**): hidden keywords which will be used to filter out your plugin in the marketplace when the app owner search for plugins, this will increase your plugin discoverability in the marketplace.
 
    _example_ : 
 
    ` "keywords" : "social,twitter,tweets " `
+
+* `requireLogin` (**not required**): this element will be used to force the user to login before the app load the widget.
+
+   _example_ : 
+
+   ` "requireLogin" : true `
+   * _Note_ : The element will be available after open the feature in Control Panel and after publish.
+
 ## Here is a full example for plugin.json file : 
 
 	{
@@ -193,6 +195,7 @@ functionality on the control panel market place, you can help your plugin attrac
       "media": [{"type" : "image-resource" , "path" : "promo.gif"},
                 {"type" : "image" , "path" : "https://buildfire.com/wp-content/uploads/2018/11/app-builder@2x.jpg"},
                 {"type" : "youtube-video" , "path" : "https://www.youtube.com/embed/Y_MjvCy8Ugo" }],
-           "keywords" : "events,scheduling"
+           "keywords" : "events,scheduling",
+           "requireLogin" : true
 	}
        
