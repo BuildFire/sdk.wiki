@@ -70,15 +70,46 @@ This builtin dialog helps the user upload, reuse and manage his images. To open 
 
 ***
 
+## Options
+The following methods allow for resizing and cropping images. The available options are:
+#### `size`:
+Two types of sizes are available, fixed and responsive. Responsive sizes will detect the screen width and provide the correct size. For example, `half-width` will calculate image width to fill half the screen, regardless of device size.
+* Fixed
+    * `xxs`: 32px,
+    * `xs`: 64px,
+    * `s`: 128px,
+    * `m`: 200px,
+    * `l`: 304px,
+    * `xl`: 416px,
+    * `xxl`: 600px,
+    * `720`: 720px,
+    * `1080`: 1080px,
+    * `1440`: 1440px
+* Responsive:
+    * `full-width`,
+    * `half-width`,
+    * `third-width`,
+    * `quarter-width`,
+    * `fifth-width`,
+    * `sixth-width`
+#### `aspect`:
+Aspect will calculate the image height based on the size passed.
+* '1:1',
+* '4:3',
+* '16:9',
+* '9:16',
+* '2.39:1',
+> IMPORTANT! `aspect` and `size` must be used together. Both are required!
 ### `buildfire.imageLib.resizeImage(url, options);` (CDN mode)
 Because users may upload large high resolution images to the image server, it may be necessary to resize the image before downloading it to the client to increase performance of your plugin. This method allows you to pass it the url of the image with options to resize it do download a smaller, properly sized image.
 
 *arguments*
 * `url` this is a url of any standard image given from the image lib or any other accessible source
 * `options`
-    * `width` int or 'full',optional, specifies the width to resize the image to. If 'full' will calculate 100% of device
-    * `height` int or 'full',optional, specifies the height to resize the image to. If 'full' will calculate 100% of device
+    * `size` string, required. Defines the width of the image. See above for available options.
+    * `aspect` string, required. Calculates the height if the image based on the size selected. See above for available options.
     * `disablePixelRation` bool,optional default `false`, disables the multiplier of the screens pixel ration to account for things like retina display
+
 
 *result*
 
@@ -86,15 +117,18 @@ returns a new url referencing the new resized image source
 
 *example*
 ```
-var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', {width:400});
+// Responsive half width image, 16:9 aspect ratio
+var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', { size:'half-width', aspect: '16:9' });
 ```
 
 ```
-var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', {width:400,height:500});
+// Fixed icon, square aspect ratio
+var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', { size: 'xs', aspect:'1:1' });
 ```
 
 ```
-var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', {height:500});
+// Responsive icon, square aspect ratio
+var newUrl = buildfire.imageLib.resizeImage('https://www.google.com/images/srpr/logo11w.png', { size: 'sizth-width', aspect: '1:1' });
 ```
 
 
@@ -106,8 +140,8 @@ Because users may upload large high resolution images to the image server, it ma
 *arguments*
 * `url` this is a url of any standard image given from the image lib or any other accessible source
 * `options`
-    * `width` int, specifies the width to crop the image to
-    * `height` int,specifies the height to crop the image to
+    * `size` string, required. Defines the width of the image. See above for available sizes.
+    * `aspect` string, required. Calculates the height if the image based on the size selected. See above for available aspects.
     * `disablePixelRation` bool,optional default `false`, disables the multiplier of the screens pixel ration to account for things like retina display
 
 *result*
@@ -116,8 +150,23 @@ returns a new url referencing the new cropped image source
 
 *example*
 ```
-var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', {width:400,height:400});
+// Responsive half width image, 16:9 aspect ratio
+var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', { size:'half-width', aspect: '16:9' });
 ```
+
+```
+// Fixed icon, square aspect ratio
+var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', { size: 'xs', aspect:'1:1' });
+```
+
+```
+// Responsive icon, square aspect ratio
+var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/logo11w.png', { size: 'sizth-width', aspect: '1:1' });
+```
+### Additional options (DEPRICATED)
+* `width` int or 'full', optional. specifies the width to resize the image to. If 'full' will calculate 100% of device
+* `height` int or 'full', optional. specifies the height to resize the image to. If 'full' will calculate 100% of device
+> IMPORTANT! `size` and `aspect` will override these options.
 
 ***
 
