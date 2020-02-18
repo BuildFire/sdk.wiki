@@ -35,10 +35,18 @@ Here is a list of the available Meta Tags and the functionality for each :
 
  ***
 
-* **disableExternalLinkOverride** : by adding this meta tags all the anchor elements in your page will not be opened through InAppBrowser plugin instead it will allow the anchor element to be open in the standard cordova webview . for more information about InAppBrowser plugin please check https://github.com/apache/cordova-plugin-inappbrowser.
+* **disableExternalLinkOverride** : by adding this meta tag all the anchor elements in your page will not be opened through InAppBrowser plugin instead it will allow the anchor element to be open in the standard cordova webview . for more information about InAppBrowser plugin please check https://github.com/apache/cordova-plugin-inappbrowser.
 
 ```html
  <meta name="buildfire" content="disableExternalLinkOverride"> 
+ ```
+
+ ***
+
+* **enableMDTheme** : by adding this meta tag default app theme styles will be disabled (disableTheme & disableBootstrap) and material design theming styles will be injected instead. for more info please refer to [MD Theme Wiki]
+
+```html
+ <meta name="buildfire" content="enableMDTheme"> 
  ```
 
  ***
@@ -49,7 +57,7 @@ Here is a list of the available Meta Tags and the functionality for each :
 **If you need to use a combination of BuildFire meta tags** you have to do it like the following and not adding multiple BuildFire meta tags to your page : 
 
 ```html
- <meta name="buildfire" content="disableTheme,disableFastClick"> html
+ <meta name="buildfire" content="disableTheme,disableFastClick">
  ```
 
 
