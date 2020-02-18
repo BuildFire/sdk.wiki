@@ -18,6 +18,7 @@ A new namespace becomes available `buildfire.services.camera`. This represents a
     * `quality` : number (Default 50). Quality of the saved image, expressed as a range of 0-100, where 100 is typically full resolution with no loss from file compression.
     * `destinationType` : number (Default 1). Choose the format of the return value. "0 for Data_URL, 1 for FILE_URI".
     * `sourceType` : number (Default 1). Set the source of the picture. "0 for PHOTOLIBRARY, 1 for CAMERA and 2 for SAVEDPHOTOALBUM".
+    * `upload`: boolean. Allows automatic upload of the captured image to [pubilcFilesAPI](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK). The callback will return a url to the uploaded image. Setting this option to true will ignore `destinationType`.
 
 * `callback`: callback function that provides the image data or err incase there is an error
 
