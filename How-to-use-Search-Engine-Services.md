@@ -17,6 +17,8 @@ This service requires you to include buildfire/services/searchEngine/searchEngin
     * `imageUrl`: image url (optional), this will be searchable by our search engine.
     * `data`: object (optional), you can add whatever you want here, this won't be searchable by our search engine.
 
+> Important: `options.data` will be passed back to the plugin when deeplinking!
+
   * `callback(err, result)`: callback function. result contains an id property, which is the id of the newly saved data.
 
 #### Example:
