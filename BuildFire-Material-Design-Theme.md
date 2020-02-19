@@ -43,3 +43,6 @@ You can reference Material Design JS and CSS files instead of having to include 
 `<link href="../../../styles/materialDesign/material-components-web@4.0.0.min.css" rel="stylesheet">`
 
 `<script src="../../../scripts/materialDesign/material-components-web@4.0.0.min.js" type="text/javascript"></script>`
+
+## Sample Plugin
+You can find a sample buildfire plugin at https://github.com/BuildFire/simpleBuildFireJSExamples/tree/master/exampleMaterialDesignPlugin
