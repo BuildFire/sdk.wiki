@@ -26,7 +26,7 @@ buildfire.messaging.onReceivedMessage = function(message){
 
 ***
 
-# `buildfire.messaging.sendMessageToWidget(message)`
+### `buildfire.messaging.sendMessageToWidget(message)`
 this method allows you to send a message from the control to the widget.
 
 *arguments*
@@ -50,7 +50,7 @@ buildfire.messaging.onReceivedMessage = function(message){
 
 ***
 
-# `buildfire.messaging.onReceivedMessage(message)`
+### `buildfire.messaging.onReceivedMessage(message)`
 override this call back function to listen in on any incoming messages
 
 *arguments*
@@ -74,7 +74,7 @@ buildfire.messaging.onReceivedMessage = function(message){
 
 
 
-# `buildfire.messaging.sendMessageToService(message)`
+###  `buildfire.messaging.sendMessageToService(message)`
 *arguments*
 * `message` : may be a simple data type or an object. Will be sent from the widget ONLY, to the service and will trigger the callback function `buildfire.messaging.onReceivedMessage(message)` 
 
