@@ -71,3 +71,14 @@ buildfire.messaging.onReceivedMessage = function(message){
     }
 }
 ```
+
+
+
+# `buildfire.messaging.sendMessageToService(message)`
+*arguments*
+* `message` : may be a simple data type or an object. Will be sent from the widget ONLY, to the service and will trigger the callback function `buildfire.messaging.onReceivedMessage(message)` 
+
+```
+buildfire.messaging.sendMessageToService(data);
+```
+
