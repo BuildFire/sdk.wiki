@@ -72,7 +72,7 @@ buildfire.messaging.onReceivedMessage = function(message){
 }
 ```
 
-
+***
 
 ###  `buildfire.messaging.sendMessageToService(message)`
 *arguments*
