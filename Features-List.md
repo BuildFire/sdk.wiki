@@ -22,7 +22,7 @@ This feature will allow Background Audio.
 This feature will allow for Geo functionality.
    ` "features" : [{"name" : "Geo"}]  `
 
-###`BackgroundMode`
+### `BackgroundMode`
 This feature will allow the app to function while the background or if the phone is locked.
    ` "features" : [{"name" : "BackgroundMode"}]  `
 
