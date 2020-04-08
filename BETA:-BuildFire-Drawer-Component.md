@@ -15,11 +15,11 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
     * String, optional
     * This can be text or stringified HTML
     * Renders as a header for the drawer
-  * `richContent`
+  * `content`
     * String, optional.
     * This can be text or stringified HTML
     * Renders as the body of the drawer
-    * If `richContent` is passed, overrides any `listItems` or `tabs`
+    * If `content` is passed, overrides any `listItems` or `tabs`
   * `listItems`
     * Array, optional
     * Renders as the body of the drawer
@@ -27,7 +27,7 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
   * `tabs`
     * Array, optional
     * Renders as the body of the drawer
-    * Supports both `richContent` and `listItems`
+    * Supports both `content` and `listItems`
  
 #### How to use `listItems`
 `listItems` is an array of actions presented to the user. Each item has the following structure:
@@ -45,5 +45,5 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
 When an action is clicked, its data is passed to the callback.
 
 #### How to use `tabs`
-`tabs` is an array of tab data used to render multiple tabs in the drawer. Tabs can either be `richContent` or `listItems`. Both options act identically to their counterparts above. 
+`tabs` is an array of tab data used to render multiple tabs in the drawer. Tabs can either be `content` or `listItems`. Both options act identically to their counterparts above. 
 
