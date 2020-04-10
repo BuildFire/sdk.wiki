@@ -4,6 +4,13 @@ The `toast` component provides brief, contextual messages about app processes at
 
 > **This component only functions on the widget!**
 
+## Requirements
+The following must be included in the `index.html` file of the widget or service.
+```html
+  <script src="../../../scripts/buildfire.min.js"></script>
+  <script src="../../../scripts/buildfire/components/toast/toast.js"></script>
+```
+
 ## `showToastMessage(options, callback)`
 This method is used to show a toast message. The toast will automatically close after a short time.
 
