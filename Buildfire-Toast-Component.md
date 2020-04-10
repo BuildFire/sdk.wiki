@@ -4,7 +4,7 @@ The `toast` component provides brief, contextual messages about app processes at
 
 > **This component only functions on the widget!**
 
-## `buildfire.components.toast.showToastMessage(options, callback)`
+## `showToastMessage(options, callback)`
 This method is used to show a toast message. The toast will automatically close after a short time.
 
 ### `options`
@@ -13,7 +13,8 @@ The `options` object can contain the following:
 * `text`: String, required. This renders as the message of the toast
 * `action`: Object, optional
   * `title`: Renders as the action button text.
-  * See [How to use action items](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items)
+  * `action` can contain any optional data to be handled when that action button is clicked.
+  * See [How to use action items](https://github.com/BuildFire/sdk/wiki/How-to-use-action-Items) for action item support
   * When the action is clicked, the action is returned in the callback.
 * `hideDismiss`: Boolean, optional. If `true`, the dismiss button is hidden from the modal.
 
@@ -23,7 +24,29 @@ The `callback` function is executed when the user takes an action, or an error o
 * `error`: Any errors that occur
 * `result`: The action passed to `options.action` is returned if the user clicks the action button
 
-## `buildfire.components.toast.closeToastMessage(options, callback)`
+### Example
+
+```javascript
+const options = {
+  text: 'User added to Favorites'
+  action: {
+    text: 'View Profile'
+    userId: 'fb942c43e9'
+  }
+};
+
+const callback = (error, result) => {
+  if (error) throw error;
+
+  if (result.userId) {
+    buildfire.auth.openProfile(userId);
+  }
+};
+
+buildfire.components.toast.showToastMessage(options, callback);
+```
+
+## `closeToastMessage(options, callback)`
 This method is used to close toast message. The toast will close itself after a short time, or if `options.force` is passed it will close immediately.
 
 ### `options`
