@@ -24,7 +24,7 @@ The following must be included in the `index.html` file of the widget or service
 Before assigning behavior or loading items, the component must be initialized.
 Be sure to include a target container with a unique ID. This ID is passed to the listView constructor.
 
-See (examples)[]
+See [examples](https://github.com/BuildFire/sdk/wiki/BuildFire-ListView-Component#examples)
 ### Options
 The following options are available:
 * `enableAddButton`: If true, A floating add button is rendered.
@@ -33,12 +33,12 @@ The following options are available:
 The following methods are available:
 
 ### `loadListViewItems(items)`
-Takes in an array of items, and loads them into the list view. See (item structure)[].
+Takes in an array of items, and loads them into the list view. See [item structure](https://github.com/BuildFire/sdk/wiki/BuildFire-ListView-Component#item-structure).
 This method **replaces all existing items**
 
 
 ### `addItem(item)`
-Appends a single item to the List View. See (item structure)[].
+Appends a single item to the List View. See [item structure](https://github.com/BuildFire/sdk/wiki/BuildFire-ListView-Component#item-structure).
 
 ## Handlers
 The following event handlers can be assigned:
