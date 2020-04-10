@@ -78,7 +78,7 @@ buildfire.input.showTextDialog(steps, callback);
 ## List Dialog
 
 ```
-buildfire.input.showTextDialog(options, callback)
+buildfire.input.showListDialog(options, callback)
 ```
 
 **Options** _Object | [Object]_
