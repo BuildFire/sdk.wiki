@@ -2,6 +2,8 @@
 
 The `toast` component provides brief, contextual messages about app processes at the bottom of the screen. Each toast message contains a message and an optional action.
 
+> **This component only functions on the widget!**
+
 ## `buildfire.components.toast.showToastMessage(options, callback)`
 This method is used to show a toast message. The toast will automatically close after a short time.
 
