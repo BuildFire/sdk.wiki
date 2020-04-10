@@ -30,7 +30,7 @@ The `callback` function is executed when the user takes an action, or an error o
 const options = {
   text: 'User added to Favorites'
   action: {
-    text: 'View Profile'
+    text: 'Undo'
     userId: 'fb942c43e9'
   }
 };
@@ -39,7 +39,7 @@ const callback = (error, result) => {
   if (error) throw error;
 
   if (result.userId) {
-    buildfire.auth.openProfile(userId);
+    Favorites.remove(userId);
   }
 };
 
