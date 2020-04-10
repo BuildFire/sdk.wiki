@@ -1,6 +1,6 @@
 # Input API
 
-The Input API is a framework that allows your plugin to show a full-size view with multiple inputs to get user input data.
+The Input API is a framework that allows your plugin to show a full-size view with multiple inputs to get user input data. The Input API only functions in the widget.
 
 ![Example](https://i.imgur.com/wzz9jj0.png)
 
