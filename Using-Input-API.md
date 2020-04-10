@@ -4,7 +4,7 @@ The Input API is a framework that allows your plugin to show a full-size view wi
 
 ![Example](https://i.imgur.com/wzz9jj0.png)
 
-## Usage
+## Text Dialog
 
 ```
 buildfire.input.showTextDialog(options, callback)
@@ -73,4 +73,40 @@ Some times you want the user to enter multiple things in order. To do this you c
 const steps = [options1, options2, options3];
 
 buildfire.input.showTextDialog(steps, callback);
+```
+
+## List Dialog
+
+```
+buildfire.input.showTextDialog(options, callback)
+```
+
+**Options** _Object | [Object]_
+
+* `title` -  String. Will render as the dialog's title.
+* `multiSelect` - Boolean. If true, the dialog allows multiple selections and the options render as checkboxes.
+* `listItems` - Array. List of options to present to the user.
+  * `text` - String. Title of the option.
+  * `value` - String. Value of the option.
+* `cancelButton` - Object
+  * `text` - String. This appears as the text in the button. Defaults to `Cancel`
+  * `value` - String. This is the value attributed to the button. Defaults to `cancel`
+* `confirmButton` - Object
+  * `text` - String. This appears as the text in the button. Defaults to `Ok`
+  * `value` - String. This is the value attributed to the button. Defaults to `ok`
+
+**Callback** _Function_
+
+`(error, result) => {...}`
+
+* `err` - If the options are invalid you will receive an error
+* `data` - An object with the `selected[]` and a `cancelled` property that can be true/false. If the input dialog was cancelled, the selected array will still contain the user's selections.
+
+```
+data = {
+	cancelled: false,
+	selected: [
+		{ value: "..." }
+	]
+}
 ```
