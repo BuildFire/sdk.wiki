@@ -46,4 +46,61 @@ When an action is clicked, its data is passed to the callback.
 
 #### How to use `tabs`
 `tabs` is an array of tab data used to render multiple tabs in the drawer. Tabs can either be `content` or `listItems`. Both options act identically to their counterparts above. 
+* tab
+  * `header`
+    * String, required.
+    * Appears as the tab header
+  * `content`
+    * String, optional.
+    * Rich content to render in the tab
+ * `listItems`
+   * Array, optional.
+   * List of actions (see above)
+
+### `callback(error, result)`
+
+* `error`
+  * Returns any errors that occur
+* `result`
+  * `id`
+    * Boolean. Returns id of the listItem selected.
+
+### Example
+
+```javascript
+const options = {
+  header: `
+    <div class="avatar">
+      <img src="${imageUrl}" onerror="this.src=window._appRoot+'media/avatar.png'" />
+    </div>
+  `,
+  tabs: [{
+    text: `<span class="glyphicon glyphicon-user"></span>`,
+    listItems: [{
+      id: 'profile',
+      icon: 'glyphicon glyphicon-circle-arrow-right',
+      text: 'Open Profile',
+    },
+    {
+      id: 'delete',
+      icon: 'glyphicon glyphicon-remove-circle',
+      text: 'delete`,
+    }]
+  },
+  {
+    text: `<span class="glyphicon glyphicon-tags"></span>`
+    content: `<div>Rich HTML here</div>`
+  }]
+};
+
+const callback = (error, result) => {
+  if (error) return console.error(error);
+
+  switch (result.id) {
+    //...
+  }
+};
+
+buildfire.components.drawer.openBottomDrawer(options, callback);
+```
 
