@@ -1,7 +1,7 @@
 # Overview
 Users search dialog accessible via the plugin SDK from the control side of the plugin which allows plugin developers to show user search dialog through the control side to allow the app owner to select users and then do some operation on these users.
 
-### **`buildfire.auth.showUsersSeachDialog({},(error, users)=>{ });`**
+### **`buildfire.auth.showUsersSearchDialog({},(error, users)=>{ });`**
 
 This builtin dialog helps you, to show a dialog in order to be used to select users.
 
@@ -9,7 +9,7 @@ This builtin dialog helps you, to show a dialog in order to be used to select us
 * `options` : object
       * This property will give the plugin developers the functionality for allowing changing users' search dialog options (to be extended later).
 
-* `callback(errors,results)` required : function will be invoked after the plugin users select the users and close the search dialog.
+* `callback(errors, results)` required : function will be invoked after the plugin users select the users and close the search dialog.
 
     * `results`: object
         * users (Array of users)
