@@ -1,9 +1,5 @@
 # Overview
-Users search dialog accessible via the plugin SDK from the controller side of the plugin which allows plugin developers to show user search dialog through the control side to allow the app owner to select users and then do some operation on these users.
-
-
-# SDK Changes
-
+Users search dialog accessible via the plugin SDK from the control side of the plugin which allows plugin developers to show user search dialog through the control side to allow the app owner to select users and then do some operation on these users.
 
 ### **`buildfire.auth.showUsersSeachDialog({},(error, users)=>{ });`**
 
@@ -18,7 +14,6 @@ This builtin dialog helps you, to show a dialog in order to be used to select us
     * `results`: object
         * users (Array of users)
         * userIds (Array of user ids)
-        
 
  
 ```
