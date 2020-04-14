@@ -4,6 +4,7 @@ Users search dialog accessible via the plugin SDK from the control side of the p
 ### **`buildfire.auth.showUsersSearchDialog({},(error, users)=>{ });`**
 
 This builtin dialog helps you, to show a dialog in order to be used to select users.
+> You can use this in the **Control Side** only.
 
 ### arguments
 * `options` : object
