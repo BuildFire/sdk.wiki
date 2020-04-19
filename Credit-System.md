@@ -156,8 +156,10 @@ This method transfer credits from current loggedIn user to another user.
 
 ### arguments
 * `options`: object
-   * `receiverUserToken`: string, required
+   * `receiverUserToken`: string, required if (receiverUserEmail) not specified
      * The user Id for the receiver user.
+   * `receiverUserEmail`: string, required if (receiverUserToken) not specified
+     * The user Email for the receiver user.
    * `creditAmount`: int, required
      * The amount that the current loggedIn user wants to transfer.
 * `callback(err, data)`: required
