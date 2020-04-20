@@ -5,7 +5,7 @@ The `drawer` component provides a contextual modal that slides up from the botto
 This component supports multiple tabs, which can be populated with either fully custom markup, or a list of actions.
 
 # How to use the Drawer Component
-The `drawer` component supports the following method.
+The `drawer` component supports the following methods.
 
 ## Requirements
 This component only works on the widget. Include the following in the `index.html`:
@@ -17,7 +17,7 @@ This component only works on the widget. Include the following in the `index.htm
 ## `openBottomDrawer(options, callback)`
 This method takes an `options` object and builds the drawer UI. The `callback` will be executed with information on actions taken by the user.
 
-### `options`
+#### `options`
   * `header`
     * String, optional
     * This can be text or stringified HTML
@@ -26,7 +26,6 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
     * String, optional.
     * This can be text or stringified HTML
     * Renders as the body of the drawer
-    * If `content` is passed, overrides any `listItems` or `tabs`
   * `listItems`
     * Array, optional
     * Renders as the body of the drawer
@@ -35,8 +34,69 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
     * Array, optional
     * Renders as the body of the drawer
     * Supports both `content` and `listItems`
+
+#### `callback(error, result)`
+
+* `error`
+  * Returns any errors that occur
+* `result`
+  * `id`
+    * Boolean. Returns id of the listItem selected.
+
+## `openBottomListDrawer(options, callback)`
+This method takes an `options` object and builds the drawer UI. Only supports `header`, `content`, and `listItems`.  The `callback` will be executed with information on actions taken by the user.
+
+#### `options`
+  * `header`
+    * String, optional
+    * This can be text or stringified HTML
+    * Renders as a header for the drawer
+  * `content`
+    * String, optional.
+    * This can be text or stringified HTML
+    * Renders as the body of the drawer
+  * `listItems`
+    * Array, optional
+    * Renders as the body of the drawer
+    * When an item is clicked, the callback executes with that item's data
+
+#### `callback(error, result)`
+
+* `error`
+  * Returns any errors that occur
+* `result`
+  * `id`
+    * Boolean. Returns id of the listItem selected.
+
+## `openBottomTabDrawer(options, callback)`
+This method takes an `options` object and builds the drawer UI. Only supports `header`, `content`, and `tabs`. The `callback` will be executed with information on actions taken by the user.
+
+#### `options`
+  * `header`
+    * String, optional
+    * This can be text or stringified HTML
+    * Renders as a header for the drawer
+  * `content`
+    * String, optional.
+    * This can be text or stringified HTML
+    * Renders as the body of the drawer
+  * `tabs`
+    * Array, optional
+    * Renders as the body of the drawer
+    * Supports both `content` and `listItems`
+
+#### `callback(error, result)`
+
+* `error`
+  * Returns any errors that occur
+* `result`
+  * `id`
+    * Boolean. Returns id of the listItem selected.
+
+## `closeDrawer(callback)`
+This method closes the drawer UI. The `callback` will be executed when the drawer closes.
  
-#### How to use `listItems`
+## How to use `listItems`
 `listItems` is an array of actions presented to the user. Each item has the following structure:
 * `item`
   * `id`
@@ -51,7 +111,7 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
 
 When an action is clicked, its data is passed to the callback.
 
-#### How to use `tabs`
+## How to use `tabs`
 `tabs` is an array of tab data used to render multiple tabs in the drawer. Tabs can either be `content` or `listItems`. Both options act identically to their counterparts above. 
 * tab
   * `header`
@@ -63,14 +123,6 @@ When an action is clicked, its data is passed to the callback.
  * `listItems`
    * Array, optional.
    * List of actions (see above)
-
-### `callback(error, result)`
-
-* `error`
-  * Returns any errors that occur
-* `result`
-  * `id`
-    * Boolean. Returns id of the listItem selected.
 
 ### Example
 
