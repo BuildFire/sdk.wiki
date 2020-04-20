@@ -7,6 +7,13 @@ This component supports multiple tabs, which can be populated with either fully 
 # How to use the Drawer Component
 The `drawer` component supports the following method.
 
+## Requirements
+This component only works on the widget. Include the following in the `index.html`:
+
+```html
+	<script src="../../../scripts/buildfire/components/drawer/drawer.js"></script>
+```
+
 ## `openBottomDrawer(options, callback)`
 This method takes an `options` object and builds the drawer UI. The `callback` will be executed with information on actions taken by the user.
 
