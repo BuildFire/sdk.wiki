@@ -30,10 +30,12 @@ This method takes an `options` object and builds the drawer UI. The `callback` w
     * Array, optional
     * Renders as the body of the drawer
     * When an item is clicked, the callback executes with that item's data
+    * See [How to Use List Items](https://github.com/BuildFire/sdk/wiki/BuildFire-Drawer-Component#how-to-use-listitems)
   * `tabs`
     * Array, optional
     * Renders as the body of the drawer
     * Supports both `content` and `listItems`
+    * See [How to Use Tabs](https://github.com/BuildFire/sdk/wiki/BuildFire-Drawer-Component#how-to-use-tabs)
 
 #### `callback(error, result)`
 
@@ -59,6 +61,7 @@ This method takes an `options` object and builds the drawer UI. Only supports `h
     * Array, optional
     * Renders as the body of the drawer
     * When an item is clicked, the callback executes with that item's data
+    * See [How to Use List Items](https://github.com/BuildFire/sdk/wiki/BuildFire-Drawer-Component#how-to-use-listitems)
 
 #### `callback(error, result)`
 
@@ -84,6 +87,7 @@ This method takes an `options` object and builds the drawer UI. Only supports `h
     * Array, optional
     * Renders as the body of the drawer
     * Supports both `content` and `listItems`
+    * See [How to Use Tabs](https://github.com/BuildFire/sdk/wiki/BuildFire-Drawer-Component#how-to-use-tabs)
 
 #### `callback(error, result)`
 
