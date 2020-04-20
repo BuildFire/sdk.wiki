@@ -11,7 +11,7 @@ The `drawer` component supports the following method.
 This component only works on the widget. Include the following in the `index.html`:
 
 ```html
-	<script src="../../../scripts/buildfire/components/drawer/drawer.js"></script>
+<script src="../../../scripts/buildfire/components/drawer/drawer.js"></script>
 ```
 
 ## `openBottomDrawer(options, callback)`
