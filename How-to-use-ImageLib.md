@@ -98,6 +98,8 @@ Aspect will calculate the image height based on the size passed.
 * '4:3',
 * '16:9',
 * '9:16',
+* '11:5',
+* '4:1',
 * '2.39:1',
 > IMPORTANT! `aspect` and `size` must be used together. Both are required!
 ### `buildfire.imageLib.resizeImage(url, options);` (CDN mode)
