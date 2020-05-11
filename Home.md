@@ -21,8 +21,8 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 * [How to submit your Plugin](https://github.com/BuildFire/sdk/wiki/How-to-submit-your-plugin)
 * How to test your Plugin an emulator
      
-<a href="https://s3-us-west-2.amazonaws.com/pluginserver.prod/enterprise/BFPreviewer/index.html"><img src="http://dev.buildfire.com/images/devportal/ios.jpg" width="100px" /></a> 
-     <a href="https://play.google.com/store/apps/details?id=com.buildfire.previewer&hl=en"><img src="https://dev.buildfire.com/images/devportal/android.jpg" width="100px" /></a>
+<a target="_blank" href="https://s3-us-west-2.amazonaws.com/pluginserver.prod/enterprise/BFPreviewer/index.html"><img src="http://dev.buildfire.com/images/devportal/ios.jpg" width="100px" /></a> 
+     <a target="_blank" href="https://play.google.com/store/apps/details?id=com.buildfire.previewer&hl=en"><img src="https://dev.buildfire.com/images/devportal/android.jpg" width="100px" /></a>
 
 * [How to issue a private license](https://github.com/BuildFire/sdk/wiki/How-to-issue-a-private-license)
 
