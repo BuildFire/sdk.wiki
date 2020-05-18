@@ -14,6 +14,9 @@ Developers can import any of their favorite client-side JS __frameworks like, bu
 
 ## Topics
 ### <a href="https://www.youtube.com/playlist?list=PLnq_waykAGlgsERwxHmGNokE6WIeVeH0I" target="_blank">Tutorials</a>
+
+### [iOS Limitations](https://github.com/BuildFire/sdk/wiki/iOS-Limitations)
+
 ### [Getting Started](https://github.com/BuildFire/sdk/wiki/Getting-Started)
 * [How to setup your dev environment](https://github.com/BuildFire/sdk/wiki/How-to-setup-your-development-environment)
 * [How to create a Plugin](https://github.com/BuildFire/sdk/wiki/How-to-create-a-Plugin)
