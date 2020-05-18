@@ -1,4 +1,4 @@
-## iOS 13 & WKWebView
+## iOS
 As upgrading to iOS 13 and migrating to [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) from UIWebViews  brings security and performance enhancements it has the limitations below that needs to be addressed in buildfire plugins:
 
 ### LocalStorage
@@ -16,3 +16,9 @@ If the storage required by the plugin instance is small local storage can be use
 
 ### WebSQL
 Web SQL is no longer supported in iOS and throws `Web SQL is deprecated` error when used. We recommend using alternatives explained in indexedDB section.
+
+## Android
+
+### LocalStorage
+See https://github.com/BuildFire/sdk/wiki/LocalStorage
+
