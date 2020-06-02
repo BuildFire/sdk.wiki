@@ -13,6 +13,8 @@ This builtin dialog helps you, to show a dialog in order to be used to select ta
 * `callback(errors, result)`: function will be invoked after the control panel user selects the tags.
 
     * `result`: (Array of objects)
+
+
                 [
                     {
                       "id": "123123123",
