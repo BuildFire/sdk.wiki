@@ -9,7 +9,7 @@ Provide a way to reference a plugin inside the application and navigate the user
 This function helps the developers to generate a shortened URL which points to the original URL which has been provided.
 
 ### arguments
-* `options` (Object): This property will give the plugin developers the functionality to customize the Open Graph meta tags that control how URLs are displayed when shared on social media and also to provide the needed data which will be sent back into the plugin.
+* `options` (Object): This property will give the plugin developers the functionality to customize the Open Graph meta tags that control how URLs are displayed when shared on social media and also to provide the needed data which will be sent back to the plugin once the user opened the share link.
 
     * `title` (string)
         * The title of the share link and if it's not provided the name of the app will be used by default. 
@@ -26,7 +26,8 @@ This function helps the developers to generate a shortened URL which points to t
 
 * `callback(err, result) required`: function will be invoked after the link has been generated and return back the generated URL.
 
-    * `result` (object): generated URL 
+    * `result` (object)
+        * `url (string)` generated URL 
 
 
 
