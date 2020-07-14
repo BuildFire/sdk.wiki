@@ -4,20 +4,65 @@ Provide a way to reference a plugin inside the application and navigate the user
 
 
 
-### **`buildfire.shortLinks.generate`**
+### **`buildfire.shortLinks.generate(options,callback)`**
 
 This function helps the developers to generate a shortened URL which points to the original URL which has been provided.
 
 ### arguments
-* `options` (Object): This property will give the plugin developers the functionality to customize the generate link meta tags which will appear in case the link has been shared through different social message application (Facebook, Twitter..etc) and also to provide the needed data which will be sent back into the plugin.
+* `options` (Object): This property will give the plugin developers the functionality to customize the Open Graph meta tags that control how URLs are displayed when shared on social media and also to provide the needed data which will be sent back into the plugin.
 
     * `title` (string)
+        * The title of the share link and if it's not provided the name of the app will be used by default. 
     * `keywords` (number) 
+       * The keywords of the share link and if it's not provided the name, description of the app will be used by default.
     * `imageUrl` (string)
+       *  The image of the share link and if it's not provided the app icon will be used which will be stored in the branding section of the Control Panel of the app.
+    * `description` (string)
+        * The description of share link and if it's not provided the app description will be used which will be stored in the publishing information section of the control panel of the app.
     * `data` (object)
+       * The deep link data that developers need to be provided back to the plugin once the user opened the share links. for more information on how to read this data back in your plugin, please check: https://github.com/BuildFire/sdk/wiki/Deep-Links#buildfiredeeplinkgetdatacallback 
     * `extraMetaTags` (array of objects)
-        * Please check the following link for extra meta tags : https://ogp.me/ 
+        * Extra graph meta tags, please check the following link for extra meta tags: https://ogp.me/ 
 
-* `callback(err , result )` required: function will be invoked after the link has been generated and return back the generated URL.
+* `callback(err, result) required`: function will be invoked after the link has been generated and return back the generated URL.
 
     * `result` (object): generated URL 
+
+
+
+#### Example
+```javascript
+
+// You can generate the share link either from the widget side or from the controller side of your plugin
+let link = {};
+link.title = "share link tile";
+link.type = "website";
+link.description = "This is an example of buildfire share link";
+link.imageUrl = "HTTP://buildfire.com/exampleImage.png";
+link.extraMetaTags = [
+	{ "property": "og:site_name", content: "YouTube" },
+	{ "property": "og:video:url", content: "https://www.youtube.com/embed/9Q-4sZF0_CE" }
+];
+
+link.data = {
+	"videoId": "9Q-4sZF0_CE"
+};
+
+buildfire.shortLinks.generate(link, function (err, result) {
+	if (err) {
+		console.error(err)
+	} else {
+		console.log(result.url);
+	}
+});
+
+
+// You can read the provided link data from the widget side of your plugin and change the behavior as needed depends on this data.
+buildfire.deeplink.getData(function (result) {
+	if (result) {
+		console.log(JSON.stringify(result));
+		// output : {"videoId":"9Q-4sZF0_CE"} 
+	}
+});
+
+```
