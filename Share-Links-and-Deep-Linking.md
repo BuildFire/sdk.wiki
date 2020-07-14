@@ -22,7 +22,7 @@ This function helps the developers to generate a shortened URL which points to t
     * `data` (object)
        * The deep link data that developers need to be provided back to the plugin once the user opened the share links. for more information on how to read this data back in your plugin, please check: https://github.com/BuildFire/sdk/wiki/Deep-Links#buildfiredeeplinkgetdatacallback 
     * `extraMetaTags` (array of objects)
-        * Extra graph meta tags, please check the following link for extra meta tags: https://ogp.me/ 
+        * Extra graph meta tags, please check the following link for extra meta tags: https://ogp.me/#optional 
 
 * `callback(err, result) required`: function will be invoked after the link has been generated and return back the generated URL.
 
