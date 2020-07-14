@@ -52,7 +52,8 @@ buildfire.shortLinks.generate(link, function (err, result) {
 	if (err) {
 		console.error(err)
 	} else {
-		console.log(result.url);
+                 // output : {"url":"https://buildfire.com/shortlinks/f6fd5ca6-c093-11ea-b714-067610557690"}
+		console.log(result);
 	}
 });
 
@@ -60,8 +61,8 @@ buildfire.shortLinks.generate(link, function (err, result) {
 // You can read the provided link data from the widget side of your plugin and change the behavior as needed depends on this data.
 buildfire.deeplink.getData(function (result) {
 	if (result) {
-		console.log(JSON.stringify(result));
-		// output : {"videoId":"9Q-4sZF0_CE"} 
+                // output : {"videoId":"9Q-4sZF0_CE"}
+		console.log(JSON.stringify(result)); 
 	}
 });
 
