@@ -4,7 +4,7 @@ Provide a way to reference a plugin inside the application and navigate the user
 
 
 
-### **`buildfire.shortLinks.generate(options,callback)`**
+### **`buildfire.deeplink.generateUrl(options,callback)`**
 
 This function helps the developers to generate a shortened URL which points to the original URL which has been provided.
 
@@ -49,7 +49,7 @@ link.data = {
 	"videoId": "9Q-4sZF0_CE"
 };
 
-buildfire.shortLinks.generate(link, function (err, result) {
+buildfire.deeplink.generateUrl(link, function (err, result) {
 	if (err) {
 		console.error(err)
 	} else {
