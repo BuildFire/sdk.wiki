@@ -36,7 +36,7 @@ This function helps the developers to generate a shortened URL which points to t
 
 // You can generate the share link either from the widget side or from the controller side of your plugin
 let link = {};
-link.title = "share link tile";
+link.title = "share link title";
 link.type = "website";
 link.description = "This is an example of buildfire share link";
 link.imageUrl = "HTTP://buildfire.com/exampleImage.png";
