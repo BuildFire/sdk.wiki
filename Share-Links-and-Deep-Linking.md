@@ -6,7 +6,12 @@ Provide a way to reference a plugin inside the application and navigate the user
 
 ### **`buildfire.deeplink.generateUrl(options,callback)`**
 
-This function helps the developers to generate a shortened URL which points to the original URL which has been provided.
+This function helps the developers to generate a shortened URL which points to the original URL which has been provided with meta tags that control how URLs are displayed when shared on social media (Facebook, Whatsup, Slack...etc)
+
+<p align="center">
+<img src="https://s3-us-west-2.amazonaws.com/pluginserver.prod/docResources/sharelink_example_metatags.PNG?test" width="250px" />
+</p>
+
 
 ### arguments
 * `options` (Object): This property will give the plugin developers the functionality to customize the Open Graph meta tags that control how URLs are displayed when shared on social media and also to provide the needed data which will be sent back to the plugin once the user opened the share link.
@@ -28,6 +33,8 @@ This function helps the developers to generate a shortened URL which points to t
 
     * `result` (object)
         * `url (string)` generated URL 
+
+
 
 
 
