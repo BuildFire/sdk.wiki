@@ -35,7 +35,7 @@ This function helps the developers to generate a shortened URL which points to t
         * `url (string)` generated URL 
 
 
-
+> Note: To share the generated URL in the device please follow this [wiki](https://github.com/BuildFire/sdk/wiki/BuildFire-Device-Features#buildfiredeviceshare).
 
 
 #### Example
