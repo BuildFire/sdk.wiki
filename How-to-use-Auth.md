@@ -71,3 +71,32 @@ This method will return user picture url by userId or email.
 
 _arguments_
 * `params`: {userId: 'XXX' } or {email:'XXXX@XXX.com'}
+
+
+## `buildfire.auth.assignUserTags (tags <required>, options, callback);`
+This function is used to assign a user tag to the current logged-in user on the app side. *(this function only works on widget side)*
+
+_arguments_
+* `tag`: A required string array to be assigned to the current logged in user.
+tags must match the following cirteria:
+  * Begin with $$
+  * At least 5 character in length including $$
+  * May not contain commas
+  * Should not contain spaces, spaces will be converted to '-'
+
+* `options`: Reserved for future usage. can be passed as null.
+* `callback`: A function that is called when the tag is assigned. 
+`function(err,data){}`
+
+*example*
+``` js
+buildfire.auth.assignUserTags(['$$vip'],null, function(err, result) {
+  if (!err) {
+    console.log('added tag successfully');
+  } else {
+    console.error('error adding tags', err);
+  }
+});
+
+```
+***
