@@ -86,12 +86,12 @@ Two types of sizes are available, fixed and responsive. Responsive sizes will de
     * `1080`: 1080px,
     * `1440`: 1440px
 * Responsive:
-    * `full-width`,
-    * `half-width`,
-    * `third-width`,
-    * `quarter-width`,
-    * `fifth-width`,
-    * `sixth-width`
+    * `full_width`,
+    * `half_width`,
+    * `third_width`,
+    * `quarter_width`,
+    * `fifth_width`,
+    * `sixth_width`
 #### `aspect`:
 Aspect will calculate the image height based on the size passed.
 * '1:1',
