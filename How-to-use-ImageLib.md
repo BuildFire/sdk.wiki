@@ -186,6 +186,7 @@ In addition to the existing options, both methods accept an `element` and `callb
 * `callback` (OPTIONAL)
   * Returns the local path as a string
 
+> Note: Caching only applies on devices
 === 
 ## (DEPRECATED) 
 ### `buildfire.imageLib.local.resizeImage(url, options,callback);` (local mode)
