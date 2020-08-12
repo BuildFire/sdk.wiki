@@ -172,6 +172,20 @@ var newUrl = buildfire.imageLib.cropImage('https://www.google.com/images/srpr/lo
 
 ***
 
+## Using the image cache
+BuildFire's imageLib provides native caching to accelerate load times. Passing the `element` or `callback` parameter will enable the cache. The following methods support caching:
+
+`buildfire.imageLib.cropImage(url, options, element, callback)`
+`buildfire.imageLib.resizeImage(url, options, element, callback)`
+
+
+In addition to the existing options, both methods accept an `element` and `callback` parameter. 
+* `element` (OPTIONAL)
+  * If an `<img/>` is passed, sets the `src` to the locally cached image.
+  * If any other element is passed, sets the `background-image` to the locally cached image.
+* `callback` (OPTIONAL)
+  * Returns the local path as a string
+
 === 
 ## (DEPRECATED) 
 ### `buildfire.imageLib.local.resizeImage(url, options,callback);` (local mode)
