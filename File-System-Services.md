@@ -1,3 +1,4 @@
+
 File Services are services that allow you to access the file system in a limited and secure way.
 
 NOTE: This only works on the device. You cannot use this on the Control side of a plugin nor- on the web version of the widget
@@ -35,7 +36,7 @@ function fileDownloaded(error, filePath){
         console.log("Downloaded File to ", filePath)
 }
 
-buildfire.services.fileManager.download(options, fileDownloaded  );
+buildfire.services.fileSystem.fileManager.download(options, fileDownloaded  );
 ````
 
 ***
@@ -64,7 +65,7 @@ function fileDeleted(error){
         console.log("Deleted File")
 }
 
-buildfire.services.fileManager.deleteFile(options, fileDownloaded  );
+buildfire.services.fileSystem.fileManager.deleteFile(options, fileDownloaded  );
 ````
 
 ***
@@ -93,7 +94,7 @@ function gotContent(error, fileContent){
         console.log("File Content: ",fileContent);
 }
 
-buildfire.services.fileManager.readFileAsText(options, gotContent  );
+buildfire.services.fileSystem.fileManager.readFileAsText(options, gotContent  );
 ````
 
 ***
@@ -125,5 +126,5 @@ function fileWritten(error){
         console.log("File Written");
 }
 
-buildfire.services.fileManager.writeFileAsText(options, fileWritten  );
+buildfire.services.fileSystem.fileManager.writeFileAsText(options, fileWritten  );
 ````
