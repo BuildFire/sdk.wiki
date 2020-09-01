@@ -1,7 +1,7 @@
 # Description
 Tags search dialog accessible via the plugin SDK from the control side of the plugin which allows plugin developers to show tags search dialog through the control side to allow the app owner to select tags and then do some operation on these tags.
 
-### **`buildfire.auth.showTagsSearchDialog({},(error, users)=>{ });`**
+### **`buildfire.auth.showTagsSearchDialog({},(error, tags)=>{ });`**
 
 This builtin dialog helps you, to show a dialog in order to be used to select tags.
 > You can use this in the **Control Side** only.
