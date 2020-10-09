@@ -27,7 +27,7 @@ This service requires **`Buildfire API Public Key`** and **`Stripe Publishable k
 ## Methods
 
 ### `charge(options,callback)`
-Add dynamic product catalog and pricing and charge the customer.
+Add dynamic product catalog and pricing and charge the customer. This is best used when you want to be able to charge customers without setting up Products in the Stripe dashboard. So it will be a dynamic amount that can be charged in realtime. If you'd like to have predefined items with fixed pricing per item then check out the *Purchase* method.
 * **`options`**: Object:
   * **`items`**: Array<Object> - a list of items
     * **`name*`**: string - The name for the line item
@@ -176,7 +176,7 @@ Response for success subscription
 ```
 
 ### `purchase`
-Purchase stripe products defined in your stripe dashboard.
+Purchase stripe products defined in your stripe dashboard. This method is best used when you have a predefined list of products and prices in the Stripe dashboard that you can reference per sku and not worry about pricing being passed in by the client.
 * **`options`**: Object:
   * **`items`**: Array<Object> - a list of items
     * **`sku*`**: string - The ID of the SKU that the customer would like to purchase
