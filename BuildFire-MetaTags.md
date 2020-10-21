@@ -6,7 +6,7 @@ There are different functionalities which affect your widget index page and it m
 ```html
  <meta name="buildfire" content="disableTheme"> 
  ```
-
+Meta tags must be added to the head of the HTML document before `buildfire.min.js` is referenced
  *** 
 
 Here is a list of the available Meta Tags and the functionality for each :
@@ -43,7 +43,7 @@ Here is a list of the available Meta Tags and the functionality for each :
 
  ***
 
-* **enableMDTheme** : by adding this meta tag default app theme styles will be disabled (disableTheme & disableBootstrap) and material design theming styles will be injected instead. for more info please refer to [MD Theme Wiki]
+* **enableMDTheme** : by adding this meta tag default app theme styles will be disabled (disableTheme & disableBootstrap) and material design theming styles will be injected instead. for more info please refer to [Material Design Theme Wiki](https://github.com/BuildFire/sdk/wiki/BuildFire-Material-Design-Theme)
 
 ```html
  <meta name="buildfire" content="enableMDTheme"> 
