@@ -1,6 +1,8 @@
 A plugin that uses Material Design can inherit app colors and font into the plugin by injecting the meta tag enableMDTheme as following
 `<meta name="buildfire" content="enableMDTheme">`.
 
+Meta tags must be added to the head of the HTML document before `buildfire.min.js` is referenced
+
 Injected styles use CSS custom properties as explained in https://material.io/develop/web/components/theme/
 
 Predefined custom properties can apply app styles to most of the components. However, for components or elements that do not have colors defined it is recommended to use the following predefined classes:
