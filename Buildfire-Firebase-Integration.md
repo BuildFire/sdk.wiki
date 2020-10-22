@@ -28,6 +28,13 @@ Reminder you still need to include your own firebase sdk
 
 `<script src="https://www.gstatic.com/firebasejs/XXX.XXXX.XXX/firebase.js"></script> `
 
+### Set the Authentication state persists to 'none'
+If you are using **Firebase Auth** in both **Content & Widget** side then you need to set the **Authentication state persists:'none'**.
+
+Since we are using **iframes** in Control Panel for both **Content & Widget** side, we need to make Firebase auth to use the **memory** instead of **local storage/session tabs**, to avoid overlapping between the firebase logged user in both  **CP & Widget**, so you might get the wrong logged user in **Content or Widget side**.
+
+For further details click [here](https://firebase.google.com/docs/auth/web/auth-state-persistence).
+
 
 ### Methods
 
