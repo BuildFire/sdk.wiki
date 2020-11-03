@@ -31,3 +31,7 @@ is a method that allows you to display the logs without the need to click on the
 
 ### `buildfire.logger.hideHistory()`
 is a method that allows you to hide the log display
+
+#Note:
+To hot load changes onto your device see
+https://github.com/BuildFire/sdk/wiki/App-Developer-Mode
