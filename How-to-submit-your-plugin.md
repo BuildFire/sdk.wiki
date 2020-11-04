@@ -1,4 +1,6 @@
-This article goes through the **steps for submitting a plugin** that you have created and getting it distributed widely.
+This article goes through the **steps for submitting a plugin** that you have created and getting it distributed widely through BuildFire developer portal.
+
+For CLI version please refer to https://github.com/BuildFire/sdk-cli
 
 #### Steps :
 1. You have to register to our **Developer Portal**. 
