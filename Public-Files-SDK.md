@@ -25,7 +25,7 @@ This method will show up the browse dialog in order to be used by the app user t
 	* `filter`: array of file content types
       * This property will give the plugin developers the functionality to filter the file types which allowed to be uploaded.
     * `permissions`: object
-	    * This property will give the plugin developers the functionality to restrict file access by managing users who have read, write, delete and admin access to file. If no permissions object is passed, file will be public by default. Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK/_edit#managing-permissions).
+	    * This property will give the plugin developers the functionality to restrict file access by managing users who have read, write, delete and admin access to file. If no permissions object is passed, file will be public by default. Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK#managing-permissions).
 
 * `onProgress(error , file)` required: function will be invoked when uploading each file and it will return the percentage of completion for each file
 
@@ -56,7 +56,7 @@ buildfire.services.publicFiles.showDialog({filter : ["image/jpeg","image/png"] ,
 ```
 ### **`buildfire.services.publicFiles.getFileUrl(options, callback);`**
 
-This method will get signed url that enables access to private files. Any file without `"public"` in read permissions is considered private. `Note: In case the file is not private, it can be accessed directly using url returned from showDialog callback.` Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK/_edit#managing-permissions).
+This method will get signed url that enables access to private files. Any file without `"public"` in read permissions is considered private. `Note: In case the file is not private, it can be accessed directly using url returned from showDialog callback.` Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK#managing-permissions).
 
 ### arguments
 * `options` : object
@@ -77,7 +77,7 @@ buildfire.services.publicFiles.getFileUrl({fileId: "thisIsFileIdFromShowDialogCa
 ```
 ### **`buildfire.services.publicFiles.modifyPermissions(options, callback);`**
 
-This method will modify file permissions. User needs to be file admin in order to change file permissions. Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK/_edit#managing-permissions).
+This method will modify file permissions. User needs to be file admin in order to change file permissions. Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK#managing-permissions).
 
 ### arguments
 * `options` : object
@@ -108,7 +108,7 @@ buildfire.services.publicFiles.modifyPermissions(options, callback);
 ```
 ### **`buildfire.services.publicFiles.deleteFile(options, callback);`**
 
-This method will delete file. User needs to be file admin or have delete permission in order to delete file. Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK/_edit#managing-permissions).
+This method will delete file. User needs to be file admin or have delete permission in order to delete file. Read more on permissions management [below](https://github.com/BuildFire/sdk/wiki/Public-Files-SDK#managing-permissions).
 
 ### arguments
 * `options` : object
@@ -143,7 +143,7 @@ This method lets plugin developers upload files without showing file dialog. Thi
 	* `filter`: array of file content types
       * This property will give the plugin developers the functionality to filter the file types which allowed to be uploaded.
     * `permissions`: object
-	    * This property will give the plugin developers the functionality to restrict file access by managing users who have read, write, delete and admin access to file. Read more on permissions management below. If no permissions object is passed, file will be public by default.
+	    * This property will give the plugin developers the functionality to restrict file access by managing users who have read, write, delete and admin access to file. If no permissions object is passed, file will be public by default. 
 
 * `onProgress(error , file)` required: function will be invoked when uploading each file and it will return the percentage of completion for each file
 
