@@ -37,7 +37,7 @@ The `callback` function is executed when the user takes an action, or an error o
 const options = {
   text: 'User added to Favorites',
   action: {
-    text: 'Undo',
+    title: 'Undo',
     userId: 'fb942c43e9'
   }
 };
