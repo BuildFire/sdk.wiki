@@ -48,3 +48,11 @@ This method will find all html elements with attribute `data-rating-id` and inje
 			</script>
 		</body>
 	</html>
+
+### `onRating - event`
+You can use onRating event to capture whenever rating has been added or edited. Event object consists of rating that was added/edite and updated summary for that rating id.
+
+    buildfire.components.ratingSystem.onRating = (e) => {
+        console.log("RATING", e.rating);
+        console.log("SUMMARY", e.summary)
+    }
