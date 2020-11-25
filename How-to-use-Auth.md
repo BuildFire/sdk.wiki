@@ -84,8 +84,8 @@ tags must match the following cirteria:
   * May not contain commas
   * Should not contain spaces, spaces will be converted to '-'
 
-* `options`: Reserved for future usage. can be passed as null.
-* `callback`: A function that is called when the tag is assigned. 
+* `options`: reserved for future usage. can be passed as null.
+* `callback`: a function that is called when the tag is assigned. 
 `function(err,data){}`
 
 *example*
@@ -99,4 +99,12 @@ buildfire.auth.assignUserTags(['$$vip'],null, function(err, result) {
 });
 
 ```
+
+## `buildfire.auth.keepSessionAlive([options], callback);`
+This method resets counting idle time for user sessions. to be used when `Session Expiration` is enabled on Control Panel side and the plugin needs to keep the session alive even if there are no clicks applied to the plugin widget. A good example would be if the user is listening to an audio or watching a video.
+
+_arguments_
+* `options`: reserved for future usage. can be passed as null.
+* `callback(err, user)`: a function that is called when the request is received by the app from plugin.
+
 ***
