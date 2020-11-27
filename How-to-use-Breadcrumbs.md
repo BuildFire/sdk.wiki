@@ -74,7 +74,7 @@ You should capture that event using the **onPop function:**
 
 _arguments:_
 
-* `[callback]`: Your callback function to call passing the breadcrumb object.
+* `[callback]`: Your callback function to call passing the new active breadcrumb object after the pop operation.
 * `[allowMultipleHandlers]`: optional bool param that tells the method to override all other handlers. Default `false`
 	
 _example:_
