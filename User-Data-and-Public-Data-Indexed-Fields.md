@@ -178,7 +178,7 @@ This will return
       index : {
         date1: new Date(),
         string1 : "userId2" , 
-        array1 : [ {'badge' : 'VIP'} , {'badge' : 'Important' } , {'badge' :'Elite'}]
+        array1 : [ {'string1' : 'VIP'} , {'string1' : 'Important' } , {'string1' :'Elite'}]
        }
       }
   }
