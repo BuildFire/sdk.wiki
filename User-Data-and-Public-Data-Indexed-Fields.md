@@ -14,7 +14,7 @@ Developers can store the needed values in the following fields inside of `_build
 * `array1` (array)
 * `text` (string)
 
-*Note*: these are keywords and not meant to be replaced. Meaning `string1` isnt meant to be replcaced with `firstName`
+*Note*: these are keywords and not meant to be replaced. Meaning `string1` isn't meant to be replaced with `firstName`
 
 This is the most important part, because the rest will follow like any other type of data. So when you insert the indexed values you need to put it like the below JSON structure:
 
@@ -35,7 +35,7 @@ _buildfire :{
 
 ***
 
-## Example
+#### Example
 
 
 Let's say that I have a use case to filter the data depends on username (string value) and createdOn (date value), First you need to store a data in a way which you have to make sure that the desired fields for the filters are provided in the indexed fields like the following:
@@ -103,8 +103,19 @@ This will return
 
 ```
 
+### Array
 
-Let's say that I have a use case to filter the data depends on user badges (array of objects), First you need to store a data in a way which you have to make sure that the desired fields for the filters are provided in the indexed fields like the following:
+To use an array in the index object, you should follow the below structure,
+each object in the array should have an attribute **string1**; **string1** is the key for the index
+
+```
+array1 : [ {'string1' : key1 , _any_other_attributes_ } , {'string1' : key2 ,_any_other_attributes_}]
+```
+
+#### Example
+
+Let's say that I have a use case to filter the data depends on user badges (array of objects), you need to store data in a way which you have to make sure that the desired fields for the filters are provided in the indexed fields like the following:
+
 
 ```
 function addNewData(data){
