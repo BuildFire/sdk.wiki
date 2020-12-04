@@ -11,7 +11,7 @@ Developers can store the needed values in the following fields inside of `_build
 * `string1` (string)
 * `number1` (number) 
 * `date1` (date)
-* `array1` (array)
+* [`array1`](#array) (array)
 * `text` (string)
 
 *Note*: these are keywords and not meant to be replaced. Meaning `string1` isn't meant to be replaced with `firstName`
