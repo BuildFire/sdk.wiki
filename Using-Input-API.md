@@ -18,7 +18,7 @@ buildfire.input.showTextDialog(options, callback)
 * `saveText` - Will be used to complete the input and go to next step.
 * `cancelText` - Will be used to cancel the input and return.
 * `doneText` - Will be used when there are multiple steps and you have reached the end. Defaults to `saveText`.
-* `maxLength` - set max length of input allowed.
+* `maxLength` - set max length of input allowed. (defaults to 2000)
 * `defaultValue` - set pre-existing value of the input. Usually used during edits.
 * `attachments` - Object specifying which attachments to enable
 	* `images` _Object_
