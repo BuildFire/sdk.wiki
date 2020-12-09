@@ -14,4 +14,5 @@ The following list contains collections and their reserved tags:
 |Badges|App Data|`$$badges`|
 |Favorites|App Data|`$$favorites`|
 |Reports|App Data|`$$reports`|
+|Deeplinks|App Data|`$$deeplinks`|
 
