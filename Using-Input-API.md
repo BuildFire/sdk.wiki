@@ -1,3 +1,4 @@
+
 # Input API
 
 The Input API is a framework that allows your plugin to show a full-size view with multiple inputs to get user input data. 
@@ -20,6 +21,11 @@ buildfire.input.showTextDialog(options, callback)
 * `doneText` - Will be used when there are multiple steps and you have reached the end. Defaults to `saveText`.
 * `maxLength` - set max length of input allowed. (defaults to 2000)
 * `defaultValue` - set pre-existing value of the input. Usually used during edits.
+* `defaultAttachments` - set pre-existing value of the attachments. Usually used during edits.
+	-   `images`  - Array of image urls
+	-   `gifs`  - Array of gif urls
+	-   `location`  - Geolocation object  `{ long, lat, // address_name }`
+*  `wysiwyg`  - Boolean, used to switch text input to wysiwyg input
 * `attachments` - Object specifying which attachments to enable
 	* `images` _Object_
 		* `{ enable: Boolean, multiple: Boolean }`
@@ -38,10 +44,11 @@ buildfire.input.showTextDialog(options, callback)
 
 **Each result can contain the following properties depending on what was enabled**
 
-  * `textValue` - Text value the user entered
+  * `textValue` - Text value the user entered. If wysiwyg is true, this will contain plaintext version of wysiwyg input without html tags.
+  * `wysiwygValue` - Html of users input.
   * `images` - Array of image urls
   * `gifs` - Array of gif objects
-
+  * `location` - Geolocation object `{ long, lat, // address_name }` Note: images and gifs object will be empty if wysiwyg is true since these are embedded in wysiwyg content itself and will be returned in value.
 ```
 data = {
 	cancelled: false,
@@ -75,6 +82,16 @@ Some times you want the user to enter multiple things in order. To do this you c
 const steps = [options1, options2, options3];
 
 buildfire.input.showTextDialog(steps, callback);
+```
+### Wysiwyg Input
+```
+buildfire.input.showTextDialog({
+	placeholder:"Start typingh..",
+	wysiwyg: true
+}, (e,response)=>{
+	if(e || response.cancelled) return;
+	console.log(response.results[0])
+});
 ```
 
 ## List Dialog
