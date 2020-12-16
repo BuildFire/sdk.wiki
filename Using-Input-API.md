@@ -21,7 +21,8 @@ buildfire.input.showTextDialog(options, callback)
 * `doneText` - Will be used when there are multiple steps and you have reached the end. Defaults to `saveText`.
 * `maxLength` - set max length of input allowed. (defaults to 2000)
 * `defaultValue` - set pre-existing value of the input. Usually used during edits.
-* `defaultAttachments` - set pre-existing value of the attachments. Usually used during edits.
+* `defaultAttachments` - set pre-existing value of the attachments. Usually used during edits. 
+defaultAttachments should not be used along with `wysiwyg` mode
 	-   `images`  - Array of image urls
 	-   `gifs`  - Array of gif urls
 	-   `location`  - Geolocation object  `{ long, lat, // address_name }`
