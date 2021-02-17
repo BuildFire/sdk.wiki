@@ -101,7 +101,7 @@ buildfire.notifications.showDialog({
 
 #### `vibrate(options, callback)`: 
 *This function only available on widget section*
-  * `milliseconds`: Milliseconds to vibrate the device. (Number).
+  * `milliseconds`: Milliseconds to vibrate the device. (Number). iOS only supports 1000 Milliseconds
   * `callback(err, data)`
 
 ## Advanced
