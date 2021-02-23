@@ -1,12 +1,34 @@
 ### `buildfire.notifications`
 
-**Notifications** is used to serve the notifications in the app and Control Panel. Notifications are short form of messages you can send to people using your app or your control section of your plugin in the control panel to reengage them. They are one of the most effective ways to communicate important events, invites or also actions people need to take. This article goes through the steps for using notifications in your plugin.
-
-This is a built-in API that allows your control or widget to use built-in notifications
-
-
 ### Methods
-#### `alert(options, callback)` 
+
+#### `beep(options, callback)`: 
+*This function only available on widget section*
+  * `times`: The number of times to repeat the beep. (Number)
+  * `callback(err, data)`
+
+
+#### `vibrate(options, callback)`: 
+*This function only available on widget section*
+  * `milliseconds`: Milliseconds to vibrate the device. (Number). iOS only supports 1000 Milliseconds
+  * `callback(err, data)`
+
+#### `prompt(options, callback)`: 
+*This function only available on widget section*
+  * `options`: object
+    * `title`: string
+    * `message`: string (optional)
+    * `buttonLabels`: Array of strings specifying button labels (Array) (Optional, defaults to ["OK","Cancel"])
+    * `defaultText`: Default textbox input value (String) (Optional, Default: empty string)
+  * `callback(err, data)`
+
+
+### The following section of Notifications API is deprecated. Please use [Dialog API](https://github.com/BuildFire/sdk/wiki/How-to-use-Dialogs).
+
+***
+
+
+#### `alert(options, callback)` - Deprecated
 The alert method displays an alert popup with a specified message and an OK button. An alert popup is often used if you want to make sure information comes through to the user.
   * `options`: object
     * `title`: string (optional), by default 'Alert'
@@ -30,7 +52,7 @@ buildfire.notifications.alert({
 });
 ````
 
-#### `confirm(options, callback)`
+#### `confirm(options, callback)` - Deprecated
 The confirm method displays a confirm popup with a specified message, along with an OK and a Cancel button. A confirm popup is often used if you want the user to verify or accept something.
   * `options`: object
     * `title`: string (optional), by default 'Are you sure?'
@@ -59,7 +81,7 @@ buildfire.notifications.confirm({
 });
 ````
 
-#### `showDialog(options, callback)`
+#### `showDialog(options, callback)` - Deprecated
 *This function only available on Control section of your plugin*, The showDialog method displays a popup with a specified title and message. A showDialog popup is used if you want to build a popup with generic buttons.
   * `options`: object
     * `title`: string
@@ -83,26 +105,6 @@ buildfire.notifications.showDialog({
 });
 ````
 
-#### `prompt(options, callback)`: 
-*This function only available on widget section*
-  * `options`: object
-    * `title`: string
-    * `message`: string (optional)
-    * `buttonLabels`: Array of strings specifying button labels (Array) (Optional, defaults to ["OK","Cancel"])
-    * `defaultText`: Default textbox input value (String) (Optional, Default: empty string)
-  * `callback(err, data)`
-
-
-#### `beep(options, callback)`: 
-*This function only available on widget section*
-  * `times`: The number of times to repeat the beep. (Number)
-  * `callback(err, data)`
-
-
-#### `vibrate(options, callback)`: 
-*This function only available on widget section*
-  * `milliseconds`: Milliseconds to vibrate the device. (Number). iOS only supports 1000 Milliseconds
-  * `callback(err, data)`
 
 ## Advanced
 * [Push Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Push-Notifications-API)
