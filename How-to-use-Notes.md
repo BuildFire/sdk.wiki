@@ -1,3 +1,6 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/notes/
+:warning::warning::warning:
 
 # Notes
 The NotesAPI allows users to create and manage notes for app content. Saved notes appear under the "notes" section of the side munu. 
