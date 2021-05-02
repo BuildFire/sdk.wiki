@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/in-app-purchases-commerce/
+:warning::warning::warning:
+
 ##In App Purchases
 
 IAP (In App Purchases) allows the user to gain access to premium digital content or features.
