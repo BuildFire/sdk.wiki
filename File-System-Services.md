@@ -1,3 +1,6 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/file-system/
+:warning::warning::warning:
 
 File Services are services that allow you to access the file system in a limited and secure way.
 
