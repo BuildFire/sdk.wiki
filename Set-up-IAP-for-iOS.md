@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/set-up-iap-for-ios
+:warning::warning::warning:
+
 ## Configuring IAP in iTunes Connect
 
 Note: The first submission of IAP, requires a new version to be submitted to Apple. Subsequent submissions of IAPs do not require a new app submission.
