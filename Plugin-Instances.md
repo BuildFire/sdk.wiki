@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/plugin-instances/
+:warning::warning::warning:
+
 # `buildfire.pluginInstance`
 
 This is an object within the `buildfire` singleton that is for retrieving other plugins instances that are added to the current app context.
