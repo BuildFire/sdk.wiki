@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/toast/
+:warning::warning::warning:
+
 ## `buildfire.components.toast`
 
 The `toast` component provides brief, contextual messages about app processes at the bottom of the screen. Each toast message contains a message and an optional action.
