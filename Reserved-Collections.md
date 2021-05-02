@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/reserved-collections/
+:warning::warning::warning:
+
 # BuildFire Reserved Collections
 
 Some features provided by BuildFire leverage reserved collections in our [App Data](https://github.com/BuildFire/sdk/wiki/App-Data:-Share-Data-Between-Plugins) and [Search Engine](https://github.com/BuildFire/sdk/wiki/How-to-use-Search-Engine-Services) services.
