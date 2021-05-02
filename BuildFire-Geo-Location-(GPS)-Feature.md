@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/geo-location-gps-feature/
+:warning::warning::warning:
+
 This section of `buildfire.js` helps you request and watch the location of the device. 
 
 # Prerequisite
