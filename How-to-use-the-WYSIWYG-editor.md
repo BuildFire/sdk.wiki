@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/wysiwyg-editor/
+:warning::warning::warning:
+
 The **WYSIWYG** ("What You See Is What You Get") editor allows users to **add rich formatted text and images** in the app widget the same way it appears on the plugin content.
 
 BuildFire provides **direct access** to the [TinyMCE](http://www.tinymce.com/) WYSIWYG editor library which you can use as follows:
