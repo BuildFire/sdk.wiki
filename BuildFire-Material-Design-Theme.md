@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/material-design-theme/
+:warning::warning::warning:
+
 A plugin that uses Material Design can inherit app colors and font into the plugin by injecting the meta tag enableMDTheme as following
 `<meta name="buildfire" content="enableMDTheme">`.
 
