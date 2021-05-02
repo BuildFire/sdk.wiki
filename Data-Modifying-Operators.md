@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/data-modifying-operators/
+:warning::warning::warning:
+
 The following modifiers are available for use in update operations; e.g. in `buildfire.datastore.update()` and `buildfire.datastore.save()`
 
 # Update Operators
