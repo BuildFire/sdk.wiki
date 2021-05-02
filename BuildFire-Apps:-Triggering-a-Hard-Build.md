@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/triggering-a-hard-build/
+:warning::warning::warning:
+
 ## What triggers a _Hard Build_ on our Apps
 
 There are certain changes an app owner will do through our control panel that will trigger a hard build for apps to be resubmitted to iTunes or Google Store after the app owner hits publish. 
