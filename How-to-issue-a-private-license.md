@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/how-to-issue-a-private-licence/
+:warning::warning::warning:
+
 This article goes through the **steps for submitting a private license** for your plugins that you have created.
 
 #### Steps :
