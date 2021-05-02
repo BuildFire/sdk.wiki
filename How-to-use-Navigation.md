@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/navigation/
+:warning::warning::warning:
+
 # `buildfire.navigation`
 Use this property to navigate to other plugins, home or even an external web page
 
