@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/dialogs/
+:warning::warning::warning:
+
 ### `buildfire.dialog`
 
 **Dialog** is used to show the dialogs in app and control panel. Whether you want to display an alert that needs to grab users attention, ask for a confirmation or perform a more complex operation inside a dialog window, `buildfire.dialog` has all of it covered.
