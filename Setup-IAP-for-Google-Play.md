@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/set-up-iap-for-google-play
+:warning::warning::warning:
+
 ## Getting Your License Key from Google Play
  
 In order to be able to use in app purchases for Google Play the license key must be retrieved which will next be saved in Buildfire.
