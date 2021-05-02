@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/listview/
+:warning::warning::warning:
+
 ## `buildfire.components.listView`
 
 The `listView` component provides a simple, consistent tool to display lists of items.
