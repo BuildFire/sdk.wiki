@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/device-features/
+:warning::warning::warning:
+
 # BuildFire Device Features
 This section of `buildfire.js` helps you access different features on the device that normally wouldnt be accessible to a browser
 
