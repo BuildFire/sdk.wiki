@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/auth/
+:warning::warning::warning:
+
 # **Auth (Authentication)**
 
 Some plugins require the user to be authenticated before continuing on to a particular feature. Auth is used **to login and to register on the BuildFire auth server**. This article goes through the steps for using Auth.
