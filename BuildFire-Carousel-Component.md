@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/carousel/
+:warning::warning::warning:
+
 # `buildfire.components.carousel`
 
 This name space consists of two major classes:
