@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/appearance/
+:warning::warning::warning:
+
 # `buildfire.appearance`
 Use this property to modify the appearance of the plugin and sometimes the surrounding platform
 
