@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/deep-links/
+:warning::warning::warning:
+
 # `buildfire.deeplink`
 
 This is an object within the `buildfire` singleton that is responsible for receiving deep link data and compiling deep links for use.
