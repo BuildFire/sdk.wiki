@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/ios-and-android-guidelines/
+:warning::warning::warning:
+
 ## iOS
 As upgrading to iOS 13 and migrating to [WKWebView](https://developer.apple.com/documentation/webkit/wkwebview) from UIWebViews  brings security and performance enhancements it has the limitations below that needs to be addressed in buildfire plugins:
 
