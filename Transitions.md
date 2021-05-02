@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/
+:warning::warning::warning:
+
 To utilize our transitions you must include these files. 
 
 `<link rel="stylesheet" href="../../../styles/transitionAnimation.css">` 
