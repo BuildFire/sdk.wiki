@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/features-list
+:warning::warning::warning:
+
 BuildFire Services are helper javascript singletons that help you access data and functions on the app level.
 
 # Device Services
