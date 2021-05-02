@@ -1,4 +1,6 @@
-
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/public-files/
+:warning::warning::warning:
 
 # Overview
 API accessible via the plugin SDK that allows plugin developers to upload files to our servers. 
