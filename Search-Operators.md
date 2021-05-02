@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/search-operators/
+:warning::warning::warning:
+
 # Query Selectors
 
 * `$eq`	Matches values that are equal to a specified value.
