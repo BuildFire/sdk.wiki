@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/push-notifications/
+:warning::warning::warning:
+
 ### `buildfire.notifications.pushNotification`
 
 This is a built-in API that allows your control or widget to schedule push notifications to be sent out to devices. If you wish to schedule a Notification to be sent to the device you are currently on use [Local Notifications](https://github.com/BuildFire/sdk/wiki/BuildFire-Local-Notifications-API). 
