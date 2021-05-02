@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/features-list/
+:warning::warning::warning:
+
 # Features
  
 There are some features should be added to your `plugin.json` features list to allow your plugin to do certain things and communicate with the device.
