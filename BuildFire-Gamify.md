@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/gamify/
+:warning::warning::warning:
+
 ## `buildfire.services.gamify`
 
 This is a service that provides some reusable features that help gamify your app.  
