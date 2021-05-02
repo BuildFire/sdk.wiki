@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/meta-tags/
+:warning::warning::warning:
+
 # `BuildFire MetaTags`
 
 There are different functionalities which affect your widget index page and it may be useful in your case by adding an HTML Meta Tags with name buildfire like the following : 
