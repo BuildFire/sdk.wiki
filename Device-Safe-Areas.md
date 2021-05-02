@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/device-safe-areas/
+:warning::warning::warning:
+
 # Safe Areas
 
 ## Overview
