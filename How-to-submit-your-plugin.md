@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/how-to-submit-your-plugin
+:warning::warning::warning:
+
 This article goes through the **steps for submitting a plugin** that you have created and getting it distributed widely through BuildFire developer portal.
 
 For CLI version please refer to https://github.com/BuildFire/sdk-cli
