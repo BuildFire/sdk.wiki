@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/
+:warning::warning::warning:
+
 #Hosted Services
 * [How to use the Datastore](https://github.com/BuildFire/sdk/wiki/How-to-use-Datastore)
     * [Data Modifying Operators](https://github.com/BuildFire/sdk/wiki/Data-Modifying-Operators)
