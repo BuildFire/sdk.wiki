@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/barcode-scanning/
+:warning::warning::warning:
+
 This service accesses the device camera and scans for barcodes in their various forms.
 
 # Using the service
