@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/
+:warning::warning::warning:
+
 <img src="https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png" width="600px" />
 
 * [Add buildfire.js to your plugin](https://github.com/BuildFire/sdk/wiki/How-to-use-buildfire.js)
