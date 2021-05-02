@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/breadcrumbs/
+:warning::warning::warning:
+
 # Breadcrumbs 
 
 Breadcrumbs **keep track of user navigation** between different plugins and sections within a plugin.
