@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/datastore-dynamic-data/
+:warning::warning::warning:
+
 # Datastore Dynamic Data
 Datastore Dynamic Data is a feature that allows plugin developers to **combine multiple requests** to certain supported data types in one request.
 
