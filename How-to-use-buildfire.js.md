@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/buildfire.js/
+:warning::warning::warning:
+
 # `buildfire.js`
 `buildfire.js` is an **open source framework** provided to plugin developers to allow their plugin to have **access and integrate with the BuildFire platform.**
 
