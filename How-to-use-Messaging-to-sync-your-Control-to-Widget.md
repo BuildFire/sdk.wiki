@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget/
+:warning::warning::warning:
+
 Use messaging to communicate messages to and from the widget and control. Use this *within the Control Panel Only*.
 
 
