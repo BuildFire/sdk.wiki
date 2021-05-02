@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/spinners/
+:warning::warning::warning:
+
 #`buildfire.spinner`
 
 This is an object within the `buildfire` singleton that is responsible for showing and hiding the environments spinner. Use this whenever you need to display to the user that there is a noticeable processing going on in the background. While you may develop your own spinners this is and easy and unified way to display a familiar spinner to the user.
