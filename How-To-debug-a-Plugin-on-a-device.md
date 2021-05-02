@@ -1,3 +1,6 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/
+:warning::warning::warning:
 
 Finding bugs on devices can be daunting. With the different platforms, version and devices finding an illusive bug can give you gray hair.
 
