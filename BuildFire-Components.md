@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/
+:warning::warning::warning:
+
 BuildFire Components are helper JavaScript classes that help you add common functionality to your plugins with ease.
 
 # Components
