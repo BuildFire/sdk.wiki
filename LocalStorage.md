@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/local-storage/
+:warning::warning::warning:
+
 # Shared Local Storage 
 
 LocalStorage works in isolated mode for plugins so that plugin instances don't share the same localStorage. This behavior is applied on the standard `window.localStorage` or using `buildfire.localStorage`.
