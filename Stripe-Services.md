@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/stripe/
+:warning::warning::warning:
+
 # Overview
 This is a built in API that allows your control or widget to integrate with **Stripe Checkout**.
 
