@@ -1,3 +1,5 @@
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/api-keys
+
 # Overview
 API Keys that will be used in the App and other features in buildfire.
 
