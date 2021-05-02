@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/geodata/
+:warning::warning::warning:
+
 # GeoData
 
 GeoData is a service to help developers to manipulate and handle geospatial data properly. Whenever you want to save geospatial data and query operations (nearest location) on it, GeoData is the right way to do it.  All methods are accessible in [Public Data](https://github.com/BuildFire/sdk/wiki/Public-Data:-Save-data-from-the-widget) service or [User Data](https://github.com/BuildFire/sdk/wiki/User-Data:-Save-user-data-from-the-widget) service, but you will need to pay attention to pass the **Geospatial Data** in the right structure.
