@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/image-preview/
+:warning::warning::warning:
+
 ## `buildfire.imagePreviewer`
 
 The fullscreen image preview API allows a developer to instantiate a fullscreen image carousel in app. This is to give a better viewing experience to the end user.
