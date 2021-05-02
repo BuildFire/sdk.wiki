@@ -1,3 +1,8 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/thumbnail/
+:warning::warning::warning:
+
+
 # `buildfire.components.images`
 This component simplifies the development of the management controls when adding images. Typically used on the Control side of a plugin, it allows the app owner to add, edit, delete images.
 
