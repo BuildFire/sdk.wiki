@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/color-lib/
+:warning::warning::warning:
+
 # Description
 
 Color library is used to generate Gradient/Solid Colors.
