@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/datastore/
+:warning::warning::warning:
+
 # Datastore
 Datastore is a **framework provided in buildfire.js** that allows the plugin developer to save and retrieve simple and complex data. The framework **facilitates CRUD operations** common to all data operations as well as searching, sorting and paging complex data.
 
