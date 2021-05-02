@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/docs/app-developer-mode
+:warning::warning::warning:
+
 App developer mode enables plugin developers to reroute their plugin source to use a remote version instead of the of the device local version.
 
 Rerouting a plugin source allows the developer to test real device features that cannot be tested inside the plugin tester. It also allows quick refresh for testing while developing without having to publish every time.
