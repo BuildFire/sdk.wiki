@@ -1,3 +1,7 @@
+:warning::warning::warning:
+# This sdk documentation is deprecated and will not be updated. Check out our new docs at https://sdk.buildfire.com/
+:warning::warning::warning:
+
 ![BuildFireJS](https://s3-us-west-2.amazonaws.com/pluginserver/docResources/devFullLogo.png?v1)
 
 ## What is BuildFireJS?
