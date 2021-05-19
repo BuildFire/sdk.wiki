@@ -31,6 +31,7 @@ https://github.com/BuildFire/simpleBuildFireJSExamples/blob/master/examplePushNo
     * `userTags`: array of tags (optional), send the push notification to specific user tags
     * `groupName`: string (optional),send the push notification to specific group
     * `queryString`: string (optional), will be added to the plugin when the push notification triggers the plugin to open
+    * `sendToSelf`: boolean (optional), defaults to `true`. If `false`, the device generating the notification will not recieve it
   * `callback(err, data)`: callback function after the push notification scheduling is completed. Data contains an id property, which is the id of the newly scheduled push notification.
 
 #### Example
