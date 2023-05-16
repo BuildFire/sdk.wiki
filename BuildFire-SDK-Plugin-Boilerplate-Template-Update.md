@@ -84,12 +84,22 @@ Most plugins developers use a data access layer that mainly consists of a model 
         
       }
     }
-#### Adding a new shared directory
-#### Adding widget/content/settings/design.controller.js
-#### Adding js directory
-#### Adding tests directory
-#### Adding templates directory
-#### Adding pages directory
+
+#### 3. New shared directory
+`/src/shared/`
+
+Having a redundant method or even a whole file is a common developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, therefore a shared tree shakeable directory is a good practice.
+
+#### 4. Encouraging modularity
+* New empty controllers files for each module e.g: `src/widget/widget.controller.js`
+* New JS directory e.g: `src/widget/js/`
+
+#### 5. Include the Tests directory and its dependencies
+* Library dependencies `src/control/tests/lib/`
+* Sample spec `src/control/tests/spec/`
+
+#### 6. New templates directory
+#### 7. New pages directory
 
 
 ### Modernized Bundling System
