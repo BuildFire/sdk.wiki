@@ -6,9 +6,13 @@
 
 ## Overview
 
-The need for updating the current used plugin template has increased as many new technologies have emerged or changed since its creation.  Over the time of development and observing, a pattern of development have been noticed, recently a set of BuildFire standards and best practices are being applied to almost every shipped plugin, also an overall understanding have been evolved on how plugins structure should look like and what BuildFire services/components must be used, 
-thus a need for a batteries-included template has emerged that will introduce a wide range of features and tools that are ready to use out of the box, meaning that plugin developers don't have to spend as much time and effort setting up their development environment instead they can focus on building the plugin and take advantage of the many built-in features the template will provide.
-Overall, the goal of this is to help in shipping plugins faster, better development experience and forcing a set of standards and best practices to follow.
+The need for updating the currently used plugin template has increased as many new technologies have emerged or changed. Over the time of developing and observing, a pattern of development behaviors has been noticed, and recently a set of BuildFire standards and best practices are being applied to almost every shipped plugin, also an overall understanding has evolved of how plugins structure should look like and which BuildFire services and/or components should be used in most use cases.
+
+All things considered, a need for a batteries-included template has emerged that will introduce a wide range of features and tools that are ready to use out of the box, meaning that plugin developers don't have to spend as much time and effort setting up their development environment instead they can focus on building the plugin and take advantage of the many built-in features the template will provide.
+
+Overall, the goal here is to help in shipping plugins faster, better development experience, and force a set of standards and best practices to follow.
+
+***
 
 ## Template Core Changes
 
@@ -16,7 +20,9 @@ Overall, the goal of this is to help in shipping plugins faster, better developm
 
 #### 1. New sample Data Model
 
-Most plugins developers use a data access layer that mainly consists of a model (entity) and a repository, introducing this file would contribute to getting the developer familiar with the "BuildFire way", and developing faster for the experienced ones.  
+Most plugin developers use a data access layer that mainly consists of a model (entity) and a repository, introducing this file would contribute to getting the developer familiar with the "BuildFire way", and developing faster for the experienced ones.
+
+The following model includes all of the base attributes in addition to one method that would generate a data entity with BuildFire indexes.
 
 `/src/models/PostModel.js`
 
@@ -55,7 +61,9 @@ Most plugins developers use a data access layer that mainly consists of a model 
 
 
 
-#### 2. New sample repository file
+#### 2. A New sample repository file
+
+The following sample repository file contains a complete CRUD methods reference that is ready to be used right away. 
 
 `/src/repository/PostRepository.js`
 
@@ -88,7 +96,7 @@ Most plugins developers use a data access layer that mainly consists of a model 
 #### 3. New shared directory
 `/src/shared/`
 
-Having a redundant method or even a whole file is a common developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, therefore a shared tree shakeable directory is a good practice.
+Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, therefore a shared tree-shakeable directory is a good practice.
 
 #### 4. Encouraging modularity
 * New empty controllers files for each module e.g: `src/widget/widget.controller.js`
@@ -98,68 +106,89 @@ Having a redundant method or even a whole file is a common developer mistake, ma
 * Library dependencies `src/control/tests/lib/`
 * Sample spec `src/control/tests/spec/`
 
-#### 6. New templates directory
-#### 7. New pages directory
-
-
+___
 ### B. Modernized Bundling System
 
 #### 1- Webpack upgrading
+Migrate the current Webpack into version 5.82.1, this would affect all of the used plugins in addition to `babel-core` and `dev-server` 
 
-Migrate current Webpack into version 5.82.1, this would affect all of the used plugins in addition to `babel-core` and `dev-server` 
-#### 2- Introducing new plugins Adding webpack-bundle-analyzer
-#### Adding terser-webpack-plugin
-#### Adding duplicate-package-checker-webpack-plugin
+#### 2- Introduction of new plugins that will utilize the new Webpack, optimize the bundle size, analyze the bundle, and accelerate the building process, so far to this point -could have more- new plugins are the following: 
+* [webpack-bundle-analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer)
+* [terser-webpack-plugin](https://webpack.js.org/plugins/terser-webpack-plugin/#root)
+* [duplicate-package-checker-webpack-plugin](https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin)
+
+### C. Development Tools
+#### 1- ESLint (for code-quality concerns)
+#### 2- Prettier (for code formatting concerns)
+
+***
+## BuildFire Related Services/Components/Customizations
+
+### A. Core Services
+#### 1- CSS Injection
+#### 2- Language Settings
+
+### B. Code Blocks
+#### 1- Deeplinking handlers:
 
 
-### Development Tools
-#### ESLint (for code-quality concerns)
-#### Prettier (for code formatting concerns)
+    buildfire.deeplink.getData((deepLinkData) => {
+      // handle deeplink init
+    });
+  
+    buildfire.deeplink.onUpdate((deepLinkData) => {
+      // handle deeplink update
+    }, true);
 
-Update the JS interface to match changes made to iOS. For example, the exact same structure, with incompatible properties returned as null or empty strings. The plugin developers must be able to rely on consistent object structures across both platforms. The vast majority of effort will be spent here.
 
-## Include BuildFire Services / Components
+#### 2- Last minute login handlers
 
-### Services
-#### CSS Injection
-#### buildfire.deeplink.getData
-#### buildfire.deeplink.onUpdate
-#### buildfire.auth.onLogin
-#### buildfire.auth.onLogout
-#### syncing buildfire.messaging.onReceivedMessage
-#### reportAbuse
-#### handling of invisible buildfire.appearance.titlebar titlebar.isVisible
-#### handling of always visible buildfire.appearance.titlebar.show
-#### appearance.getAppTheme
-#### buildfire.getContext
+    buildfire.auth.onLogin(AuthManager.onUserChange, true);
+    buildfire.auth.onLogout(AuthManager.onUserChange, true);
 
-### Components
-#### Skeletons
 
-### Other
-#### Forcing committing standards
-#### shared/authManager.js
-#### shared/analytics.js
-#### shared/navigation.js (this is in rateMe)
-#### js/router.js
-#### js/view.js
+#### 5- CP & Widget sync `buildfire.messaging.onReceivedMessage` and `buildfire.messaging.sendMessageToWidget`
+#### 7- Storing app theme, `appearance.getAppTheme`
+#### 8- Storing `buildfire.getContext`
+#### 15- Sharing
+#### 16- iPad CSS query selector
+#### 17- CSS Safe area
+#### 18- CDN Image helper
+#### 14- plugin.json missing keys (such as keywords)
+
+### C. Ready to be used services
+#### 6- Adding state manager (state.js)
+#### 10- AuthManager
+#### 9- AnalyticsManager
+
+
+### D. Resources
+#### 13- sample resources/layout png
+
+#### 11- Navigation: Router
+#### 12- Navigation: ViewsManager
+#### 13- Navigation: Templates directory
+#### 14- Navigation: Pages directory
+
+
+
+
+
+
+
+
+### Others
 #### sample widget hello world page structure
-#### adding state .js
-#### sample resources/layout png
-#### updating plugin json
 #### maybe shared/config.js
-#### CSS injection
-#### language settings
-#### sharing
 #### Skeleton Design
-#### iPad CSS query selector
 #### bookmarking
 #### Notes
 #### Global Search (Search Engine)
-#### CDN Image
-#### CSS minification
+#### reportAbuse
 
 ## BuildFire CLI Integration
+
+Changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), old template can be accessed by specificing webpack@3
 
 ## SDK Docs
 
