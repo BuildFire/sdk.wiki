@@ -12,7 +12,7 @@ Overall, the goal of this is to help in shipping plugins faster, better developm
 
 ## Template Core Changes
 
-### Structure Changes
+### A. Structure Changes
 
 #### 1. New sample Data Model
 
@@ -102,12 +102,12 @@ Having a redundant method or even a whole file is a common developer mistake, ma
 #### 7. New pages directory
 
 
-### Modernized Bundling System
+### B. Modernized Bundling System
 
-#### Upgrading to Webpack 5
-#### Upgrading babel-core
-#### Upgrading dev-server
-#### Adding webpack-bundle-analyzer
+#### 1- Webpack upgrading
+
+Migrate current Webpack into version 5.82.1, this would affect all of the used plugins in addition to `babel-core` and `dev-server` 
+#### 2- Introducing new plugins Adding webpack-bundle-analyzer
 #### Adding terser-webpack-plugin
 #### Adding duplicate-package-checker-webpack-plugin
 
