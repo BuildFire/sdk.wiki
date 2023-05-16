@@ -55,7 +55,35 @@ Most plugins developers use a data access layer that mainly consists of a model 
 
 
 
-#### Adding a single sample Repository
+#### 2. New sample repository file
+
+`/src/repository/PostRepository.js`
+
+    export default class PostRepository {
+      /**
+       * @readonly database collection name
+       */
+      static get TAG() {
+        return 'posts';
+      }
+  
+      /**
+       * get posts collection
+       * @returns {Promise}
+       */
+      static get() {
+        
+      }
+      
+      /**
+       * update specific post
+       * @param {Object} payload
+       * @returns {Promise}
+       */
+      static update(payload) {
+        
+      }
+    }
 #### Adding a new shared directory
 #### Adding widget/content/settings/design.controller.js
 #### Adding js directory
