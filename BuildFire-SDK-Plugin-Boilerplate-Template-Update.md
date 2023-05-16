@@ -96,7 +96,7 @@ The following sample repository file contains a complete CRUD methods reference 
 #### 3. New shared directory
 `/src/shared/`
 
-Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, therefore a shared tree-shakeable directory is a good practice.
+Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, this promotes using a tree-shakeable code.
 
 #### 4. Encouraging modularity
 * New empty controllers files for each module e.g: `src/widget/widget.controller.js`
