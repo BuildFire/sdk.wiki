@@ -74,6 +74,29 @@ The following sample repository file contains a complete CRUD methods reference 
       static get TAG() {
         return 'posts';
       }
+
+
+      /**
+       * Get datasource type
+       * @returns {string}
+       */
+      static get DATASOURCE() {
+        return SettingsRepository.StorageEnums.PUBLIC_DATA;
+      }
+    
+      /**
+       * Enum for datasource values.
+       * @readonly
+       * @enum {string}
+       */
+      static get StorageEnums() {
+        return {
+          PUBLIC_DATA: 'publicData',
+          USER_DATA: 'userData',
+          DATA_STORE: 'datastore',
+          APP_DATA: 'appData',
+        };
+      }
   
       /**
        * get posts collection
@@ -132,7 +155,7 @@ Should be used for code formatting concerns.
 ***
 ## BuildFire Related Services/Components/Customizations
 
-### A. Core Services
+### A. Core Features
 #### 1- CSS Injection
 
 The template should support CSS Injection by default with a minimal settings:
@@ -156,56 +179,207 @@ The template should support CSS Injection by default with a minimal settings:
 
 #### 2- Language Settings
 
+Enabling localization with minimal configurations:
+
+`plugin.json`
+
+    "language": {
+      "enabled": true,
+      "languageJsonPath": "resources/languages.json"
+    }
+
+`src/resources/language.json`
+
+    {
+      "mainInfo": "main info of language tab",
+      "sections": {
+        "YOUR_SECTION_KEY": {
+          "title": "Your Title",
+          "labels": {
+            "YOUR_LABEL_KEY": {
+              "title": "Section Title",
+              "defaultValue": "Default Value"
+            }
+          }
+        }
+      }
+    }
+
+
+`src/widget/index.html`
+
+    <meta name="buildfire" content="enablePluginJsonLoad">
+
+
 ### B. Code Blocks
-#### 1- Deeplinking handlers:
+
+Code snippets related to commonly used BuildFire services/features, these blocks should be well described and easily removed if not needed
+
+#### 1- Deeplinking handlers (Sharing):
+
+`src/widget/widget.js`
+
+    /**
+     * @description BuildFire sharing and deep linking
+     * See {@link https://sdk.buildfire.com/docs/share-links-and-deep-linking}
+     **/
 
     buildfire.deeplink.getData((deepLinkData) => {
       // handle deeplink init
     });
-  
+
     buildfire.deeplink.onUpdate((deepLinkData) => {
       // handle deeplink update
     }, true);
 
-#### 2- Last minute login handlers
+
+    const share = () => {
+      buildfire.deeplink.generateUrl(
+        {
+          title: 'Title',
+          description: 'Description',
+          imageUrl: '',
+          data: { itemId: 'xyz'},
+        },
+        (err, result) => {
+          if (err) return console.error(err);
+          buildfire.device.share({
+            subject: 'Title',
+            text: 'Description',
+            link: result.url
+          }, (err, result) => {
+            if (err) console.error(err);
+            if (result) console.log(result);
+          });
+        }
+      );
+    };
+
+#### 2- Authentication changes handlers
+
+`src/widget/widget.js`
+
+    /**
+     * @description Authentication changes handlers 
+     * See {@link https://sdk.buildfire.com/docs/auth#onlogin-}
+     **/
 
     buildfire.auth.onLogin(AuthManager.onUserChange, true);
     buildfire.auth.onLogout(AuthManager.onUserChange, true);
 
 
-#### 5- CP & Widget sync `buildfire.messaging.onReceivedMessage` and `buildfire.messaging.sendMessageToWidget`
-#### 7- Storing app theme, `appearance.getAppTheme`
-#### 8- Storing `buildfire.getContext`
-#### 15- Sharing
-#### 16- iPad CSS query selector
-#### 17- CSS Safe area
-#### 18- CDN Image helper
-#### 14- plugin.json missing keys (such as keywords)
+#### 3- Control & Widget syncing
 
-### C. Ready to be used services
-#### 6- Adding state manager (state.js)
-#### 10- AuthManager
-#### 9- AnalyticsManager
+`src/control/content/content.js`
+
+    /**
+     * @description Sync changes with widget
+     * See {@link https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget#sendmessagetowidget}
+     **/
+    buildfire.messaging.sendMessageToWidget({ scope: 'newEntry' });
+
+`src/widget/widget.js`
+
+    /**
+     * @description Sync control changes
+     * See {@link https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget#onreceivedmessage}
+     **/
+    buildfire.messaging.onReceivedMessage = (message) => {
+      // window.location.reload();
+      // if (message.scope === 'newEntry') fetchEntries();
+    };
+
+#### 4- Getting app theme
+`src/widget/widget.js`
+
+    /**
+     * @description Handle app theme changes
+     * See {@link https://sdk.buildfire.com/docs/appearance#getapptheme-}
+     **/
+    const getAppTheme = () => {
+      return new Promise((resolve, reject) => {
+        buildfire.appearance.getAppTheme((err, appTheme) => {
+          if (err) return console.error(err);
+          state.appTheme = appTheme;
+          resolve(appTheme);
+        });
+    
+        buildfire.appearance.onUpdate((appTheme) => {
+          state.appTheme = appTheme;
+        }, true);
+      });
+    };
+
+
+
+#### 8- Getting BuildFire context
+`src/widget/js/state.js`
+
+    {
+    // ...
+      get context() { return buildfire.getContext(); },
+    // ...
+    }
+
+#### 16- iPad CSS query selector
+
+`/src/widget/style/main.css`
+
+    @media only screen and (min-device-width: 768px) {
+        // tablet customizations
+    }
+
+#### 17- CSS Safe areas
+
+`/src/widget/style/main.css`
+
+    html[safe-area="true"] body {
+        padding-top: calc(16px + constant(safe-area-inset-top)) !important;
+        padding-top: calc(16px + env(safe-area-inset-top)) !important;
+        padding-bottom: calc(16px + constant(safe-area-inset-bottom)) !important;
+        padding-bottom: calc(16px + env(safe-area-inset-bottom)) !important;
+    }
+
+
+#### 18- CDN Image helper
+`/widget/js/util/`
+
+    export const cdnImage = (imageUrl) => {
+      const { cloudImageHost } = buildfire.getContext().endPoints;
+      return `${cloudImageHost}/${imageUrl}`;
+    };
+
+#### 14- Udpating plugin.json keys
+
+`plugin.json`
+
+    {
+      "supportSite":"https://learn.appdocumentation.com/en/",
+      "pluginKeywords": "keyword1,keyword2,keyword3",
+    }
+
+### C. Others
+#### 1- State manager (state.js)
+#### 2- AuthManager
+#### 3- AnalyticsManager
+#### 4- Widget Hello World page that demonstrates:
+* Language Settings feature
+* BuildFire Skeleton
 
 
 ### D. Resources
-#### 13- sample resources/layout png
-
-#### 11- Navigation: Router
-#### 12- Navigation: ViewsManager
-#### 13- Navigation: Templates directory
-#### 14- Navigation: Pages directory
+#### 1- sample resources/layout.png
 
 
-
-### Others
-#### sample widget hello world page structure
-#### maybe shared/config.js
-#### Skeleton Design
-#### bookmarking
-#### Notes
-#### Global Search (Search Engine)
-#### reportAbuse
+### Forked repository for internal use only
+#### 1- Bookmarking
+#### 2- Notes
+#### 3- Global Search (Search Engine)
+#### 4- Report Abuse
+#### 5- Navigation System: Router
+#### 6- Navigation System: ViewsManager
+#### 7- Navigation System: Templates directory
+#### 8- Navigation System: Pages directory
 
 ## BuildFire CLI Integration
 
@@ -218,3 +392,4 @@ Changes should be pushed to the current [webpackPluginTemplate](https://github.c
 |Date|Developer|Description|
 |:--:|:-------:|:---------:|
 |05/15/2023|Mahmoud AlSharif|Document Creation|
+|05/17/2023|Mahmoud AlSharif|Teamleader feedback|
