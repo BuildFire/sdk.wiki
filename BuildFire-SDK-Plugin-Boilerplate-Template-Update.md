@@ -210,7 +210,7 @@ Enabling localization with minimal configurations:
 
     <meta name="buildfire" content="enablePluginJsonLoad">
 
-
+***
 ### B. Code Blocks
 
 Code snippets related to commonly used BuildFire services/features, these blocks should be well described and easily removed if not needed
@@ -358,7 +358,8 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       "pluginKeywords": "keyword1,keyword2,keyword3",
     }
 
-### C. Others
+***
+### C. Other Features
 #### 1- State manager (state.js)
 #### 2- AuthManager
 #### 3- AnalyticsManager
