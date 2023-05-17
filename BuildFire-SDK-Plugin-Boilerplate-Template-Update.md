@@ -99,12 +99,12 @@ The following sample repository file contains a complete CRUD methods reference 
 Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, this promotes using a tree-shakeable code.
 
 #### 4. Encouraging modularity
-* New empty controllers files for each module e.g: `src/widget/widget.controller.js`
+* New `src/widget/services/` directory that should serve as a `controllers` layer and a middleware between the UI and DAL.
 * New JS directory e.g: `src/widget/js/`
 
 #### 5. Include the Tests directory and its dependencies
-* Library dependencies `src/control/tests/lib/`
-* Sample spec `src/control/tests/spec/`
+* Using Jasmine framework, will add its dependencies at `src/control/tests/lib/`
+* Sample spec at `src/control/tests/spec/`
 
 ___
 ### B. Modernized Bundling System
@@ -117,20 +117,47 @@ Migrate the current Webpack into version 5.82.1, this would affect all of the us
 * [terser-webpack-plugin](https://webpack.js.org/plugins/terser-webpack-plugin/#root)
 * [duplicate-package-checker-webpack-plugin](https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin)
 
-### C. Development Tools
-#### 1- ESLint (for code-quality concerns)
-#### 2- Prettier (for code formatting concerns)
+### C. Development Tools (Optional)
+
+The below tools would be ready to be used out of the box, their packages and config files will be included, however, they are optional and plugin developers can opt not to use them.
+
+#### 1- ESLint
+
+Should be used as the main linter tool for code quality concerns.
+
+#### 2- Prettier
+
+Should be used for code formatting concerns.
 
 ***
 ## BuildFire Related Services/Components/Customizations
 
 ### A. Core Services
 #### 1- CSS Injection
+
+The template should support CSS Injection by default with a minimal settings:
+
+`plugin.json`
+
+        "cssInjection": { 
+          "enabled": true,
+          "layouts": [ 
+            {
+                "name": "Layout 1",
+                "imageUrl": "resources/layouts/layout-1.png",
+                "cssPath": "widget/style/main.css"
+            },
+         ]
+        }
+
+`src/widget/index.html`
+
+    <meta name="buildfire" content="enablePluginJsonLoad">
+
 #### 2- Language Settings
 
 ### B. Code Blocks
 #### 1- Deeplinking handlers:
-
 
     buildfire.deeplink.getData((deepLinkData) => {
       // handle deeplink init
@@ -139,7 +166,6 @@ Migrate the current Webpack into version 5.82.1, this would affect all of the us
     buildfire.deeplink.onUpdate((deepLinkData) => {
       // handle deeplink update
     }, true);
-
 
 #### 2- Last minute login handlers
 
@@ -169,11 +195,6 @@ Migrate the current Webpack into version 5.82.1, this would affect all of the us
 #### 12- Navigation: ViewsManager
 #### 13- Navigation: Templates directory
 #### 14- Navigation: Pages directory
-
-
-
-
-
 
 
 
