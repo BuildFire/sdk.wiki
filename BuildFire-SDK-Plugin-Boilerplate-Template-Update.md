@@ -371,8 +371,8 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 ### D. Resources
 #### 1- sample resources/layout.png
 
-
-### Forked repository for internal use only
+***
+## Forked repository for internal use only
 #### 1- Bookmarking
 #### 2- Notes
 #### 3- Global Search (Search Engine)
