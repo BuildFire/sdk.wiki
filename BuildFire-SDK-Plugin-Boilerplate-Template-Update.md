@@ -71,7 +71,7 @@ The following sample repository file contains a complete CRUD methods reference 
       /**
        * @readonly database collection name
        */
-      static get TAG() {
+      static get tag() {
         return 'posts';
       }
 
@@ -80,8 +80,8 @@ The following sample repository file contains a complete CRUD methods reference 
        * Get datasource type
        * @returns {string}
        */
-      static get DATASOURCE() {
-        return SettingsRepository.StorageEnums.PUBLIC_DATA;
+      static get datasource() {
+        return SettingsRepository.storageEnums.PUBLIC_DATA;
       }
     
       /**
@@ -89,7 +89,7 @@ The following sample repository file contains a complete CRUD methods reference 
        * @readonly
        * @enum {string}
        */
-      static get StorageEnums() {
+      static get storageEnums() {
         return {
           PUBLIC_DATA: 'publicData',
           USER_DATA: 'userData',
