@@ -4,7 +4,7 @@
 |:----------:|:---------:|:-----:|
 |05/15/2023|Mahmoud AlSharif|malsahrif@madaincorp.com|
 
-## Overview
+## I. Overview
 
 The need for updating the currently used plugin template has increased as many new technologies have emerged or changed. Over the time of developing and observing, a pattern of development behaviors has been noticed, and recently a set of BuildFire standards and best practices are being applied to almost every shipped plugin, also an overall understanding has evolved of how plugins structure should look like and which BuildFire services and/or components should be used in most use cases.
 
@@ -14,7 +14,7 @@ Overall, the goal here is to help in shipping plugins faster, better development
 
 ***
 
-## Template Core Changes
+## II. Template Core Changes
 
 ### A. Structure Changes
 
@@ -153,7 +153,7 @@ Should be used as the main linter tool for code quality concerns.
 Should be used for code formatting concerns.
 
 ***
-## BuildFire Related Services/Components/Customizations
+## III. BuildFire Related Services/Components/Customizations
 
 ### A. Core Features
 #### 1- CSS Injection
@@ -372,7 +372,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 #### 1- sample resources/layout.png
 
 ***
-## Forked repository for internal use only
+## IV. Forked repository for internal use only
 #### 1- Bookmarking
 #### 2- Notes
 #### 3- Global Search (Search Engine)
@@ -386,9 +386,9 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 Changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), old template can be accessed by specificing webpack@3
 
-## SDK Docs
+## V. SDK Docs
 
-## Modification History
+## VI. Modification History
 
 |Date|Developer|Description|
 |:--:|:-------:|:---------:|
