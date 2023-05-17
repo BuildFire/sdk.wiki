@@ -321,7 +321,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
     // ...
     }
 
-#### 16- iPad CSS query selector
+#### 16- Tablet CSS query selector
 
 `/src/widget/style/main.css`
 
@@ -375,8 +375,8 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 ## IV. Forked repository for internal use only
 #### 1- Bookmarking
 #### 2- Notes
-#### 3- Global Search (Search Engine)
-#### 4- Report Abuse
+#### 3- Global Search (Search Engine) Q: Should it be included in the default public template?
+#### 4- Report Abuse (Better be mentioned only)
 #### 5- Navigation System: Router
 #### 6- Navigation System: ViewsManager
 #### 7- Navigation System: Templates directory
