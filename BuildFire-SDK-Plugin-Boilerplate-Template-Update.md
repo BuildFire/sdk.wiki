@@ -135,7 +135,9 @@ ___
 #### 1- Webpack upgrading
 Migrate the current Webpack into version 5.82.1, this would affect all of the used plugins in addition to `babel-core` and `dev-server` 
 
-#### 2- Introduction of new plugins that will utilize the new Webpack, optimize the bundle size, analyze the bundle, and accelerate the building process, so far to this point -could have more- new plugins are the following: 
+#### 2- Introduction of new plugins
+
+That will utilize the new Webpack, optimize the bundle size, analyze the bundle, and accelerate the building process, so far to this point -could have more- new plugins are the following: 
 * [webpack-bundle-analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer)
 * [terser-webpack-plugin](https://webpack.js.org/plugins/terser-webpack-plugin/#root)
 * [duplicate-package-checker-webpack-plugin](https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin)
@@ -158,7 +160,7 @@ Should be used for code formatting concerns.
 ### A. Core Features
 #### 1- CSS Injection
 
-The template should support CSS Injection by default with a minimal settings:
+The template should support CSS Injection by default with minimal settings:
 
 `plugin.json`
 
@@ -184,7 +186,7 @@ The template should support CSS Injection by default with a minimal settings:
 
 #### 2- Language Settings
 
-Enabling localization with minimal configurations:
+Enabling BuildFire-supported localization with base configurations:
 
 `plugin.json`
 
@@ -278,10 +280,10 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 `src/control/content/content.js`
 
     /**
-     * @description Sync changes with widget
-     * See {@link https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget#sendmessagetowidget}
+     * @description Sync changes with the widget
+     * See {@link https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget}
      **/
-    buildfire.messaging.sendMessageToWidget({ scope: 'newEntry' });
+    buildfire.messaging.sendMessageToWidget({ scope: 'new_entries' });
 
 `src/widget/widget.js`
 
@@ -296,7 +298,26 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       // else window.location.reload();
     };
 
-#### 4- Getting app theme
+#### 4- Tablet CSS query selector
+
+`/src/widget/style/main.css`
+
+    @media only screen and (min-device-width: 768px) {
+        // tablet customizations
+    }
+
+#### 5- CSS Safe areas
+
+`/src/widget/style/main.css`
+
+    html[safe-area="true"] body {
+      padding-top: calc(var(--base-padding) + constant(safe-area-inset-top)) !important;
+      padding-top: calc(var(--base-padding) + env(safe-area-inset-top)) !important;
+      padding-bottom: calc(var(--base-padding) + constant(safe-area-inset-bottom)) !important;
+      padding-bottom: calc(var(--base-padding) + env(safe-area-inset-bottom)) !important;
+    }
+
+#### 6- Getting app theme
 `src/widget/widget.js`
 
     /**
@@ -317,38 +338,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       });
     };
 
-
-
-#### 8- Getting BuildFire context
-`src/widget/js/state.js`
-
-    {
-    // ...
-      get context() { return buildfire.getContext(); },
-    // ...
-    }
-
-#### 16- Tablet CSS query selector
-
-`/src/widget/style/main.css`
-
-    @media only screen and (min-device-width: 768px) {
-        // tablet customizations
-    }
-
-#### 17- CSS Safe areas
-
-`/src/widget/style/main.css`
-
-    html[safe-area="true"] body {
-        padding-top: calc(16px + constant(safe-area-inset-top)) !important;
-        padding-top: calc(16px + env(safe-area-inset-top)) !important;
-        padding-bottom: calc(16px + constant(safe-area-inset-bottom)) !important;
-        padding-bottom: calc(16px + env(safe-area-inset-bottom)) !important;
-    }
-
-
-#### 18- CDN Image helper
+#### 7- CDN Image helper
 `/widget/js/util/`
 
     export const cdnImage = (imageUrl) => {
@@ -356,25 +346,36 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       return `${cloudImageHost}/${imageUrl}`;
     };
 
-#### 14- Udpating plugin.json keys
+#### 8- Updating plugin.json keys
 
 `plugin.json`
 
     {
-      "supportSite":"https://learn.appdocumentation.com/en/",
+      "supportSite":"",
       "pluginKeywords": "keyword1,keyword2,keyword3",
     }
 
-#### 15- Bookmarking
-
-#### 16- Notes
-
 ***
 ### C. Other Features
-#### 1- State manager (state.js)
-#### 2- AuthManager
-#### 3- AnalyticsManager
-#### 4- Widget Hello World page that demonstrates:
+
+The below features involve adding handlers that can be reused whenever the business logic requires to, including them with the boilerplate promotes consistency and usability.
+
+#### 1- Analytics
+`/src/shared/AnalyticsManager.js`
+#### 2- Authentication
+`/src/shared/AuthManager.js`
+#### 3- Bookmarking 
+The bookmarking feature has proven useful in many production plugins, the class would expose `add`, `delete`, and `getAll` functions.
+
+`/src/shared/BookmarksManager.js`
+
+#### 4- Notes
+Only `openDialog`, `get` and a deep link handler will be added
+`/src/shared/NotesManager.js`
+
+#### 5- State manager (state.js)
+
+#### 6- Widget Hello World page that demonstrates:
 * Language Settings feature
 * BuildFire Skeleton
 
@@ -384,18 +385,28 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 ***
 ## IV. Forked repository for internal use only
-#### 3- Global Search (Search Engine) Q: Should it be included in the default public template?
-#### 4- Report Abuse (Better be mentioned only)
-#### 5- Navigation System: Router
-#### 6- Navigation System: ViewsManager
-#### 7- Navigation System: Templates directory
-#### 8- Navigation System: Pages directory
+#### 1- Global Search (Search Engine) Q: Should it be included in the default public template?
+#### 2- Report Abuse (Better be mentioned only)
+#### 3- Navigation System: Router
+#### 4- Navigation System: ViewsManager
+#### 5- Navigation System: Templates directory
+#### 6- Navigation System: Pages directory
+#### 7- Getting BuildFire context
+`src/widget/js/state.js`
+
+    {
+    // ...
+      get context() { return buildfire.getContext(); },
+    // ...
+    }
 
 ## BuildFire CLI Integration
 
 The new template would be the default one and the new changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), although the current template can still be accessed by specifying webpack@3
 
 ## V. SDK Docs
+
+BuildFire SDK documentation should well-document how to get started with this template and any necessary information 
 
 ## VI. Modification History
 
