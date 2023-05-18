@@ -168,7 +168,12 @@ The template should support CSS Injection by default with a minimal settings:
             {
                 "name": "Layout 1",
                 "imageUrl": "resources/layouts/layout-1.png",
-                "cssPath": "widget/style/main.css"
+                "cssPath": "widget/style/layouts/layout-1.css"
+            },
+            {
+                "name": "Layout 2",
+                "imageUrl": "resources/layouts/layout-2.png",
+                "cssPath": "widget/style/layouts/layout-2.css"
             },
          ]
         }
@@ -285,8 +290,10 @@ Code snippets related to commonly used BuildFire services/features, these blocks
      * See {@link https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget#onreceivedmessage}
      **/
     buildfire.messaging.onReceivedMessage = (message) => {
-      // window.location.reload();
-      // if (message.scope === 'newEntry') fetchEntries();
+      // If the domain is specified, then refresh a specific area only! 
+      // if (message.scope === 'new_entries') fetch();
+      // Reload the whole app otherwise
+      // else window.location.reload();
     };
 
 #### 4- Getting app theme
@@ -358,6 +365,10 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       "pluginKeywords": "keyword1,keyword2,keyword3",
     }
 
+#### 15- Bookmarking
+
+#### 16- Notes
+
 ***
 ### C. Other Features
 #### 1- State manager (state.js)
@@ -373,8 +384,6 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 ***
 ## IV. Forked repository for internal use only
-#### 1- Bookmarking
-#### 2- Notes
 #### 3- Global Search (Search Engine) Q: Should it be included in the default public template?
 #### 4- Report Abuse (Better be mentioned only)
 #### 5- Navigation System: Router
@@ -384,7 +393,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 ## BuildFire CLI Integration
 
-Changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), old template can be accessed by specificing webpack@3
+The new template would be the default one and the new changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), although the current template can still be accessed by specifying webpack@3
 
 ## V. SDK Docs
 
