@@ -371,6 +371,7 @@ The bookmarking feature has proven useful in many production plugins, the class 
 
 #### 4- Notes
 Only `openDialog`, `get` and a deep link handler will be added
+
 `/src/shared/NotesManager.js`
 
 #### 5- State manager (state.js)
@@ -384,7 +385,16 @@ Only `openDialog`, `get` and a deep link handler will be added
 #### 1- sample resources/layout.png
 
 ***
-## IV. Forked repository for internal use only
+
+## IV. BuildFire CLI Integration
+
+The new template would be the default one and the new changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), although the current template can still be accessed by specifying webpack@3
+
+## V. SDK Docs
+
+BuildFire SDK documentation should well-document how to get started with this template and any necessary information 
+
+## VI. Forked repository for internal use only
 #### 1- Global Search (Search Engine) Q: Should it be included in the default public template?
 #### 2- Report Abuse (Better be mentioned only)
 #### 3- Navigation System: Router
@@ -400,15 +410,7 @@ Only `openDialog`, `get` and a deep link handler will be added
     // ...
     }
 
-## BuildFire CLI Integration
-
-The new template would be the default one and the new changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), although the current template can still be accessed by specifying webpack@3
-
-## V. SDK Docs
-
-BuildFire SDK documentation should well-document how to get started with this template and any necessary information 
-
-## VI. Modification History
+## VII. Modification History
 
 |Date|Developer|Description|
 |:--:|:-------:|:---------:|
