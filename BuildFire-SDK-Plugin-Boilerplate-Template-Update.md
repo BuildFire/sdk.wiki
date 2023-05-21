@@ -24,9 +24,9 @@ Most plugin developers use a data access layer that mainly consists of a model (
 
 The following model includes all of the base attributes in addition to one method that would generate a data entity with BuildFire indexes.
 
-`/src/models/PostModel.js`
+`/widget/common/js/models/Post.js`
 
-    export default class PostModel {
+    export default class Post {
       constructor(data = {}) {
         this.id = data.id || undefined;
         this.content = data.content || '';
@@ -60,28 +60,36 @@ The following model includes all of the base attributes in addition to one metho
     }
 
 
+#### 2. A New base repository file
 
-#### 2. A New sample repository file
 
-The following sample repository file contains a complete CRUD methods reference that is ready to be used right away. 
-
-`/src/repository/PostRepository.js`
-
-    export default class PostRepository {
-      /**
-       * @readonly database collection name
-       */
-      static get tag() {
-        return 'posts';
+    class BaseRepository {
+      constructor({ tag, datasource }) {
+        this.tag = tag;
+        this.datasource = datasource;
       }
 
 
-      /**
-       * Get datasource type
-       * @returns {string}
-       */
-      static get datasource() {
-        return SettingsRepository.storageEnums.PUBLIC_DATA;
+      get() {
+
+      }
+
+
+      update() {
+
+      }
+    }
+
+#### 3. A New sample repository file
+
+The following sample repository file contains a complete CRUD methods reference that is ready to be used right away. 
+
+`/widget/common/js/repositories/Posts.js`
+
+    class Posts extends BaseRepository {
+
+      constructor() {
+        super({ tag: 'posts', datasource: 'publicData' });
       }
     
       /**
@@ -115,6 +123,8 @@ The following sample repository file contains a complete CRUD methods reference 
         
       }
     }
+
+    export default new PostRepository();
 
 #### 3. New shared directory
 `/src/shared/`
