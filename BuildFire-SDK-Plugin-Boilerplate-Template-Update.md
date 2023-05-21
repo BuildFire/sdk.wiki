@@ -64,22 +64,44 @@ The following model includes all of the base attributes in addition to one metho
 
 `/widget/common/js/bases/BaseRepository.js`
 
-    class BaseRepository {
+    export default class BaseRepository {
       constructor({ tag, datasource }) {
         this.tag = tag;
         this.datasource = datasource;
       }
-
-
-      get() {
-
+      
+      
+      validate() {
+        return { isValid: true, errors: [] };
       }
-
-
-      update() {
-
+    
+      
+      /**
+       * base save
+       * @param {Object} payload
+       * @returns {Promise}
+       */
+      save(payload) {
+        const { isValid, errors } = this.validate(payload);
+        
+        if (!isValid) {
+          return reject(errors);
+        }
+        
+        // save BL
+      }
+    
+    
+      /**
+       * base update
+       * @param {Object} payload
+       * @returns {Promise}
+       */
+      update(payload) {
+    
       }
     }
+
 
 #### 3. A New sample repository file
 
@@ -93,41 +115,19 @@ The following sample repository file contains a complete CRUD methods reference 
         super({ tag: 'posts', datasource: 'publicData' });
       }
     
-      /**
-       * Enum for datasource values.
-       * @readonly
-       * @enum {string}
-       */
-      static get storageEnums() {
-        return {
-          PUBLIC_DATA: 'publicData',
-          USER_DATA: 'userData',
-          DATA_STORE: 'datastore',
-          APP_DATA: 'appData',
-        };
-      }
-  
-      /**
-       * get posts collection
-       * @returns {Promise}
-       */
-      static get() {
-        
-      }
-      
-      /**
-       * update specific post
-       * @param {Object} payload
-       * @returns {Promise}
-       */
-      static update(payload) {
-        
+      validate(data = {}) {
+        const errors = [];
+    
+        if (!data.name) errors.push('missing key "name"');
+        if (typeof data.name !== 'string') errors.push('"name" must be of type string');
+    
+       return { isValid: !errors.length, errors };
       }
     }
 
     export default new PostRepository();
 
-#### 3. New shared directory
+#### 3. New common directory
 `/widget/common/`
 
 Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, this promotes using a tree-shakeable code.
