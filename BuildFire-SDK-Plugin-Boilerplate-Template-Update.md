@@ -62,6 +62,7 @@ The following model includes all of the base attributes in addition to one metho
 
 #### 2. A New base repository file
 
+`/widget/common/js/bases/BaseRepository.js`
 
     class BaseRepository {
       constructor({ tag, datasource }) {
@@ -127,30 +128,18 @@ The following sample repository file contains a complete CRUD methods reference 
     export default new PostRepository();
 
 #### 3. New shared directory
-`/src/shared/`
+`/widget/common/`
 
 Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, this promotes using a tree-shakeable code.
 
-#### 4. Encouraging modularity
-* New `src/widget/services/` directory that should serve as a `controllers` layer and a middleware between the UI and DAL.
-* New JS directory e.g: `src/widget/js/`
-
-#### 5. Include the Tests directory and its dependencies
+#### 4. Include the Tests directory and its dependencies
 * Using Jasmine framework, will add its dependencies at `src/control/tests/lib/`
 * Sample spec at `src/control/tests/spec/`
 
 ___
-### B. Modernized Bundling System
+### B. Gulp Bundling
 
-#### 1- Webpack upgrading
-Migrate the current Webpack into version 5.82.1, this would affect all of the used plugins in addition to `babel-core` and `dev-server` 
-
-#### 2- Introduction of new plugins
-
-That will utilize the new Webpack, optimize the bundle size, analyze the bundle, and accelerate the building process, so far to this point -could have more- new plugins are the following: 
-* [webpack-bundle-analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer)
-* [terser-webpack-plugin](https://webpack.js.org/plugins/terser-webpack-plugin/#root)
-* [duplicate-package-checker-webpack-plugin](https://github.com/darrenscerri/duplicate-package-checker-webpack-plugin)
+No major changes should be made to the current default bundling, the door remains open for future ecosystem enhancements including the introduction of new plugins or upgrading the core.
 
 ### C. Development Tools (Optional)
 
@@ -234,7 +223,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 1- Deeplinking handlers (Sharing):
 
-`src/widget/widget.js`
+`/widget/common/js/deeplinking.js`
 
     /**
      * @description BuildFire sharing and deep linking
@@ -274,7 +263,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 2- Authentication changes handlers
 
-`src/widget/widget.js`
+`/widget/common/js/auth.js`
 
     /**
      * @description Authentication changes handlers 
@@ -287,7 +276,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 3- Control & Widget syncing
 
-`src/control/content/content.js`
+`/widget/common/js/syncing.js`
 
     /**
      * @description Sync changes with the widget
@@ -295,7 +284,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
      **/
     buildfire.messaging.sendMessageToWidget({ scope: 'new_entries' });
 
-`src/widget/widget.js`
+`/widget/common/js/syncing.js`
 
     /**
      * @description Sync control changes
@@ -328,7 +317,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
     }
 
 #### 6- Getting app theme
-`src/widget/widget.js`
+`/widget/common/js/app-theme.js`
 
     /**
      * @description Handle app theme changes
@@ -349,7 +338,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
     };
 
 #### 7- CDN Image helper
-`/widget/js/util/`
+`/widget/common/js/image-cdn.js`
 
     export const cdnImage = (imageUrl) => {
       const { cloudImageHost } = buildfire.getContext().endPoints;
@@ -371,18 +360,18 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 The below features involve adding handlers that can be reused whenever the business logic requires to, including them with the boilerplate promotes consistency and usability.
 
 #### 1- Analytics
-`/src/shared/AnalyticsManager.js`
+`/widget/common/js/AnalyticsManager.js`
 #### 2- Authentication
 `/src/shared/AuthManager.js`
 #### 3- Bookmarking 
 The bookmarking feature has proven useful in many production plugins, the class would expose `add`, `delete`, and `getAll` functions.
 
-`/src/shared/BookmarksManager.js`
+`/widget/common/js/BookmarksManager.js`
 
 #### 4- Notes
 Only `openDialog`, `get` and a deep link handler will be added
 
-`/src/shared/NotesManager.js`
+`/widget/common/js/NotesManager.js`
 
 #### 5- State manager (state.js)
 
