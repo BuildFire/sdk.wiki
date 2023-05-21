@@ -171,11 +171,6 @@ The template should support CSS Injection by default with minimal settings:
                 "imageUrl": "resources/layouts/layout-1.png",
                 "cssPath": "widget/style/layouts/layout-1.css"
             },
-            {
-                "name": "Layout 2",
-                "imageUrl": "resources/layouts/layout-2.png",
-                "cssPath": "widget/style/layouts/layout-2.css"
-            },
          ]
         }
 
@@ -284,8 +279,6 @@ Code snippets related to commonly used BuildFire services/features, these blocks
      **/
     buildfire.messaging.sendMessageToWidget({ scope: 'new_entries' });
 
-`/widget/common/js/syncing.js`
-
     /**
      * @description Sync control changes
      * See {@link https://sdk.buildfire.com/docs/messaging-to-sync-your-control-to-widget#onreceivedmessage}
@@ -297,9 +290,17 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       // else window.location.reload();
     };
 
+    /**
+     * @description control datastore changes
+     * See {@link https://sdk.buildfire.com/docs/datastore#onupdate-}
+     **/
+    buildfire.datastore.onUpdate((event) => {
+      console.log("Data has been updated ", event);
+    });
+
 #### 4- Tablet CSS query selector
 
-`/src/widget/style/main.css`
+`widget/style/layouts/layout-1.css`
 
     @media only screen and (min-device-width: 768px) {
         // tablet customizations
@@ -307,7 +308,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 5- CSS Safe areas
 
-`/src/widget/style/main.css`
+`widget/style/layouts/layout-1.css`
 
     html[safe-area="true"] body {
       padding-top: calc(var(--base-padding) + constant(safe-area-inset-top)) !important;
@@ -337,15 +338,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       });
     };
 
-#### 7- CDN Image helper
-`/widget/common/js/image-cdn.js`
-
-    export const cdnImage = (imageUrl) => {
-      const { cloudImageHost } = buildfire.getContext().endPoints;
-      return `${cloudImageHost}/${imageUrl}`;
-    };
-
-#### 8- Updating plugin.json keys
+#### 7- Updating plugin.json keys
 
 `plugin.json`
 
@@ -357,7 +350,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 ***
 ### C. Other Features
 
-The below features involve adding handlers that can be reused whenever the business logic requires to, including them with the boilerplate promotes consistency and usability.
+The features below involve adding handlers that can be reused whenever the business logic requires, and including them with the boilerplate promotes consistency and usability.
 
 #### 1- Analytics
 `/widget/common/js/AnalyticsManager.js`
@@ -378,6 +371,7 @@ Only `openDialog`, `get` and a deep link handler will be added
 #### 6- Widget Hello World page that demonstrates:
 * Language Settings feature
 * BuildFire Skeleton
+* TinyMCE
 
 
 ### D. Resources
