@@ -149,6 +149,25 @@ The below tools would be ready to be used out of the box, their packages and con
 
 Should be used as the main linter tool for code quality concerns.
 
+`.eslintrc.json`
+
+    {
+      "extends": ["eslint:recommended"],
+      "parserOptions": {
+        "ecmaVersion": 2020,
+        "sourceType": "module"
+      },
+      "env": {
+        "browser": true,
+        "node": true,
+        "es6":true
+      },
+      "globals": {
+        "buildfire":true
+      }
+    }
+
+
 #### 2- Prettier
 
 Should be used for code formatting concerns.
