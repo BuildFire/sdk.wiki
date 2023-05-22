@@ -105,10 +105,6 @@ The following sample repository file contains a complete CRUD methods reference 
 `/widget/common/js/repositories/Posts.js`
 
     class Posts extends BaseRepository {
-
-      constructor() {
-        super({ tag: 'posts', datasource: 'publicData' });
-      }
     
       validate(data = {}) {
         const errors = [];
@@ -314,7 +310,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 4- Tablet CSS query selector
 
-`widget/style/layouts/layout-1.css`
+`widget/style/layouts/layout.css`
 
     @media only screen and (min-device-width: 768px) {
         // tablet customizations
@@ -322,7 +318,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 5- CSS Safe areas
 
-`widget/style/layouts/layout-1.css`
+`widget/style/layouts/layout.css`
 
     html[safe-area="true"] body {
       padding-top: calc(var(--base-padding) + constant(safe-area-inset-top)) !important;
@@ -395,15 +391,19 @@ Only `openDialog`, `get` and a deep link handler will be added
 
 ## IV. BuildFire CLI Integration
 
-buildfire plugin init sample-plugin -> Clone default master recent (no-tag)
-buildfire plugin init sample-plugin gulp -> Clone default master recent (no-tag)
-buildfire plugin init sample-plugin default@1.0 -> Clone default with old tag
+This new template should be the default one and all changes should be pushed to the current [gulpPluginTemplate](https://github.com/BuildFire/gulpPluginTemplate), although the current default template (defaultPluginTemplate) can still be accessed by specifying default@1.0.
 
-The new template would be the default one and the new changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), although the current template can still be accessed by specifying webpack@3
+Example commands:
 
+> Initializing without specifying any preferences would clone this new template (default)
+1. `buildfire plugin init sample-plugin` 
+> Specifying `gulp` would also clone this new template
+2. `buildfire plugin init sample-plugin gulp` 
+> Specifying `default@1.0` would clone the old default template 
+3. `buildfire plugin init sample-plugin default@1.0` 
 ## V. SDK Docs
 
-BuildFire SDK documentation should well-document how to get started with this template and any necessary information 
+BuildFire SDK documentation should well-document how to get started with this template and any necessary information, I recommend getting rid of the medium article link [here](https://sdk.buildfire.com/docs/how-to-test-your-plugin-locally), and instead write a new inhouse Get started page
 
 ## VI. Forked repository for internal use only
 #### 1- Global Search (Search Engine) Q: Should it be included in the default public template?
@@ -427,3 +427,4 @@ BuildFire SDK documentation should well-document how to get started with this te
 |:--:|:-------:|:---------:|
 |05/15/2023|Mahmoud AlSharif|Document Creation|
 |05/17/2023|Mahmoud AlSharif|Teamleader feedback|
+|05/21/2023|Mahmoud AlSharif|CTO feedback|
