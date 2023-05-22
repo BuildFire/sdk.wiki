@@ -65,14 +65,9 @@ The following model includes all of the base attributes in addition to one metho
 `/widget/common/js/bases/BaseRepository.js`
 
     export default class BaseRepository {
-      constructor({ tag, datasource }) {
-        this.tag = tag;
-        this.datasource = datasource;
-      }
-      
       
       validate() {
-        return { isValid: true, errors: [] };
+        return { isValid: false, errors: ['missing_validate_function'] };
       }
     
       
@@ -98,7 +93,7 @@ The following model includes all of the base attributes in addition to one metho
        * @returns {Promise}
        */
       update(payload) {
-    
+        // update BL
       }
     }
 
