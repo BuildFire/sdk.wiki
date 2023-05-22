@@ -405,7 +405,7 @@ Example commands:
 
 BuildFire SDK documentation should well-document how to get started with this template and any necessary information, I recommend getting rid of the medium article link [here](https://sdk.buildfire.com/docs/how-to-test-your-plugin-locally), and instead write a new inhouse Get started page
 
-## VI. Forked repository for internal use only
+## VI. Forked repository for internal use only (Phase II)
 #### 1- Global Search (Search Engine) Q: Should it be included in the default public template?
 #### 2- Report Abuse (Better be mentioned only)
 #### 3- Navigation System: Router
