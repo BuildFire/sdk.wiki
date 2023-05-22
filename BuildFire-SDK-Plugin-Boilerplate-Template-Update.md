@@ -128,7 +128,7 @@ The following sample repository file contains a complete CRUD methods reference 
     export default new PostRepository();
 
 #### 3. New common directory
-`/widget/common/`
+`/widget/common/` or maybe `/widget/global`?
 
 Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, this promotes using a tree-shakeable code.
 
@@ -186,9 +186,9 @@ The template should support CSS Injection by default with minimal settings:
           "enabled": true,
           "layouts": [ 
             {
-                "name": "Layout 1",
-                "imageUrl": "resources/layouts/layout-1.png",
-                "cssPath": "widget/style/layouts/layout-1.css"
+                "name": "Layout",
+                "imageUrl": "resources/layouts/layout.png",
+                "cssPath": "widget/style/layouts/layout.css"
             },
          ]
         }
@@ -399,6 +399,10 @@ Only `openDialog`, `get` and a deep link handler will be added
 ***
 
 ## IV. BuildFire CLI Integration
+
+buildfire plugin init sample-plugin -> Clone default master recent (no-tag)
+buildfire plugin init sample-plugin gulp -> Clone default master recent (no-tag)
+buildfire plugin init sample-plugin default@1.0 -> Clone default with old tag
 
 The new template would be the default one and the new changes should be pushed to the current [webpackPluginTemplate](https://github.com/BuildFire/webpackPluginTemplate), although the current template can still be accessed by specifying webpack@3
 
