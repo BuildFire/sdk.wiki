@@ -24,7 +24,7 @@ Most plugin developers use a data access layer that mainly consists of a model (
 
 The following model includes all of the base attributes in addition to one method that would generate a data entity with BuildFire indexes.
 
-`/widget/common/js/models/Post.js`
+`/widget/global/js/models/Post.js`
 
     export default class Post {
       constructor(data = {}) {
@@ -62,7 +62,7 @@ The following model includes all of the base attributes in addition to one metho
 
 #### 2. A New base repository file
 
-`/widget/common/js/bases/BaseRepository.js`
+`/widget/global/js/bases/BaseRepository.js`
 
     export default class BaseRepository {
       
@@ -102,7 +102,7 @@ The following model includes all of the base attributes in addition to one metho
 
 The following sample repository file contains a complete CRUD methods reference that is ready to be used right away. 
 
-`/widget/common/js/repositories/Posts.js`
+`/widget/global/js/repositories/Posts.js`
 
     class Posts extends BaseRepository {
     
@@ -119,7 +119,7 @@ The following sample repository file contains a complete CRUD methods reference 
     export default new PostRepository();
 
 #### 3. New common directory
-`/widget/common/` or maybe `/widget/global`?
+`/widget/global/`
 
 Having a redundant method or even a whole file is a common plugin developer mistake, many BuildFire services files such as LanguageManager, AuthManager, and AnalyticsManager are being used in multiple modules, this promotes using a tree-shakeable code.
 
@@ -228,7 +228,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 1- Deeplinking handlers (Sharing):
 
-`/widget/common/js/deeplinking.js`
+`/widget/global/js/deeplinking.js`
 
     /**
      * @description BuildFire sharing and deep linking
@@ -268,7 +268,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 2- Authentication changes handlers
 
-`/widget/common/js/auth.js`
+`/widget/global/js/auth.js`
 
     /**
      * @description Authentication changes handlers 
@@ -281,7 +281,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
 
 #### 3- Control & Widget syncing
 
-`/widget/common/js/syncing.js`
+`/widget/global/js/syncing.js`
 
     /**
      * @description Sync changes with the widget
@@ -328,7 +328,7 @@ Code snippets related to commonly used BuildFire services/features, these blocks
     }
 
 #### 6- Getting app theme
-`/widget/common/js/app-theme.js`
+`/widget/global/js/app-theme.js`
 
     /**
      * @description Handle app theme changes
@@ -357,24 +357,28 @@ Code snippets related to commonly used BuildFire services/features, these blocks
       "pluginKeywords": "keyword1,keyword2,keyword3",
     }
 
+#### 8- Empty State
+
+Need to be spec'ed!
+
 ***
 ### C. Other Features
 
 The features below involve adding handlers that can be reused whenever the business logic requires, and including them with the boilerplate promotes consistency and usability.
 
 #### 1- Analytics
-`/widget/common/js/AnalyticsManager.js`
+`/widget/global/js/AnalyticsManager.js`
 #### 2- Authentication
 `/src/shared/AuthManager.js`
 #### 3- Bookmarking 
 The bookmarking feature has proven useful in many production plugins, the class would expose `add`, `delete`, and `getAll` functions.
 
-`/widget/common/js/BookmarksManager.js`
+`/widget/global/js/BookmarksManager.js`
 
 #### 4- Notes
 Only `openDialog`, `get` and a deep link handler will be added
 
-`/widget/common/js/NotesManager.js`
+`/widget/global/js/NotesManager.js`
 
 #### 5- State manager (state.js)
 
@@ -391,7 +395,7 @@ Only `openDialog`, `get` and a deep link handler will be added
 
 ## IV. BuildFire CLI Integration
 
-This new template should be the default one and all changes should be pushed to the current [gulpPluginTemplate](https://github.com/BuildFire/gulpPluginTemplate), although the current default template (defaultPluginTemplate) can still be accessed by specifying default@1.0.
+The current default template should be renamed to `pluginBackboneTemplate` or a better name, and a new repository named defaultPluginTemplate will be created to host this new template, [gulpPluginTemplate](https://github.com/BuildFire/gulpPluginTemplate) should get deprecated as well.
 
 Example commands:
 
@@ -399,9 +403,11 @@ Example commands:
 1. `buildfire plugin init sample-plugin` 
 > Specifying `gulp` would also clone this new template
 2. `buildfire plugin init sample-plugin gulp` 
-> Specifying `default@1.0` would clone the old default template 
-3. `buildfire plugin init sample-plugin default@1.0` 
-## V. SDK Docs
+
+> We can proceed without having to make changes to the CLI
+* If no changes are made to the CLI, then what about point number 2 above?
+
+## V. SDK Docs + README.md
 
 BuildFire SDK documentation should well-document how to get started with this template and any necessary information, I recommend getting rid of the medium article link [here](https://sdk.buildfire.com/docs/how-to-test-your-plugin-locally), and instead write a new inhouse Get started page
 
@@ -428,3 +434,4 @@ BuildFire SDK documentation should well-document how to get started with this te
 |05/15/2023|Mahmoud AlSharif|Document Creation|
 |05/17/2023|Mahmoud AlSharif|Teamleader feedback|
 |05/21/2023|Mahmoud AlSharif|CTO feedback|
+|05/25/2023|Mahmoud AlSharif|CTO feedback #2|
